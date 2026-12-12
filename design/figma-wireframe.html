@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mặt B — Wireframe Kit (Desktop 1440 & Mobile 390)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --canvas-bg: #f4f4f5;
+      --frame-bg: #ffffff;
+      --surface: #f8f8fa;
+      --surface-alt: #ececef;
+      --line: #b4b4bd;
+      --line-strong: #52525b;
+      --text: #18181b;
+      --muted: #64646f;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+      background: var(--canvas-bg);
+      color: var(--text);
+      padding: 48px;
+      width: max-content;
+    }
+    .canvas-header {
+      margin-bottom: 40px;
+      padding-bottom: 20px;
+      border-bottom: 2px solid var(--line-strong);
+    }
+    .canvas-header h1 { font-size: 32px; font-weight: 700; letter-spacing: -0.02em; }
+    .canvas-header p { margin-top: 8px; font-size: 16px; color: var(--muted); }
+    .row-title {
+      font-size: 20px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin: 32px 0 20px;
+      color: var(--text);
+    }
+    .row {
+      display: flex;
+      flex-direction: row;
+      align-items: flex-start;
+      gap: 64px;
+    }
+    .frame-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .frame-label {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--line-strong);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .frame-label span { font-size: 13px; font-weight: 400; color: var(--muted); }
+    .frame-desktop {
+      width: 1440px;
+      min-height: 900px;
+      background: var(--frame-bg);
+      border: 2px solid var(--line-strong);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .frame-mobile {
+      width: 390px;
+      min-height: 844px;
+      background: var(--frame-bg);
+      border: 2px solid var(--line-strong);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+    .wf-header {
+      height: 72px;
+      padding: 0 48px;
+      border-bottom: 1.5px solid var(--line);
+      background: var(--surface);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .frame-mobile .wf-header {
+      height: 60px;
+      padding: 0 18px;
+    }
+    .wf-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      font-size: 16px;
+    }
+    .wf-circle {
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      border: 2px solid var(--line-strong);
+    }
+    .wf-nav {
+      display: flex;
+      gap: 24px;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+    }
+    .wf-nav .active {
+      border-bottom: 2px solid var(--text);
+      padding-bottom: 4px;
+    }
+    .wf-box {
+      border: 1.5px solid var(--line);
+      background: var(--surface);
+      border-radius: 6px;
+    }
+    .wf-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 12px 22px;
+      border: 1.5px solid var(--line-strong);
+      border-radius: 4px;
+      font-size: 14px;
+      font-weight: 600;
+      background: #ffffff;
+    }
+    .wf-btn-solid {
+      background: var(--text);
+      color: #ffffff;
+      border-color: var(--text);
+    }
+    .wf-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border: 1.5px solid var(--line-strong);
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 500;
+      background: var(--surface);
+    }
+    .wf-img {
+      position: relative;
+      background: var(--surface-alt);
+      border: 1.5px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 500;
+      text-align: center;
+    }
+    .wf-img::before, .wf-img::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+    .wf-img::before {
+      background: linear-gradient(to bottom right, transparent 49.4%, #c7c7d1 49.7%, #c7c7d1 50.3%, transparent 50.6%);
+    }
+    .wf-img::after {
+      background: linear-gradient(to top right, transparent 49.4%, #c7c7d1 49.7%, #c7c7d1 50.3%, transparent 50.6%);
+    }
+    .wf-img > span {
+      position: relative;
+      z-index: 1;
+      background: var(--surface-alt);
+      padding: 4px 8px;
+      border-radius: 4px;
+    }
+    .wf-card {
+      border: 1.5px solid var(--line);
+      border-radius: 6px;
+      background: #ffffff;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .wf-card-body {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .wf-line {
+      height: 10px;
+      border-radius: 3px;
+      background: var(--surface-alt);
+    }
+    .wf-line-dark { background: var(--line); }
+    .wf-section { padding: 36px 48px; }
+    .frame-mobile .wf-section { padding: 20px 18px; }
+    .wf-note {
+      font-size: 12px;
+      color: var(--muted);
+      border-left: 3px solid var(--line-strong);
+      padding-left: 10px;
+    }
+    .wf-overlay-backdrop {
+      flex: 1;
+      background: #e4e4e7;
+      padding: 32px 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .frame-mobile .wf-overlay-backdrop { padding: 20px 18px; }
+  </style>
+</head>
+<body>
+  <header class="canvas-header">
+    <h1>MẶT B — WIREFRAME KIT (LOW-FIDELITY)</h1>
+    <p>Trang 1 (Wireframe): 5 màn hình luồng người dùng chính trên Desktop (1440×900) và Mobile (390×844) — sẵn sàng đưa vào Figma bằng plugin html.to.design.</p>
+  </header>
+
+  <h2 class="row-title">Dòng 1 — Desktop Flow (1440 × 900)</h2>
+  <section class="row">
+    <!-- D1: Home -->
+    <div class="frame-wrap">
+      <div class="frame-label">01_Desktop_Home <span>1440 × 900 · /</span></div>
+      <article class="frame-desktop">
+        <div class="wf-header">
+          <div class="wf-logo"><div class="wf-circle"></div>MẶT B</div>
+          <nav class="wf-nav">
+            <span>CỬA HÀNG</span><span>•</span><span>NGHỆ SĨ</span><span>•</span><span>GIỎ (0)</span><span>•</span><span>ĐĂNG NHẬP</span>
+          </nav>
+        </div>
+        <div class="wf-section" style="flex:1; display:flex; flex-direction:column; justify-content:space-between; gap:28px;">
+          <div style="display:grid; grid-template-columns: 1fr 480px; gap:48px; align-items:center; flex:1;">
+            <div style="display:flex; flex-direction:column; gap:18px; align-items:flex-start;">
+              <div class="wf-pill">HERO STAGE · TRÌNH DIỄN ĐĨA THAN 3D</div>
+              <div style="font-size:48px; font-weight:700; line-height:1.15;">Mặt B — Tiệm Đĩa Than</div>
+              <p style="font-size:16px; color:var(--muted); max-width:520px; line-height:1.6;">
+                Vùng giới thiệu cảm xúc âm thanh analog. Tiêu đề kịch bản (Great Vibes), phụ đề "TIỆM ĐĨA THAN" và nút điều hướng trực tiếp vào cửa hàng.
+              </p>
+              <div style="display:flex; gap:14px; margin-top:8px;">
+                <div class="wf-btn wf-btn-solid">Vào cửa hàng →</div>
+                <div class="wf-btn">Cuộn khám phá ↓</div>
+              </div>
+              <div class="wf-note">Interaction: Click "Vào cửa hàng" → Navigate to 02_Desktop_Shop</div>
+            </div>
+            <div class="wf-img" style="height:440px; border-radius:999px;"><span>[3D Canvas: Đĩa vinyl xoay tương tác chuột / cuộn]</span></div>
+          </div>
+          <div style="display:grid; grid-template-columns: repeat(3, 1fr); gap:20px; border-top:1.5px solid var(--line); padding-top:24px;">
+            <div class="wf-box" style="padding:18px;">
+              <strong>Khối 02 · Thể loại</strong>
+              <p style="font-size:13px; color:var(--muted); margin-top:6px;">Việt Nam xưa · V-Pop · City Pop · Jazz · US-UK</p>
+            </div>
+            <div class="wf-box" style="padding:18px;">
+              <strong>Khối 03 · Đĩa nổi bật</strong>
+              <p style="font-size:13px; color:var(--muted); margin-top:6px;">Carousel 3 đĩa tiêu biểu + chuyển cảnh tuần tự</p>
+            </div>
+            <div class="wf-box" style="padding:18px;">
+              <strong>Khối 04 · Vì sao Mặt B</strong>
+              <p style="font-size:13px; color:var(--muted); margin-top:6px;">Cam kết đĩa nguyên seal & phòng nghe 30s</p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- D2: Shop -->
+    <div class="frame-wrap">
+      <div class="frame-label">02_Desktop_Shop <span>1440 × 900 · /cua-hang</span></div>
+      <article class="frame-desktop">
+        <div class="wf-header">
+          <div class="wf-logo"><div class="wf-circle"></div>MẶT B</div>
+          <nav class="wf-nav">
+            <span class="active">CỬA HÀNG</span><span>•</span><span>NGHỆ SĨ</span><span>•</span><span>GIỎ (1)</span><span>•</span><span>ĐĂNG NHẬP</span>
+          </nav>
+        </div>
+        <div class="wf-section" style="display:flex; flex-direction:column; gap:18px;">
+          <div style="display:flex; justify-content:space-between; align-items:flex-end;">
+            <div>
+              <h2 style="font-size:28px; font-weight:700;">Cửa hàng đĩa than</h2>
+              <p style="font-size:13px; color:var(--muted); margin-top:4px;">24 đĩa · Lọc tức thì theo thể loại, định dạng, giá & khu vực</p>
+            </div>
+            <div style="display:flex; gap:12px;">
+              <div class="wf-box" style="width:300px; height:40px; padding:0 12px; display:flex; align-items:center; font-size:13px; color:var(--muted);">[SearchInput] Tìm tên đĩa, nghệ sĩ...</div>
+              <div class="wf-box" style="width:170px; height:40px; padding:0 12px; display:flex; align-items:center; justify-content:space-between; font-size:13px;"><span>Sắp xếp: Nổi bật</span><span>▾</span></div>
+            </div>
+          </div>
+          <!-- Active filter chips -->
+          <div style="display:flex; align-items:center; gap:10px;">
+            <span style="font-size:13px; color:var(--muted);">6 đĩa</span>
+            <div class="wf-pill">Việt Nam xưa ×</div>
+            <div class="wf-pill">Album (LP 12″) ×</div>
+            <div class="wf-pill">Khu vực: Việt Nam ×</div>
+            <span style="font-size:12px; font-weight:600; text-decoration:underline;">Xóa hết</span>
+          </div>
+          <div style="display:grid; grid-template-columns:230px 1fr; gap:28px;">
+            <aside class="wf-box" style="padding:18px; display:flex; flex-direction:column; gap:16px;">
+              <div><strong style="font-size:13px;">THỂ LOẠI</strong><p style="font-size:12px; color:var(--muted); margin-top:6px;">[x] Việt Nam xưa<br/>[ ] V-Pop hiện đại<br/>[ ] Jazz & Blues</p></div>
+              <div><strong style="font-size:13px;">ĐỊNH DẠNG</strong><p style="font-size:12px; color:var(--muted); margin-top:6px;">[x] Album (LP 12″)<br/>[ ] Single (7″)</p></div>
+              <div><strong style="font-size:13px;">KHOẢNG GIÁ</strong><p style="font-size:12px; color:var(--muted); margin-top:6px;">(o) Tất cả<br/>( ) Dưới 600.000 đ</p></div>
+              <div><strong style="font-size:13px;">KHU VỰC</strong><p style="font-size:12px; color:var(--muted); margin-top:6px;">(o) Việt Nam<br/>( ) Quốc tế</p></div>
+            </aside>
+            <div style="display:grid; grid-template-columns:repeat(4, 1fr); gap:16px;">
+              <div class="wf-card">
+                <div class="wf-img" style="height:210px;"><span>[Album Cover 1:1]</span></div>
+                <div class="wf-card-body"><strong>Tình Nhớ</strong><span style="font-size:12px; color:var(--muted);">Khánh Ly</span><span style="font-size:13px; font-weight:700;">1.290.000 đ</span><div class="wf-btn" style="padding:8px;">Thêm vào giỏ</div></div>
+              </div>
+              <div class="wf-card">
+                <div class="wf-img" style="height:210px;"><span>[Album Cover 1:1]</span></div>
+                <div class="wf-card-body"><strong>LINK</strong><span style="font-size:12px; color:var(--muted);">Hoàng Thùy Linh</span><span style="font-size:13px; font-weight:700;">1.150.000 đ</span><div class="wf-btn" style="padding:8px;">Thêm vào giỏ</div></div>
+              </div>
+              <div class="wf-card">
+                <div class="wf-img" style="height:210px;"><span>[Album Cover 1:1]</span></div>
+                <div class="wf-card-body"><strong>Bảo Tàng Của Nuối Tiếc</strong><span style="font-size:12px; color:var(--muted);">Vũ.</span><span style="font-size:13px; font-weight:700;">980.000 đ</span><div class="wf-btn" style="padding:8px;">Thêm vào giỏ</div></div>
+              </div>
+              <div class="wf-card">
+                <div class="wf-img" style="height:210px;"><span>[Album Cover 1:1]</span></div>
+                <div class="wf-card-body"><strong>Get Up</strong><span style="font-size:12px; color:var(--muted);">NewJeans</span><span style="font-size:13px; font-weight:700;">1.090.000 đ</span><div class="wf-btn" style="padding:8px;">Thêm vào giỏ</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="wf-note">Interaction: Hover AlbumCard (zoom ảnh) · Click Tim/Thêm vào giỏ → Toast góc dưới phải · Click Card → 03_Desktop_ProductDetail</div>
+        </div>
+      </article>
+    </div>
+
+    <!-- D3: Product Detail -->
+    <div class="frame-wrap">
+      <div class="frame-label">03_Desktop_ProductDetail <span>1440 × 900 · /dia/[slug]</span></div>
+      <article class="frame-desktop">
+        <div class="wf-header">
+          <div class="wf-logo"><div class="wf-circle"></div>MẶT B</div>
+          <nav class="wf-nav">
+            <span>CỬA HÀNG</span><span>•</span><span>NGHỆ SĨ</span><span>•</span><span>GIỎ (1)</span><span>•</span><span>ĐĂNG NHẬP</span>
+          </nav>
+        </div>
+        <div class="wf-section" style="display:flex; flex-direction:column; gap:20px;">
+          <div style="font-size:13px; color:var(--muted);">Trang chủ / Cửa hàng / Việt Nam xưa / <strong>Tình Nhớ</strong></div>
+          <div style="display:grid; grid-template-columns:520px 1fr; gap:48px; align-items:start;">
+            <div style="display:flex; flex-direction:column; gap:12px;">
+              <div class="wf-img" style="height:480px;"><span>[ProductGallery Main Image · Cross-fade]</span></div>
+              <div style="display:flex; gap:10px;">
+                <div class="wf-img" style="width:68px; height:68px; border:2px solid var(--text);"><span>[1]</span></div>
+                <div class="wf-img" style="width:68px; height:68px;"><span>[2]</span></div>
+                <div class="wf-img" style="width:68px; height:68px;"><span>[3]</span></div>
+              </div>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:14px;">
+              <h2 style="font-size:34px; font-weight:700;">Tình Nhớ</h2>
+              <p style="font-size:17px; color:var(--muted);">Khánh Ly · Còn 6 đĩa trong kho</p>
+              <strong style="font-size:28px;">1.290.000 đ</strong>
+              <div class="wf-btn wf-btn-solid" style="border-radius:999px; padding:16px 32px; justify-content:center;">▶ NGHE THỬ (MỞ PHÒNG NGHE)</div>
+              <div style="display:flex; gap:12px;">
+                <div class="wf-btn wf-btn-solid">Thêm vào giỏ</div>
+                <div class="wf-btn">♡ Thêm vào yêu thích</div>
+              </div>
+              <div class="wf-box" style="padding:14px; display:grid; grid-template-columns:130px 1fr; gap:8px; font-size:13px;">
+                <span style="color:var(--muted);">Định dạng</span><span>LP 12″ · 33 vòng/phút</span>
+                <span style="color:var(--muted);">Hãng đĩa</span><span>Khánh Ly Productions (1992)</span>
+                <span style="color:var(--muted);">Tình trạng</span><span>Mới · Nguyên seal</span>
+              </div>
+              <div class="wf-box" style="padding:14px;">
+                <strong style="font-size:14px;">Danh sách bài hát (Mặt A / Mặt B)</strong>
+                <p style="font-size:12px; color:var(--muted); margin-top:6px;">01 Dấu Chân Địa Đàng (4:50) · 02 Tình Nhớ (5:35) · ...</p>
+              </div>
+            </div>
+          </div>
+          <div class="wf-note">Interaction: Click Thumbnail → Cross-fade ảnh chính · Click "NGHE THỬ" → Open Overlay 04_Desktop_ListeningRoom</div>
+        </div>
+      </article>
+    </div>
+
+    <!-- D4: Listening Room -->
+    <div class="frame-wrap">
+      <div class="frame-label">04_Desktop_ListeningRoom <span>1440 × 900 · Overlay Modal</span></div>
+      <article class="frame-desktop">
+        <div class="wf-overlay-backdrop">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start;">
+            <div style="width:44px;"></div>
+            <div style="text-align:center;">
+              <div style="font-size:11px; letter-spacing:0.25em; color:var(--muted);">— PHÒNG NGHE —</div>
+              <h2 style="font-size:28px; font-weight:700; margin-top:4px;">LINK</h2>
+              <p style="font-size:14px; color:var(--muted);">Hoàng Thùy Linh</p>
+              <div style="display:flex; gap:8px; justify-content:center; margin-top:8px;">
+                <span class="wf-pill">33 RPM</span>
+                <span class="wf-pill">HI-RES LOSSLESS</span>
+              </div>
+            </div>
+            <div class="wf-btn" style="width:44px; height:44px; border-radius:999px; padding:0;">✕</div>
+          </div>
+
+          <div style="display:grid; grid-template-columns:340px 1fr; gap:36px; align-items:center; flex:1; margin:20px 0;">
+            <aside class="wf-box" style="padding:20px; background:#ffffff;">
+              <div style="font-size:12px; font-weight:700; letter-spacing:0.18em; margin-bottom:14px;">DANH SÁCH BÀI</div>
+              <div style="font-size:11px; font-weight:700; color:var(--muted); margin-bottom:8px;">MẶT A ———————</div>
+              <div style="display:flex; flex-direction:column; gap:10px; font-size:13px;">
+                <div style="display:flex; justify-content:space-between; font-weight:700; text-decoration:underline;">
+                  <span>01 Gieo Quẻ (Active: Chữ vàng, không viền)</span><span>ılı 3:19</span>
+                </div>
+                <div style="display:flex; justify-content:space-between; color:var(--muted);"><span>02 See Tình</span><span>3:05</span></div>
+                <div style="display:flex; justify-content:space-between; color:var(--muted);"><span>03 Lúc Thấy Lúc Không</span><span>2:53</span></div>
+              </div>
+              <div style="font-size:11px; font-weight:700; color:var(--muted); margin:16px 0 8px;">MẶT B ———————</div>
+              <div style="display:flex; flex-direction:column; gap:10px; font-size:13px; color:var(--muted);">
+                <div style="display:flex; justify-content:space-between;"><span>06 Bo Xì Bo</span><span>2:52</span></div>
+                <div style="display:flex; justify-content:space-between;"><span>07 Trưởng Nữ Chạy Trốn</span><span>3:15</span></div>
+              </div>
+            </aside>
+
+            <div style="display:flex; align-items:center; justify-content:center; gap:36px;">
+              <div class="wf-img" style="width:280px; height:280px; transform:rotate(-2deg);"><span>[Bìa đĩa đặt trên giá đỡ đồng]</span></div>
+              <div class="wf-img" style="width:360px; height:320px; border-radius:24px;"><span>[Máy hát đĩa than cổ + Đĩa xoay & tem nhãn 1:1]</span></div>
+            </div>
+          </div>
+
+          <div style="display:flex; flex-direction:column; align-items:center; gap:10px;">
+            <div style="font-size:13px;"><strong>Gieo Quẻ (feat. Đen)</strong> · <span style="color:var(--muted);">0:12 / 0:30 · Bản nghe thử 30s</span></div>
+            <div style="display:flex; align-items:center; gap:14px;">
+              <div class="wf-btn" style="width:40px; height:40px; border-radius:999px; padding:0;">⏮</div>
+              <div class="wf-btn wf-btn-solid" style="width:52px; height:52px; border-radius:999px; padding:0;">⏸</div>
+              <div class="wf-btn" style="width:40px; height:40px; border-radius:999px; padding:0;">⏭</div>
+              <div class="wf-box" style="width:120px; height:10px;"></div>
+            </div>
+            <div class="wf-note">Interaction: Chọn bài → Chữ vàng + MiniEq · Đóng (✕ / Esc) → Quay về 03_Desktop_ProductDetail</div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- D5: Cart & Checkout -->
+    <div class="frame-wrap">
+      <div class="frame-label">05_Desktop_CartDrawer &amp; Checkout <span>1440 × 900 · /thanh-toan</span></div>
+      <article class="frame-desktop">
+        <div class="wf-header">
+          <div class="wf-logo"><div class="wf-circle"></div>MẶT B</div>
+          <nav class="wf-nav">
+            <span>CỬA HÀNG</span><span>•</span><span>NGHỆ SĨ</span><span>•</span><span class="active">GIỎ (2)</span><span>•</span><span>ĐĂNG NHẬP</span>
+          </nav>
+        </div>
+        <div class="wf-section" style="display:grid; grid-template-columns:1fr 400px; gap:36px; flex:1;">
+          <div style="display:flex; flex-direction:column; gap:18px;">
+            <div style="display:flex; gap:12px;">
+              <div class="wf-pill" style="background:var(--text); color:#fff;">1. Giao hàng</div>
+              <div class="wf-pill">2. Thanh toán (QR / COD)</div>
+              <div class="wf-pill">3. Xác nhận</div>
+            </div>
+            <h2 style="font-size:26px; font-weight:700;">Thông tin giao hàng</h2>
+            <div class="wf-box" style="padding:20px; display:flex; flex-direction:column; gap:12px;">
+              <div class="wf-box" style="height:42px; padding:0 12px; display:flex; align-items:center; font-size:13px;">Họ tên: Nguyễn Văn A (Prefill nếu đã đăng nhập)</div>
+              <div class="wf-box" style="height:42px; padding:0 12px; display:flex; align-items:center; font-size:13px;">Số điện thoại · Email</div>
+              <div class="wf-box" style="height:42px; padding:0 12px; display:flex; align-items:center; font-size:13px;">Địa chỉ nhận đĩa than</div>
+              <div class="wf-btn wf-btn-solid" style="align-self:flex-start;">Tiếp tục sang Thanh toán →</div>
+            </div>
+            <div class="wf-note">Interaction: Slide-in CartDrawer từ phải khi bấm "GIỎ (n)" → "Thanh toán" → Flow 3 bước + Copy QR</div>
+          </div>
+          <!-- Simulated Drawer Overlay on right -->
+          <aside class="wf-box" style="padding:20px; background:#ffffff; border:2px solid var(--line-strong); display:flex; flex-direction:column; justify-content:space-between;">
+            <div style="display:flex; flex-direction:column; gap:14px;">
+              <div style="display:flex; justify-content:space-between; align-items:center; border-bottom:1.5px solid var(--line); padding-bottom:12px;">
+                <strong>Ngăn kéo Giỏ hàng (2)</strong><span>✕</span>
+              </div>
+              <div style="display:flex; gap:12px; align-items:center;">
+                <div class="wf-img" style="width:56px; height:56px;"><span>[1]</span></div>
+                <div style="flex:1; font-size:13px;"><strong>Tình Nhớ</strong><br/>1.290.000 đ · [-] 1 [+]</div>
+              </div>
+              <div style="display:flex; gap:12px; align-items:center;">
+                <div class="wf-img" style="width:56px; height:56px;"><span>[2]</span></div>
+                <div style="flex:1; font-size:13px;"><strong>LINK</strong><br/>1.150.000 đ · [-] 1 [+]</div>
+              </div>
+            </div>
+            <div style="border-top:1.5px solid var(--line); padding-top:14px; display:flex; flex-direction:column; gap:10px;">
+              <div style="display:flex; justify-content:space-between;"><span>Tạm tính</span><strong>2.440.000 đ</strong></div>
+              <div class="wf-btn wf-btn-solid" style="width:100%;">Tiến hành thanh toán</div>
+            </div>
+          </aside>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <h2 class="row-title" style="margin-top:56px;">Dòng 2 — Mobile Flow (390 × 844)</h2>
+  <section class="row">
+    <!-- M1: Mobile Home -->
+    <div class="frame-wrap">
+      <div class="frame-label">01_Mobile_Home <span>390 × 844</span></div>
+      <article class="frame-mobile">
+        <div class="wf-header">
+          <div class="wf-logo"><div class="wf-circle"></div>MẶT B</div>
+          <div style="font-size:13px; font-weight:700;">GIỎ (0) · ☰</div>
+        </div>
+        <div class="wf-section" style="flex:1; display:flex; flex-direction:column; justify-content:space-between; gap:20px;">
+          <div style="display:flex; flex-direction:column; gap:14px;">
+            <div class="wf-pill">HERO · MOBILE</div>
+            <h2 style="font-size:32px; font-weight:700;">Mặt B</h2>
+            <p style="font-size:13px; color:var(--muted);">Tiệm đĩa than chọn lọc · Nghe thử 30s.</p>
+            <div class="wf-img" style="height:260px; border-radius:999px;"><span>[Đĩa vinyl xoay]</span></div>
+          </div>
+          <div class="wf-btn wf-btn-solid" style="width:100%;">Vào cửa hàng →</div>
+        </div>
+      </article>
+    </div>
+
+    <!-- M2: Mobile Shop -->
+    <div class="frame-wrap">
+      <div class="frame-label">02_Mobile_Shop <span>390 × 844</span></div>
+      <article class="frame-mobile">
+        <div class="wf-header">
+          <div class="wf-logo"><div class="wf-circle"></div>MẶT B</div>
+          <div style="font-size:13px; font-weight:700;">GIỎ (1) · ☰</div>
+        </div>
+        <div class="wf-section" style="display:flex; flex-direction:column; gap:12px;">
+          <h2 style="font-size:22px; font-weight:700;">Cửa hàng</h2>
+          <div class="wf-box" style="height:38px; padding:0 12px; display:flex; align-items:center; font-size:12px; color:var(--muted);">Tìm tên đĩa, nghệ sĩ...</div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:8px;">
+            <div class="wf-btn" style="padding:8px;">Bộ lọc (2)</div>
+            <div class="wf-btn" style="padding:8px;">Sắp xếp ▾</div>
+          </div>
+          <div style="display:flex; flex-wrap:wrap; gap:6px;">
+            <span class="wf-pill">Việt Nam xưa ×</span>
+            <span class="wf-pill">Xóa hết</span>
+          </div>
+          <div style="display:grid; grid-template-columns:1fr 1fr; gap:10px;">
+            <div class="wf-card">
+              <div class="wf-img" style="height:140px;"><span>[Cover]</span></div>
+              <div class="wf-card-body"><strong style="font-size:13px;">Tình Nhớ</strong><span style="font-size:12px;">1.290.000 đ</span><div class="wf-btn" style="padding:6px; font-size:12px;">Thêm giỏ</div></div>
+            </div>
+            <div class="wf-card">
+              <div class="wf-img" style="height:140px;"><span>[Cover]</span></div>
+              <div class="wf-card-body"><strong style="font-size:13px;">LINK</strong><span style="font-size:12px;">1.150.000 đ</span><div class="wf-btn" style="padding:6px; font-size:12px;">Thêm giỏ</div></div>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- M3: Mobile Product Detail -->
+    <div class="frame-wrap">
+      <div class="frame-label">03_Mobile_ProductDetail <span>390 × 844</span></div>
+      <article class="frame-mobile">
+        <div class="wf-header">
+          <div class="wf-logo"><div class="wf-circle"></div>MẶT B</div>
+          <div style="font-size:13px; font-weight:700;">GIỎ (1) · ☰</div>
+        </div>
+        <div class="wf-section" style="display:flex; flex-direction:column; gap:12px;">
+          <div style="font-size:11px; color:var(--muted);">Trang chủ / Cửa hàng / Tình Nhớ</div>
+          <h2 style="font-size:24px; font-weight:700;">Tình Nhớ</h2>
+          <p style="font-size:13px; color:var(--muted);">Khánh Ly · <strong>1.290.000 đ</strong></p>
+          <div class="wf-btn wf-btn-solid" style="border-radius:999px; width:100%;">▶ NGHE THỬ</div>
+          <div style="display:grid; grid-template-columns:1fr auto; gap:8px;">
+            <div class="wf-btn wf-btn-solid">Thêm vào giỏ</div>
+            <div class="wf-btn">♡ Yêu thích</div>
+          </div>
+          <div class="wf-img" style="height:260px;"><span>[Ảnh sản phẩm · Gallery]</span></div>
+          <div style="display:flex; gap:8px;">
+            <div class="wf-img" style="width:52px; height:52px; border:2px solid var(--text);"><span>[1]</span></div>
+            <div class="wf-img" style="width:52px; height:52px;"><span>[2]</span></div>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- M4: Mobile Listening Room -->
+    <div class="frame-wrap">
+      <div class="frame-label">04_Mobile_ListeningRoom <span>390 × 844</span></div>
+      <article class="frame-mobile">
+        <div class="wf-overlay-backdrop">
+          <div style="display:flex; justify-content:space-between; align-items:center;">
+            <span style="font-size:11px; letter-spacing:0.15em;">PHÒNG NGHE</span>
+            <div class="wf-btn" style="width:36px; height:36px; border-radius:999px; padding:0;">✕</div>
+          </div>
+          <div style="text-align:center;">
+            <h2 style="font-size:22px; font-weight:700;">LINK · Hoàng Thùy Linh</h2>
+            <p style="font-size:11px; color:var(--muted);">33 RPM · HI-RES LOSSLESS</p>
+          </div>
+          <div class="wf-img" style="height:190px; border-radius:12px;"><span>[Bìa đĩa + Máy hát thu gọn]</span></div>
+          <div style="display:flex; justify-content:center; gap:12px; align-items:center;">
+            <div class="wf-btn" style="width:36px; height:36px; border-radius:999px; padding:0;">⏮</div>
+            <div class="wf-btn wf-btn-solid" style="width:46px; height:46px; border-radius:999px; padding:0;">⏸</div>
+            <div class="wf-btn" style="width:36px; height:36px; border-radius:999px; padding:0;">⏭</div>
+          </div>
+          <div class="wf-box" style="padding:12px; background:#fff; font-size:12px;">
+            <strong>01 Gieo Quẻ (Chữ vàng · no border) · ılı 3:19</strong><br/>
+            <span style="color:var(--muted);">02 See Tình · 3:05</span><br/>
+            <span style="color:var(--muted);">03 Lúc Thấy Lúc Không · 2:53</span>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <!-- M5: Mobile Cart / Checkout -->
+    <div class="frame-wrap">
+      <div class="frame-label">05_Mobile_CartCheckout <span>390 × 844</span></div>
+      <article class="frame-mobile">
+        <div class="wf-header">
+          <div class="wf-logo"><div class="wf-circle"></div>MẶT B</div>
+          <div style="font-size:13px; font-weight:700;">GIỎ (2) · ✕</div>
+        </div>
+        <div class="wf-section" style="flex:1; display:flex; flex-direction:column; justify-content:space-between; gap:14px;">
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <div style="display:flex; gap:6px; font-size:11px;">
+              <span class="wf-pill" style="background:var(--text); color:#fff;">1. Giao</span>
+              <span class="wf-pill">2. Trả</span>
+              <span class="wf-pill">3. Xong</span>
+            </div>
+            <h2 style="font-size:20px; font-weight:700;">Giỏ hàng & Thanh toán</h2>
+            <div class="wf-box" style="padding:12px; font-size:12px;">Tình Nhớ × 1 — 1.290.000 đ</div>
+            <div class="wf-box" style="padding:12px; font-size:12px;">LINK × 1 — 1.150.000 đ</div>
+            <div class="wf-box" style="padding:12px; font-size:12px; color:var(--muted);">[Form Họ tên / SĐT / Địa chỉ]</div>
+          </div>
+          <div style="border-top:1.5px solid var(--line); padding-top:12px; display:flex; flex-direction:column; gap:8px;">
+            <div style="display:flex; justify-content:space-between; font-size:14px;"><span>Tổng cộng</span><strong>2.440.000 đ</strong></div>
+            <div class="wf-btn wf-btn-solid" style="width:100%;">Đặt hàng ngay</div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+</body>
+</html>

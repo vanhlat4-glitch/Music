@@ -1,0 +1,275 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #050403;
+  --color-umber: #1a0e05;
+  --color-amber: #8a5a22;
+  --color-gold: #ffcf86;
+  --color-cream: #f3e6cf;
+  --color-velvet: #5a1414;
+}
+
+@utility font-script {
+  font-family: var(--font-script), cursive;
+}
+@utility font-serif {
+  font-family: var(--font-serif), Georgia, serif;
+}
+@utility font-sans {
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+:root {
+  /* Chiều cao thanh đầu trang (dùng cho tấm menu di động, vị trí tiêu đề cảnh trang chủ...). Trang chủ cao hơn vì logo lớn. */
+  --header-h: 4.75rem;
+}
+
+/* Tiêu đề chữ viết tay vàng ánh kim (Great Vibes): dùng cho "Mặt B" ở hero, tiêu đề cảnh Lật sang Mặt B và "Đĩa nổi bật". Chỉ ba chỗ này.
+   Gradient dọc + highlight kem trên mép + bóng đổ tĩnh (filter không animate: hoạt cảnh đặt ở phần tử bọc ngoài). */
+.title-gold-script {
+  font-family: var(--font-script), cursive;
+  line-height: 1.05;
+  padding-inline: 0.15em;
+  background-image: linear-gradient(180deg, #fff6dc 0%, #ffe0a0 28%, #e2ac55 52%, #b27a30 66%, #f3cd80 84%, #ffe9bb 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 0 rgba(255, 236, 190, 0.35)) drop-shadow(0 8px 14px rgba(0, 0, 0, 0.75));
+}
+
+/* Vòng focus bàn phím mặc định (vàng) cho mọi phần tử; lớp utilities (focus-visible:outline-*) vẫn ghi đè được. */
+@layer base {
+  :focus-visible {
+    outline: 2px solid var(--color-gold);
+    outline-offset: 2px;
+  }
+}
+
+html {
+  background: var(--color-ink);
+  color: var(--color-cream);
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-cream);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Trang chủ: chỉ áp dụng khi đang ở route `/` (html[data-home-route]); tránh khớp nhầm khi Next.js Activity giữ DOM trang chủ ẩn. */
+html[data-home-route] body {
+  --header-h: 5.75rem;
+}
+html[data-home-route] body > header {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 40;
+  background: transparent;
+  padding-top: 2rem;
+  transition: background-color 0.3s ease, padding 0.3s ease;
+}
+/* Cuộn quá ~80px: nền tối mờ dần (gradient, không blur) để menu còn đọc được trên chữ cảnh. */
+html[data-home-route] body[data-home-scrolled] > header {
+  padding-top: 1rem;
+  padding-bottom: 1.4rem;
+}
+/* Lớp mờ tối (gradient, không backdrop-filter) hiện dần khi cuộn qua đầu hero; hero ở scroll 0 vẫn sạch. */
+html[data-home-route] body > header::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 7.5rem;
+  z-index: -1;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(180deg, rgba(5, 4, 3, 0.92) 0%, rgba(5, 4, 3, 0.7) 45%, rgba(5, 4, 3, 0) 100%);
+  transition: opacity 0.4s ease;
+}
+html[data-home-route] body[data-home-scrolled] > header::before { opacity: 1; }
+html[data-home-route] body > header [data-site-logo] svg {
+  width: 40px;
+  height: 40px;
+}
+html[data-home-route] body > header [data-site-logo] > span {
+  font-size: 1.65rem;
+}
+@media (min-width: 1024px) {
+  html[data-home-route] body > header nav ul {
+    font-size: 1rem;
+  }
+}
+
+/* Menu di động: tấm phủ trượt xuống nhẹ; giảm chuyển động thì không có hiệu ứng (kể cả quy tắc chung ở trên). */
+@keyframes sheet-in {
+  from { opacity: 0; transform: translateY(-0.75rem); }
+  to { opacity: 1; transform: none; }
+}
+.mobile-menu-sheet { animation: sheet-in 0.24s cubic-bezier(0.22, 1, 0.36, 1); }
+
+/* Ngăn kéo giỏ hàng: trượt vào/ra từ bên phải; lớp phủ mờ dần. */
+@keyframes drawer-in { from { transform: translateX(100%); } to { transform: none; } }
+@keyframes drawer-out { from { transform: none; } to { transform: translateX(100%); } }
+@keyframes fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fade-out { from { opacity: 1; } to { opacity: 0; } }
+.drawer-panel { animation: drawer-in 0.28s cubic-bezier(0.22, 1, 0.36, 1); }
+.drawer-panel[data-leaving] { animation: drawer-out 0.2s cubic-bezier(0.4, 0, 1, 1) forwards; pointer-events: none; }
+.drawer-backdrop { animation: fade-in 0.24s ease-out; }
+.drawer-backdrop[data-leaving] { animation: fade-out 0.2s ease-in forwards; pointer-events: none; }
+@media (prefers-reduced-motion: reduce) {
+  .mobile-menu-sheet, .drawer-panel, .drawer-backdrop,
+  .drawer-panel[data-leaving], .drawer-backdrop[data-leaving] { animation: none; }
+}
+
+/* Dải đèn sân khấu tĩnh sau tiêu đề trang phụ (PageHero): quầng hổ phách từ trên xuống + đường kẻ vàng mảnh. Không hoạt ảnh. */
+.page-hero {
+  position: relative;
+  background:
+    radial-gradient(ellipse 65% 130% at 50% -10%, rgba(255, 207, 134, 0.34) 0%, rgba(138, 90, 34, 0.18) 38%, transparent 70%),
+    linear-gradient(180deg, rgba(26, 14, 5, 0.6) 0%, transparent 100%);
+}
+.page-hero::after {
+  content: '';
+  position: absolute;
+  inset: auto 0 0 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 207, 134, 0.7) 50%, transparent 100%);
+  box-shadow: 0 0 14px 1px rgba(255, 207, 134, 0.22);
+}
+
+/* ---------- Trang chủ: cảnh ④–⑦ (sau sân khấu) ---------- */
+/* Vân hạt phim rất nhẹ (SVG nhiễu tĩnh) phủ các cảnh sau sân khấu. */
+.home-grain::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.07;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* ④ Thể loại: không ghim cuộn; trên màn rộng (có chuyển động) vệt đèn spotlight trượt theo hover/focus. */
+[data-scene='genres'] .genre-row { padding-block: 1.1rem; border-bottom: 1px solid rgba(138, 90, 34, 0.35); }
+@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+  [data-scene='genres'] .genre-row {
+    height: var(--row);
+    padding-block: 0;
+    border-bottom-color: transparent;
+    color: rgba(243, 230, 207, 0.65);
+  }
+  [data-scene='genres'] .genre-row[data-active='true'] { color: #f3e6cf; }
+  [data-scene='genres'] .genre-tag { opacity: 0.55; }
+  [data-scene='genres'] .genre-row[data-active='true'] .genre-tag { opacity: 1; }
+}
+
+/* ⑥ Vì sao Mặt B */
+[data-scene='why'][data-live] { height: 100svh; min-height: 600px; }
+[data-scene='why'][data-live] .why-block { position: absolute; z-index: 10; opacity: 0; }
+[data-scene='why'][data-live] .why-head { position: absolute; inset-inline: 0; top: 9vh; }
+[data-scene='why'][data-live] .why-disc-wrap { position: absolute; inset: 0; margin: 0; align-items: center; }
+@media (min-width: 768px) {
+  [data-scene='why'][data-live] .why-block { top: 50%; width: 38%; translate: 0 -50%; }
+  [data-scene='why'][data-live] .why-block[data-side='right'] { right: 7%; }
+  [data-scene='why'][data-live] .why-block[data-side='left'] { left: 7%; }
+}
+@media (max-width: 767px) {
+  [data-scene='why'][data-live] .why-block { inset-inline: 1.5rem; bottom: 9vh; }
+  [data-scene='why'][data-live] .why-head { top: calc(var(--header-h) + 2vh); } /* chừa chỗ cho header cố định (một dòng ở mobile) */
+}
+
+/* Cửa hàng: URL có query thì ẩn khung (vẫn giữ chỗ) tới khi state đã khớp URL. */
+html[data-shop-q] [data-shop-root] { visibility: hidden; animation: shop-reveal 0s 2.5s forwards; } /* failsafe: tự hiện sau 2.5s dù JS không chạy */
+@keyframes shop-reveal { to { visibility: visible; } }
+
+/* Nút "Nghe thử" (trang đĩa): quầng sáng thở + hai vòng sáng lan ra. Chỉ transform/opacity; giảm chuyển động -> quầng tĩnh, không vòng. */
+@keyframes listen-breathe {
+  0%, 100% { opacity: 0.4; transform: scale(0.97); }
+  50% { opacity: 0.85; transform: scale(1.05); }
+}
+@keyframes listen-ring {
+  0% { opacity: 0.55; transform: scale(1); }
+  70%, 100% { opacity: 0; transform: scale(1.22, 1.55); }
+}
+.listen-cta-glow { animation: listen-breathe 3.4s ease-in-out infinite; }
+.listen-cta-ring { animation: listen-ring 3s ease-out infinite; }
+.listen-cta-ring-2 { animation-delay: 1.5s; }
+@media (prefers-reduced-motion: reduce) {
+  .listen-cta-glow { animation: none; opacity: 0.6; }
+  .listen-cta-ring, .listen-cta-ring-2 { animation: none; opacity: 0; }
+}
+
+/* Phòng nghe toàn màn hình: nền = trang phía sau làm mờ TĨNH (backdrop-filter không animate) + phủ ấm tối. */
+/* Hoạt cảnh mờ dần đặt trên từng lớp con (không đặt opacity lên gốc: gốc có opacity < 1 sẽ thành "backdrop root" làm mất hiệu ứng làm mờ trang phía sau). */
+.listening-backdrop, .listening-content { animation: fade-in 0.3s cubic-bezier(0.22, 1, 0.36, 1); }
+.listening-overlay[data-leaving] { pointer-events: none; }
+.listening-overlay[data-leaving] .listening-backdrop,
+.listening-overlay[data-leaving] .listening-content { animation: fade-out 0.24s cubic-bezier(0.4, 0, 1, 1) forwards; }
+.listening-backdrop {
+  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(16px);
+  background:
+    radial-gradient(ellipse 70% 60% at 55% 35%, rgba(138, 90, 34, 0.38), transparent 70%),
+    linear-gradient(180deg, rgba(26, 14, 5, 0.86), rgba(5, 4, 3, 0.94));
+}
+.mini-eq { display: inline-flex; align-items: flex-end; gap: 2px; height: 14px; }
+.mini-eq i { display: block; width: 3px; height: 100%; border-radius: 1px; background: currentColor; transform: scaleY(0.35); transform-origin: bottom; }
+.mini-eq[data-playing] i { animation: mini-eq 0.9s ease-in-out infinite; }
+.mini-eq[data-playing] i:nth-child(2) { animation-delay: -0.3s; animation-duration: 0.75s; }
+.mini-eq[data-playing] i:nth-child(3) { animation-delay: -0.6s; animation-duration: 1.05s; }
+@keyframes mini-eq { 0%, 100% { transform: scaleY(0.3); } 50% { transform: scaleY(1); } }
+@media (prefers-reduced-motion: reduce) {
+  .listening-backdrop, .listening-content,
+  .listening-overlay[data-leaving] .listening-backdrop, .listening-overlay[data-leaving] .listening-content { animation: none; }
+  .mini-eq[data-playing] i { animation: none; transform: scaleY(0.8); }
+}
+
+/* Đĩa nổi bật: tên/meta chuyển đĩa tuần tự (không chồng nhau): chữ cũ mờ + lên ~8px trong ~35% đầu hoạt cảnh (0,33s),
+   chữ mới trồi từ dưới ~10px + hiện dần ở phần còn lại, đáp xuống đúng lúc bìa mới về giữa. Giảm chuyển động: mờ ra rồi mờ vào. */
+@keyframes feat-in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@keyframes feat-out { from { opacity: 1; transform: none; } to { opacity: 0; transform: translateY(-8px); } }
+.feat-out { animation: feat-out 0.33s ease-in both; }
+.feat-in { animation: feat-in 0.6s cubic-bezier(0.22, 1, 0.36, 1) 0.33s both; }
+@media (prefers-reduced-motion: reduce) {
+  .feat-out { animation-name: fade-out; animation-duration: 0.2s; }
+  .feat-in { animation-name: fade-in; animation-duration: 0.25s; animation-delay: 0.2s; animation-timing-function: ease-out; }
+}
+
+/* Micro-interactions: badge nảy nhẹ khi thêm giỏ, tim nảy khi lưu yêu thích, ảnh chi tiết cross-fade, toast trượt vào. */
+@keyframes badge-pop {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.16); color: #ffcf86; }
+  100% { transform: scale(1); }
+}
+@keyframes heart-pop {
+  0% { transform: scale(1); }
+  40% { transform: scale(1.32); }
+  70% { transform: scale(0.92); }
+  100% { transform: scale(1); }
+}
+@keyframes gallery-fade {
+  from { opacity: 0.35; }
+  to { opacity: 1; }
+}
+@keyframes toast-in {
+  from { opacity: 0; transform: translateY(10px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+.animate-badge-pop { animation: badge-pop 0.38s cubic-bezier(0.22, 1, 0.36, 1); }
+.animate-heart-pop { animation: heart-pop 0.36s cubic-bezier(0.22, 1, 0.36, 1); }
+.animate-gallery-fade { animation: gallery-fade 0.28s ease-out; }
+.animate-toast-in { animation: toast-in 0.24s cubic-bezier(0.22, 1, 0.36, 1); }
+@media (prefers-reduced-motion: reduce) {
+  .animate-badge-pop,
+  .animate-heart-pop,
+  .animate-gallery-fade,
+  .animate-toast-in { animation: none; }
+}
+

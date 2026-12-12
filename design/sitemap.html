@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sơ đồ Cấu trúc Thông tin (Sitemap) — Mặt B</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif;
+      background: #f4f4f5;
+      color: #000000;
+      padding: 32px 24px 56px;
+      line-height: 1.55;
+    }
+    .wrap {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    .toolbar, .card {
+      background: #ffffff;
+      border: 1.5px solid #000000;
+      padding: 18px 22px;
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .toolbar h1 { font-size: 18px; font-weight: 700; }
+    .toolbar p { font-size: 13px; color: #3f3f46; margin-top: 2px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn {
+      cursor: pointer;
+      border: 1.5px solid #000000;
+      background: #ffffff;
+      color: #000000;
+      padding: 9px 16px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      transition: background 0.15s, color 0.15s;
+    }
+    .btn:hover { background: #e4e4e7; }
+    .btn-primary { background: #000000; color: #ffffff; }
+    .btn-primary:hover { background: #27272a; }
+
+    .sheet {
+      display: flex;
+      justify-content: center;
+      overflow-x: auto;
+    }
+    .sheet svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    h2 { font-size: 17px; font-weight: 700; margin-bottom: 14px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    th, td {
+      border: 1px solid #000000;
+      padding: 9px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f4f4f5;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    code {
+      font-family: Consolas, monospace;
+      font-size: 12px;
+      background: #f4f4f5;
+      padding: 1px 5px;
+      border: 1px solid #d4d4d8;
+    }
+    .note {
+      margin-top: 12px;
+      font-size: 12.5px;
+      color: #3f3f46;
+    }
+    @media print {
+      body { background: #ffffff; padding: 0; }
+      .toolbar { display: none; }
+      .card { border: none; padding: 0; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="toolbar">
+      <div>
+        <h1>Sơ đồ Cấu trúc Thông tin (Sitemap) — Mặt B</h1>
+        <p>Thuần đen trắng (#000000 trên #ffffff), phân biệt rõ Trang độc lập (nét liền) và Overlay/Drawer (nét đứt).</p>
+      </div>
+      <div class="actions">
+        <button type="button" id="dl-png" class="btn btn-primary">Tải PNG nét cao (3×)</button>
+        <button type="button" id="dl-svg" class="btn">Tải file SVG (.svg)</button>
+        <button type="button" id="print-btn" class="btn">In / Lưu PDF</button>
+      </div>
+    </div>
+
+    <section class="card" aria-label="Sơ đồ Sitemap">
+      <div class="sheet">
+        <svg id="sitemap-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 740" width="1260" height="740" role="img" aria-labelledby="sm-title sm-desc">
+          <title id="sm-title">Sơ đồ Cấu trúc Thông tin (Sitemap) — Mặt B</title>
+          <desc id="sm-desc">Cây Sitemap phân cấp 4 mức cho toàn bộ giao diện người dùng và overlay của cửa hàng đĩa than Mặt B.</desc>
+
+          <rect x="0" y="0" width="1260" height="740" fill="#ffffff" />
+
+          <text x="630" y="40" text-anchor="middle" fill="#000000" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">
+            Sơ đồ Cấu trúc Thông tin (Sitemap) — Mặt B
+          </text>
+
+          <g id="connectors" stroke="#000000" stroke-width="1.8" fill="none">
+            <line x1="630" y1="138" x2="630" y2="175" />
+            <line x1="130" y1="175" x2="1130" y2="175" />
+            <line x1="130" y1="175" x2="130" y2="210" />
+            <line x1="330" y1="175" x2="330" y2="210" />
+            <line x1="530" y1="175" x2="530" y2="210" />
+            <line x1="730" y1="175" x2="730" y2="210" />
+            <line x1="930" y1="175" x2="930" y2="210" />
+            <line x1="1130" y1="175" x2="1130" y2="210" />
+
+            <line x1="130" y1="280" x2="130" y2="325" />
+            <line x1="130" y1="395" x2="130" y2="440" stroke-dasharray="5,4" />
+
+            <line x1="330" y1="280" x2="330" y2="325" />
+
+            <line x1="530" y1="280" x2="530" y2="325" stroke-dasharray="5,4" />
+            <line x1="530" y1="395" x2="530" y2="440" />
+            <line x1="530" y1="510" x2="530" y2="555" />
+
+            <line x1="730" y1="280" x2="730" y2="325" />
+            <line x1="730" y1="395" x2="730" y2="440" stroke-dasharray="5,4" />
+          </g>
+
+          <text x="380" y="167" text-anchor="middle" fill="#000000" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="11.5" font-style="italic">
+            Điều hướng toàn cục (Header &amp; Footer)
+          </text>
+
+          <g id="node-home" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" text-anchor="middle" fill="#000000">
+            <rect x="520" y="68" width="220" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2.2" />
+            <text x="630" y="86" font-size="11" font-weight="600">0.0 · ROOT PAGE</text>
+            <text x="630" y="107" font-size="15" font-weight="700">Trang chủ (3D Hero)</text>
+            <text x="630" y="126" font-size="11.5" font-family="Consolas, monospace">/</text>
+          </g>
+
+          <g id="nodes" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" text-anchor="middle" fill="#000000">
+            <g>
+              <rect x="40" y="210" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+              <text x="130" y="228" font-size="10.5" font-weight="600">1.0 · PAGE</text>
+              <text x="130" y="249" font-size="14" font-weight="700">Cửa hàng</text>
+              <text x="130" y="268" font-size="11.5" font-family="Consolas, monospace">/cua-hang</text>
+
+              <rect x="40" y="325" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+              <text x="130" y="343" font-size="10.5" font-weight="600">1.1 · PAGE</text>
+              <text x="130" y="364" font-size="14" font-weight="700">Chi tiết đĩa than</text>
+              <text x="130" y="383" font-size="11.5" font-family="Consolas, monospace">/dia/[slug]</text>
+
+              <rect x="40" y="440" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="1.8" stroke-dasharray="6,4" />
+              <text x="130" y="458" font-size="10.5" font-weight="600">1.1.1 · OVERLAY</text>
+              <text x="130" y="479" font-size="14" font-weight="700">Phòng nghe 30s</text>
+              <text x="130" y="498" font-size="11" font-family="Consolas, monospace">ListeningOverlay</text>
+            </g>
+
+            <g>
+              <rect x="240" y="210" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+              <text x="330" y="228" font-size="10.5" font-weight="600">2.0 · PAGE</text>
+              <text x="330" y="249" font-size="14" font-weight="700">Nghệ sĩ</text>
+              <text x="330" y="268" font-size="11.5" font-family="Consolas, monospace">/nghe-si</text>
+
+              <rect x="240" y="325" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+              <text x="330" y="343" font-size="10.5" font-weight="600">2.1 · PAGE</text>
+              <text x="330" y="364" font-size="14" font-weight="700">Hồ sơ nghệ sĩ</text>
+              <text x="330" y="383" font-size="11.5" font-family="Consolas, monospace">/nghe-si/[slug]</text>
+            </g>
+
+            <g>
+              <rect x="440" y="210" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="1.8" stroke-dasharray="6,4" />
+              <text x="530" y="228" font-size="10.5" font-weight="600">3.0 · DRAWER OVERLAY</text>
+              <text x="530" y="249" font-size="14" font-weight="700">Ngăn kéo Giỏ</text>
+              <text x="530" y="268" font-size="11" font-family="Consolas, monospace">CartDrawer · GIỎ (n)</text>
+
+              <rect x="440" y="325" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+              <text x="530" y="343" font-size="10.5" font-weight="600">3.1 · PAGE</text>
+              <text x="530" y="364" font-size="14" font-weight="700">Giỏ hàng</text>
+              <text x="530" y="383" font-size="11.5" font-family="Consolas, monospace">/gio-hang</text>
+
+              <rect x="440" y="440" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+              <text x="530" y="458" font-size="10.5" font-weight="600">3.2 · PAGE (3 BƯỚC)</text>
+              <text x="530" y="479" font-size="14" font-weight="700">Thanh toán</text>
+              <text x="530" y="498" font-size="11.5" font-family="Consolas, monospace">/thanh-toan</text>
+
+              <rect x="440" y="555" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+              <text x="530" y="573" font-size="10.5" font-weight="600">3.2.1 · PAGE</text>
+              <text x="530" y="594" font-size="14" font-weight="700">Đặt hàng xong</text>
+              <text x="530" y="613" font-size="10.5" font-family="Consolas, monospace">/dat-hang-thanh-cong</text>
+            </g>
+
+            <g>
+              <rect x="640" y="210" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+              <text x="730" y="228" font-size="10.5" font-weight="600">4.0 · PAGE</text>
+              <text x="730" y="249" font-size="14" font-weight="700">Đăng nhập / ĐK</text>
+              <text x="730" y="268" font-size="11.5" font-family="Consolas, monospace">/dang-nhap</text>
+
+              <rect x="640" y="325" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+              <text x="730" y="343" font-size="10.5" font-weight="600">4.1 · PAGE</text>
+              <text x="730" y="364" font-size="14" font-weight="700">Tài khoản &amp; Đơn</text>
+              <text x="730" y="383" font-size="11.5" font-family="Consolas, monospace">/tai-khoan</text>
+
+              <rect x="640" y="440" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="1.8" stroke-dasharray="6,4" />
+              <text x="730" y="458" font-size="10.5" font-weight="600">4.1.1 · INLINE ACTION</text>
+              <text x="730" y="479" font-size="14" font-weight="700">Hủy đơn hàng</text>
+              <text x="730" y="498" font-size="11" font-family="Consolas, monospace">Xác nhận tại chỗ</text>
+            </g>
+
+            <g>
+              <rect x="840" y="210" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+              <text x="930" y="228" font-size="10.5" font-weight="600">5.0 · PAGE (FOOTER)</text>
+              <text x="930" y="249" font-size="14" font-weight="700">Đĩa yêu thích</text>
+              <text x="930" y="268" font-size="11.5" font-family="Consolas, monospace">/yeu-thich</text>
+            </g>
+
+            <g>
+              <rect x="1040" y="210" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+              <text x="1130" y="228" font-size="10.5" font-weight="600">6.0 · PAGE (FOOTER)</text>
+              <text x="1130" y="249" font-size="14" font-weight="700">Giới thiệu</text>
+              <text x="1130" y="268" font-size="11.5" font-family="Consolas, monospace">/gioi-thieu</text>
+            </g>
+          </g>
+
+          <g id="legend" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="12.5" fill="#000000">
+            <rect x="40" y="654" width="1180" height="54" rx="4" fill="#fafafa" stroke="#000000" stroke-width="1.4" />
+            <text x="64" y="686" font-weight="700">Chú giải:</text>
+
+            <rect x="148" y="669" width="38" height="24" rx="3" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="198" y="686">Trang độc lập (Route Page)</text>
+
+            <rect x="408" y="669" width="38" height="24" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.8" stroke-dasharray="5,3" />
+            <text x="458" y="686">Overlay / Drawer / Thao tác nội tuyến</text>
+
+            <line x1="736" y1="681" x2="774" y2="681" stroke="#000000" stroke-width="1.8" />
+            <text x="786" y="686">Phân cấp trang</text>
+
+            <line x1="920" y1="681" x2="958" y2="681" stroke="#000000" stroke-width="1.8" stroke-dasharray="5,4" />
+            <text x="970" y="686">Mở lớp phủ trên trang hiện tại</text>
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="sm-table-title">
+      <h2 id="sm-table-title">Danh mục các nút trong Sitemap</h2>
+      <table>
+        <thead>
+          <tr><th>Mã</th><th>Tên màn hình / Thành phần</th><th>Đường dẫn / Loại</th><th>Vị trí truy cập</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>0.0</strong></td><td>Trang chủ (3D Hero)</td><td><code>/</code> (Page)</td><td>Logo <strong>MẶT B</strong> trên Header</td></tr>
+          <tr><td><strong>1.0</strong></td><td>Cửa hàng</td><td><code>/cua-hang</code> (Page)</td><td>Header, Footer, nút <em>Vào cửa hàng</em></td></tr>
+          <tr><td><strong>1.1</strong></td><td>Chi tiết đĩa than</td><td><code>/dia/[slug]</code> (Page)</td><td>Click thẻ đĩa ở Cửa hàng / Trang chủ / Yêu thích / Nghệ sĩ</td></tr>
+          <tr><td><strong>1.1.1</strong></td><td>Phòng nghe 30s</td><td><code>ListeningOverlay</code> (Modal)</td><td>Nút <strong>NGHE THỬ</strong> trên trang Chi tiết đĩa</td></tr>
+          <tr><td><strong>2.0</strong></td><td>Nghệ sĩ</td><td><code>/nghe-si</code> (Page)</td><td>Header, Footer</td></tr>
+          <tr><td><strong>2.1</strong></td><td>Hồ sơ nghệ sĩ</td><td><code>/nghe-si/[slug]</code> (Page)</td><td>Click thẻ nghệ sĩ tại <code>/nghe-si</code> hoặc tên nghệ sĩ ở trang đĩa</td></tr>
+          <tr><td><strong>3.0</strong></td><td>Ngăn kéo Giỏ hàng</td><td><code>CartDrawer</code> (Drawer Overlay)</td><td>Click <strong>GIỎ (n)</strong> trên Header</td></tr>
+          <tr><td><strong>3.1</strong></td><td>Trang Giỏ hàng</td><td><code>/gio-hang</code> (Page)</td><td>Từ Ngăn kéo Giỏ hàng hoặc Toast <em>Xem giỏ</em></td></tr>
+          <tr><td><strong>3.2</strong></td><td>Thanh toán (3 bước)</td><td><code>/thanh-toan</code> (Page)</td><td>Nút <em>Tiến hành thanh toán</em> từ Giỏ hàng</td></tr>
+          <tr><td><strong>3.2.1</strong></td><td>Đặt hàng thành công</td><td><code>/dat-hang-thanh-cong</code> (Page)</td><td>Sau khi xác nhận Bước 3 ở Thanh toán</td></tr>
+          <tr><td><strong>4.0</strong></td><td>Đăng nhập / Đăng ký</td><td><code>/dang-nhap</code> (Page)</td><td>Mục <strong>ĐĂNG NHẬP</strong> trên Header</td></tr>
+          <tr><td><strong>4.1</strong></td><td>Tài khoản &amp; Lịch sử đơn</td><td><code>/tai-khoan</code> (Page)</td><td>Tên tài khoản trên Header, Footer</td></tr>
+          <tr><td><strong>5.0</strong></td><td>Đĩa yêu thích</td><td><code>/yeu-thich</code> (Page)</td><td>Footer, trang Tài khoản, Toast <em>Xem</em></td></tr>
+          <tr><td><strong>6.0</strong></td><td>Giới thiệu</td><td><code>/gioi-thieu</code> (Page)</td><td>Footer</td></tr>
+        </tbody>
+      </table>
+      <p class="note">Ghi chú: Các route nội bộ (<code>/dev/three</code>, <code>/api/preview/[album]/[track]</code>) không thuộc luồng người dùng cuối nên không đưa vào Sitemap giao diện.</p>
+    </section>
+  </main>
+
+  <script>
+    const svgEl = document.getElementById('sitemap-svg');
+
+    function getSvgString() {
+      const serializer = new XMLSerializer();
+      return '<?xml version="1.0" encoding="UTF-8"?>\n' + serializer.serializeToString(svgEl);
+    }
+
+    document.getElementById('dl-svg').addEventListener('click', () => {
+      const blob = new Blob([getSvgString()], { type: 'image/svg+xml;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'mat-b-sitemap.svg';
+      a.click();
+      URL.revokeObjectURL(url);
+    });
+
+    document.getElementById('dl-png').addEventListener('click', () => {
+      const scale = 3;
+      const w = 1260 * scale;
+      const h = 740 * scale;
+      const blob = new Blob([getSvgString()], { type: 'image/svg+xml;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement('canvas');
+        canvas.width = w;
+        canvas.height = h;
+        const ctx = canvas.getContext('2d');
+        ctx.fillStyle = '#ffffff';
+        ctx.fillRect(0, 0, w, h);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob((png) => {
+          if (!png) return;
+          const pngUrl = URL.createObjectURL(png);
+          const a = document.createElement('a');
+          a.href = pngUrl;
+          a.download = 'mat-b-sitemap-3x.png';
+          a.click();
+          URL.revokeObjectURL(pngUrl);
+        }, 'image/png');
+      };
+      img.src = url;
+    });
+
+    document.getElementById('print-btn').addEventListener('click', () => window.print());
+  </script>
+</body>
+</html>

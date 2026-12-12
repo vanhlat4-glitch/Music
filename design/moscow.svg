@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="mc-title mc-desc">
+  <title id="mc-title">Ma trận Ưu tiên Tính năng MoSCoW — Hệ thống Mặt B</title>
+  <desc id="mc-desc">Phân loại các tính năng của hệ thống Cửa hàng Đĩa than Mặt B theo 4 nhóm: Must have, Should have, Could have, Won't have.</desc>
+
+  <rect x="0" y="0" width="1200" height="720" fill="#ffffff" />
+
+  <text x="600" y="42" text-anchor="middle" fill="#000000" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">
+    Ma trận Ưu tiên Tính năng MoSCoW — Mặt B
+  </text>
+
+  <!-- 4 Quadrants -->
+  <!-- M: Top-Left -->
+  <g id="moscow-must" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" fill="#000000">
+    <rect x="40" y="68" width="548" height="296" rx="6" fill="#ffffff" stroke="#000000" stroke-width="2.2" />
+    <rect x="40" y="68" width="548" height="48" rx="6" fill="#000000" />
+    <rect x="40" y="106" width="548" height="10" fill="#000000" />
+    <text x="62" y="99" fill="#ffffff" font-size="16" font-weight="700">M · MUST HAVE (Bắt buộc phải có)</text>
+    <text x="568" y="98" text-anchor="end" fill="#ffffff" font-size="12" font-weight="500">Cốt lõi vận hành</text>
+
+    <g font-size="14" font-weight="500">
+      <text x="64" y="148">• Tìm kiếm, lọc đa tiêu chí &amp; sắp xếp đĩa than (/cua-hang)</text>
+      <text x="64" y="182">• Xem chi tiết đĩa, thông số &amp; tracklist (/dia/[slug])</text>
+      <text x="64" y="216">• Phòng nghe thử 30s (chọn bài Mặt A/B, phát / tạm dừng)</text>
+      <text x="64" y="250">• Quản lý Giỏ hàng &amp; kiểm soát số lượng theo tồn kho</text>
+      <text x="64" y="284">• Đặt hàng &amp; Thanh toán 3 bước (Thông tin → Vận chuyển → QR/COD)</text>
+      <text x="64" y="318">• Điều hướng toàn cục &amp; bố cục Responsive (Desktop / Mobile)</text>
+    </g>
+  </g>
+
+  <!-- S: Top-Right -->
+  <g id="moscow-should" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" fill="#000000">
+    <rect x="612" y="68" width="548" height="296" rx="6" fill="#ffffff" stroke="#000000" stroke-width="2.2" />
+    <rect x="612" y="68" width="548" height="48" rx="6" fill="#f4f4f5" stroke="#000000" stroke-width="2.2" />
+    <text x="634" y="99" font-size="16" font-weight="700">S · SHOULD HAVE (Nên có · Chuẩn HCI)</text>
+    <text x="1140" y="98" text-anchor="end" font-size="12" font-weight="600">Nâng cao UX</text>
+
+    <g font-size="14" font-weight="500">
+      <text x="636" y="148">• Active Filter Chips (× gỡ từng lọc) &amp; Active Nav trên Header</text>
+      <text x="636" y="182">• Phản hồi tức thì: Toast, nảy GIỎ (n), tim nảy, cross-fade</text>
+      <text x="636" y="216">• Danh sách Yêu thích (/yeu-thich) &amp; Hồ sơ Nghệ sĩ (/nghe-si)</text>
+      <text x="636" y="250">• Tài khoản (/dang-nhap, /tai-khoan): lịch sử &amp; hủy đơn nội tuyến</text>
+      <text x="636" y="284">• Tự điền tên/email khi đăng nhập &amp; Sao chép STK / Mã đơn QR</text>
+      <text x="636" y="318">• Bộ đếm bản nghe thử 30s &amp; hỗ trợ bàn phím / Reduced Motion</text>
+    </g>
+  </g>
+
+  <!-- C: Bottom-Left -->
+  <g id="moscow-could" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" fill="#000000">
+    <rect x="40" y="388" width="548" height="296" rx="6" fill="#ffffff" stroke="#000000" stroke-width="2" />
+    <rect x="40" y="388" width="548" height="48" rx="6" fill="#fafafa" stroke="#000000" stroke-width="2" />
+    <text x="62" y="419" font-size="16" font-weight="700">C · COULD HAVE (Có thể có · Điểm nhấn)</text>
+    <text x="568" y="418" text-anchor="end" font-size="12" font-weight="600">Tăng thẩm mỹ</text>
+
+    <g font-size="14" font-weight="500">
+      <text x="64" y="472">• Sân khấu đĩa than 3D WebGL tương tác chuột/cuộn tại Trang chủ</text>
+      <text x="64" y="510">• Hoạt ảnh đĩa xoay trên máy hát cổ &amp; thanh nhịp (BeatBars)</text>
+      <text x="64" y="548">• Trang Giới thiệu câu chuyện thương hiệu Mặt B (/gioi-thieu)</text>
+      <text x="64" y="586">• Tích hợp đo lường lượt truy cập Web Analytics (@vercel/analytics)</text>
+      <text x="64" y="624">• Hiệu ứng cuộn mượt (Lenis) và chuyển cảnh các khối trang chủ</text>
+    </g>
+  </g>
+
+  <!-- W: Bottom-Right -->
+  <g id="moscow-wont" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" fill="#000000">
+    <rect x="612" y="388" width="548" height="296" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.8" stroke-dasharray="7,4" />
+    <rect x="612" y="388" width="548" height="48" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.8" />
+    <text x="634" y="419" font-size="16" font-weight="700">W · WON'T HAVE THIS TIME (Chưa làm kỳ này)</text>
+    <text x="1140" y="418" text-anchor="end" font-size="12" font-weight="600">Ngoài phạm vi</text>
+
+    <g font-size="14" font-weight="500">
+      <text x="636" y="472">• Cổng thanh toán trực tuyến thật (VNPay, MoMo, thẻ ngân hàng)</text>
+      <text x="636" y="510">• Database &amp; API xác thực tài khoản Backend (hiện dùng localStorage)</text>
+      <text x="636" y="548">• Trang Quản trị (Admin CMS: nhập kho, duyệt/đổi trạng thái đơn)</text>
+      <text x="636" y="586">• Đánh giá 5 sao, bình luận &amp; theo dõi vận đơn thời gian thực</text>
+      <text x="636" y="624">• Hệ thống gợi ý AI / cá nhân hóa theo lịch sử nghe nhạc</text>
+    </g>
+  </g>
+</svg>

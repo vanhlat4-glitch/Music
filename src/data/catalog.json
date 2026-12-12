@@ -1,0 +1,2692 @@
+{
+  "genres": [
+    {
+      "slug": "v-pop",
+      "name": "V-Pop",
+      "tagline": "Nhạc Việt đương đại, từ sân khấu đến phòng thu."
+    },
+    {
+      "slug": "viet-nam-xua",
+      "name": "Việt Nam xưa",
+      "tagline": "Giọng hát một thời, tình khúc không tuổi."
+    },
+    {
+      "slug": "us-uk-pop",
+      "name": "US-UK Pop",
+      "tagline": "Những bản pop làm nên thế giới."
+    },
+    {
+      "slug": "rock",
+      "name": "Rock",
+      "tagline": "Guitar, trống và những cú bùng nổ."
+    },
+    {
+      "slug": "jazz",
+      "name": "Jazz",
+      "tagline": "Ngẫu hứng dưới ánh đèn vàng."
+    },
+    {
+      "slug": "lofi-chill",
+      "name": "Lofi & Chill",
+      "tagline": "Nhịp chậm cho buổi tối yên tĩnh."
+    },
+    {
+      "slug": "khong-loi-co-dien",
+      "name": "Không lời & Cổ điển",
+      "tagline": "Piano và dàn nhạc, không cần lời."
+    },
+    {
+      "slug": "chau-a-the-gioi",
+      "name": "Châu Á & Thế giới",
+      "tagline": "K-Pop, J-Pop, chanson và hơn thế nữa."
+    }
+  ],
+  "albums": [
+    {
+      "slug": "link-hoang-thuy-linh",
+      "title": "LINK",
+      "artistSlug": "hoang-thuy-linh",
+      "artistName": "Hoàng Thùy Linh",
+      "genre": "v-pop",
+      "format": "LP12",
+      "discs": 1,
+      "rpm": 33,
+      "year": 2022,
+      "label": "The Leader Entertainment",
+      "country": "Việt Nam",
+      "catalogNo": "MB-VP-001",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 1150000,
+      "stock": 12,
+      "coverSrc": "/covers/link-hoang-thuy-linh.jpg",
+      "accentColor": "#ec5e10",
+      "description": "Album tổng hợp màu sắc dân gian và điện tử của Hoàng Thùy Linh, với những bài hát gây tiếng vang như See Tình.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Gieo Quẻ (feat. Đen)",
+          "durationMs": 198947,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/28/73/e0287319-4f9d-73c2-d5c1-fd4104ce70ec/mzaf_16713630453923716360.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "See Tình",
+          "durationMs": 185003,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/a8/44/44a84478-ccfc-1b3a-da93-cfc7bd7d5d7a/mzaf_2803420845847594493.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "Lúc Thấy Lúc Không",
+          "durationMs": 173000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/b8/61/eeb86107-dd90-9edc-cbe9-85a373acf451/mzaf_16070980459492990411.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "A",
+          "title": "Bắt Vía (feat. Wren Evans & Mew Amazing)",
+          "durationMs": 204000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/fd/11/7efd1186-0bc3-faf7-4887-cf8915fa1c79/mzaf_13169568636062388768.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "A",
+          "title": "không một bài hát nào có thể diễn tả cảm xúc của em lúc này. (feat. Thanh Bui)",
+          "durationMs": 240500,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/78/08/de780812-4f0c-4158-d050-7e3823163d92/mzaf_13933173729562988217.plus.aac.p.m4a"
+        },
+        {
+          "no": 6,
+          "side": "B",
+          "title": "Bo Xì Bo",
+          "durationMs": 172000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/fe/e8/cdfee8ba-a934-09bb-6111-851874c5811f/mzaf_1717615676218200385.plus.aac.p.m4a"
+        },
+        {
+          "no": 7,
+          "side": "B",
+          "title": "Trưởng Nữ Chạy Trốn",
+          "durationMs": 195008,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/67/1b/71/671b71f4-1bbb-dd7b-a146-b0c03c828923/mzaf_13066682618309803402.plus.aac.p.m4a"
+        },
+        {
+          "no": 8,
+          "side": "B",
+          "title": "Đánh Đố (feat. Thanh Lam & Tùng Dương)",
+          "durationMs": 268235,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/54/bd/fb54bd13-d9ca-67ca-eba2-ac5dc6d3c1f1/mzaf_10035027945563409060.plus.aac.p.m4a"
+        },
+        {
+          "no": 9,
+          "side": "B",
+          "title": "Hạ Phỏm",
+          "durationMs": 195750,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/29/1f/af291fa4-dbfd-03ff-af28-ebd86b6d4171/mzaf_16187895519341406890.plus.aac.p.m4a"
+        }
+      ],
+      "region": "vn",
+      "itunesCollectionId": 1637486476,
+      "isFeatured": true
+    },
+    {
+      "slug": "bao-tang-cua-nuoi-tiec",
+      "title": "Bảo Tàng Của Nuối Tiếc",
+      "artistSlug": "vu",
+      "artistName": "Vũ.",
+      "genre": "v-pop",
+      "format": "LP12",
+      "discs": 1,
+      "rpm": 33,
+      "year": 2024,
+      "label": "Warner Music Vietnam",
+      "country": "Việt Nam",
+      "catalogNo": "MB-VP-002",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 1050000,
+      "stock": 8,
+      "coverSrc": "/covers/bao-tang-cua-nuoi-tiec.jpg",
+      "accentColor": "#a67d3f",
+      "description": "Album mới của Vũ. với những bản ballad dịu dàng về ký ức và nuối tiếc, hợp để nghe một mình vào buổi tối.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Nếu Những Tiếc Nuối",
+          "durationMs": 260488,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/67/64/b1676405-b07e-3a74-f6e0-77c2454f4e08/mzaf_2729207803535829398.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "Mùa Mưa Ấy",
+          "durationMs": 228066,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/6f/8c/a26f8ced-5547-3455-30f3-5847987e8f91/mzaf_13563643339620386895.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "Ngồi Chờ Trong Vấn Vương",
+          "durationMs": 201695,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/80/90/2e809058-bc70-9156-bc9f-4690b4457e8e/mzaf_12620117626785562767.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "A",
+          "title": "Dành Hết Xuân Thì Để Chờ Nhau",
+          "durationMs": 288195,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/df/8e/45df8ed0-ffe1-ca34-77b1-361e3f8f6fbe/mzaf_2684153771796768682.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "A",
+          "title": "Và Em Sẽ Luôn Là Người Tôi Yêu Nhất",
+          "durationMs": 257609,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/f8/d3/1df8d3b0-7abc-3c53-41a6-a1444ad2de72/mzaf_14822673571486071793.plus.aac.p.m4a"
+        },
+        {
+          "no": 6,
+          "side": "B",
+          "title": "Những Chuyến Bay",
+          "durationMs": 273155,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/f9/ec/08f9ecd0-9312-1675-c9b1-df6a26eb92b8/mzaf_8429259544448783870.plus.aac.p.m4a"
+        },
+        {
+          "no": 7,
+          "side": "B",
+          "title": "Mây Khóc Vì Điều Gì",
+          "durationMs": 214295,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/b1/a4/34b1a492-7886-5845-243c-94ea3061f1eb/mzaf_6876457816690539431.plus.aac.p.m4a"
+        },
+        {
+          "no": 8,
+          "side": "B",
+          "title": "Những Lời Hứa Bỏ Quên",
+          "durationMs": 236263,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/24/1f/ce241f90-145f-e9b3-a47f-3e6b21f67b31/mzaf_11270906712368207355.plus.aac.p.m4a"
+        },
+        {
+          "no": 9,
+          "side": "B",
+          "title": "Không Yêu Em Thì Yêu Ai?",
+          "durationMs": 232647,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0b/16/42/0b1642bb-568b-246b-bb3f-c590a0661bf8/mzaf_169978012275113540.plus.aac.p.m4a"
+        },
+        {
+          "no": 10,
+          "side": "B",
+          "title": "Bình Yên",
+          "durationMs": 195975,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/a2/56/90a25641-427c-b256-2041-b0f369a462eb/mzaf_6618240867245065073.plus.aac.p.m4a"
+        }
+      ],
+      "region": "vn",
+      "itunesCollectionId": 1770496699,
+      "isFeatured": false
+    },
+    {
+      "slug": "dua-nhau-di-tron-chill",
+      "title": "Đưa Nhau Đi Trốn (Chill Version)",
+      "artistSlug": "den",
+      "artistName": "Đen",
+      "genre": "v-pop",
+      "format": "SINGLE7",
+      "discs": 1,
+      "rpm": 45,
+      "year": 2015,
+      "label": "Đen Vâu",
+      "country": "Việt Nam",
+      "catalogNo": "MB-VP-003S",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 520000,
+      "stock": 15,
+      "coverSrc": "/covers/dua-nhau-di-tron-chill.jpg",
+      "accentColor": "#a6803f",
+      "description": "Bản chill của ca khúc rap tình cảm nổi tiếng, ép trên đĩa 7 inch 45 vòng/phút.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Đưa Nhau Đi Trốn (Chill Version)",
+          "durationMs": 241959,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/26/82/a22682bf-65b6-8f28-9cb9-5fa6a8f25322/mzaf_2069707769944586224.plus.aac.p.m4a"
+        }
+      ],
+      "region": "vn",
+      "itunesCollectionId": 1637380022,
+      "isFeatured": false
+    },
+    {
+      "slug": "tinh-nho-khanh-ly",
+      "title": "Tình Nhớ",
+      "artistSlug": "khanh-ly",
+      "artistName": "Khánh Ly",
+      "genre": "viet-nam-xua",
+      "format": "LP12",
+      "discs": 1,
+      "rpm": 33,
+      "year": 1992,
+      "label": "Khánh Ly Productions",
+      "country": "Việt Nam",
+      "catalogNo": "MB-VX-001",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 1290000,
+      "stock": 6,
+      "coverSrc": "/covers/tinh-nho-khanh-ly.jpg",
+      "accentColor": "#bdae52",
+      "description": "Tuyển tập những tình khúc qua giọng ca Khánh Ly, trầm buồn và da diết như một buổi chiều Sài Gòn xưa.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Dấu Chân Địa Đàng",
+          "durationMs": 289507,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/80/1e/cd801e27-a36c-e2ab-1c42-634f79399e58/mzaf_2717533810348594222.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "Tình Nhớ",
+          "durationMs": 334827,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/60/c3/4060c308-5c74-1bd0-ba2b-4d19a88608dd/mzaf_15922075792569321558.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "Em Hãy Ngủ Đi",
+          "durationMs": 247173,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/c1/a4/73c1a403-40e2-717e-3316-73f665866db6/mzaf_16068865058389439575.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "A",
+          "title": "Vẫn Nhớ Cuộc Đời",
+          "durationMs": 265000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/25/73/e225737f-0110-8de3-24d8-8fd08ff6ca8d/mzaf_10415095204950041381.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "A",
+          "title": "Nắng Thủy Tinh",
+          "durationMs": 350827,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/34/10/713410ba-c16f-b81f-bfe5-a107ba28971a/mzaf_13373148927177897588.plus.aac.p.m4a"
+        },
+        {
+          "no": 6,
+          "side": "A",
+          "title": "Tình Xa",
+          "durationMs": 322173,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/84/ad/6184adf2-a19d-d110-6b0d-f4b0bf90d647/mzaf_8324991593419481956.plus.aac.p.m4a"
+        },
+        {
+          "no": 7,
+          "side": "A",
+          "title": "Diễm Xưa",
+          "durationMs": 306000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/bc/ac/44bcaceb-2729-7b2d-7ee5-5eacc8f0b0ae/mzaf_14367472107743855368.plus.aac.p.m4a"
+        },
+        {
+          "no": 8,
+          "side": "B",
+          "title": "Hãy Khóc Đi Em",
+          "durationMs": 272000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/1c/8c/c71c8c6d-3129-67b6-1df4-0ad1f6f3bdeb/mzaf_8262694451347879921.plus.aac.p.m4a"
+        },
+        {
+          "no": 9,
+          "side": "B",
+          "title": "Cát Bụi",
+          "durationMs": 296000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/80/50/05805025-35d3-c66f-03c9-029ff9fc98c9/mzaf_1945815712909687190.plus.aac.p.m4a"
+        },
+        {
+          "no": 10,
+          "side": "B",
+          "title": "Em Đã Cho Tôi Bầu Trời",
+          "durationMs": 280493,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/64/75/3a6475d4-4496-d4b3-13df-206971e6c00c/mzaf_5449945238369949606.plus.aac.p.m4a"
+        },
+        {
+          "no": 11,
+          "side": "B",
+          "title": "Còn Có Bao Ngày",
+          "durationMs": 234000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/9e/87/ef9e871f-d863-8ac1-d949-3a29534c3059/mzaf_13561896418679097521.plus.aac.p.m4a"
+        },
+        {
+          "no": 12,
+          "side": "B",
+          "title": "Tạ Ơn",
+          "durationMs": 344507,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/5e/82/e75e8273-e03a-7bc4-1bca-4992675dc945/mzaf_17052603477962505301.plus.aac.p.m4a"
+        },
+        {
+          "no": 13,
+          "side": "B",
+          "title": "Cỏ Xót Xa Đưa",
+          "durationMs": 246000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/c4/b1/3fc4b1c0-2f44-ba5e-31c5-1ae5b4e61420/mzaf_4384407205424442923.plus.aac.p.m4a"
+        },
+        {
+          "no": 14,
+          "side": "B",
+          "title": "Xa Dấu Mặt Trời",
+          "durationMs": 270160,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/cb/9c/1fcb9c80-9c30-6ee8-92af-4b88d4696061/mzaf_1080174260303633286.plus.aac.p.m4a"
+        }
+      ],
+      "region": "vn",
+      "itunesCollectionId": 1601354412,
+      "isFeatured": true
+    },
+    {
+      "slug": "tac-pham-de-doi-le-thu",
+      "title": "Tác Phẩm Để Đời",
+      "artistSlug": "le-thu",
+      "artistName": "Lệ Thu",
+      "genre": "viet-nam-xua",
+      "format": "LP12",
+      "discs": 1,
+      "rpm": 33,
+      "year": 1989,
+      "label": "Lệ Thu Productions",
+      "country": "Việt Nam",
+      "catalogNo": "MB-VX-002",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 1190000,
+      "stock": 0,
+      "coverSrc": "/covers/tac-pham-de-doi-le-thu.jpg",
+      "accentColor": "#bd8434",
+      "description": "Những ca khúc để đời của Lệ Thu, giọng hát sang và ấm của nhạc tiền chiến và nhạc vàng.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Nước Mắt Mùa Thu",
+          "durationMs": 265975,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/74/1b/8f/741b8f97-c591-ce76-d28d-5a4e9a615dee/mzaf_4361337040844524058.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "Nửa Hồn Thương Đau",
+          "durationMs": 255397,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/7a/76/47/7a7647ea-ef68-b91c-a3b1-aa603bbbbf0d/mzaf_5516401732144541041.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "Sang Ngang",
+          "durationMs": 284628,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/32/3e/f1/323ef1cf-d775-f5d3-3868-a3d0a34a0eb3/mzaf_11107416135284278911.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "A",
+          "title": "Hạ Trắng",
+          "durationMs": 267594,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/ee/5e/06/ee5e06df-d599-7a70-60b3-d86c8f11078c/mzaf_4397940697835431177.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "A",
+          "title": "Nếu Một Mai Em Sẽ Qua Đời",
+          "durationMs": 254888,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/d9/85/d3/d985d3a6-6222-87a2-e222-75354d0e7f03/mzaf_114632056059749361.plus.aac.p.m4a"
+        },
+        {
+          "no": 6,
+          "side": "A",
+          "title": "Ngậm Ngùi",
+          "durationMs": 218283,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/85/d4/25/85d425a9-11bb-0d49-389a-2c1f274d4ba3/mzaf_5129060130932613794.plus.aac.p.m4a"
+        },
+        {
+          "no": 7,
+          "side": "A",
+          "title": "Một Lần Cuối",
+          "durationMs": 258860,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/18/62/5f/18625fef-be54-5a2b-1ab8-50bde9c4f3aa/mzaf_10283562453364809548.plus.aac.p.m4a"
+        },
+        {
+          "no": 8,
+          "side": "A",
+          "title": "Trả Lại Em Yêu",
+          "durationMs": 178789,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/c3/ae/23/c3ae236e-ae65-46d1-3489-aeb8720855fe/mzaf_13977358090772731159.plus.aac.p.m4a"
+        },
+        {
+          "no": 9,
+          "side": "A",
+          "title": "Đừng Bỏ Em Một Mình",
+          "durationMs": 302415,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/77/25/42/7725421b-a7b4-5a15-8073-fb1cd116b8af/mzaf_18195972600610708868.plus.aac.p.m4a"
+        },
+        {
+          "no": 10,
+          "side": "A",
+          "title": "Như Cánh Vạc Bay",
+          "durationMs": 275976,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/8a/c5/b5/8ac5b593-80e7-a702-7580-98156a26f34f/mzaf_8139298070366079223.plus.aac.p.m4a"
+        },
+        {
+          "no": 11,
+          "side": "B",
+          "title": "Mùa Thu Chết",
+          "durationMs": 246933,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/93/9e/e0/939ee0c1-2ede-1a0e-05de-3366a623c255/mzaf_2451521876627607509.plus.aac.p.m4a"
+        },
+        {
+          "no": 12,
+          "side": "B",
+          "title": "Hoài Cảm",
+          "durationMs": 302188,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/73/fa/cd/73facdde-b136-e9e8-473e-c8095f960a66/mzaf_14622425165921915054.plus.aac.p.m4a"
+        },
+        {
+          "no": 13,
+          "side": "B",
+          "title": "Hẹn Hò",
+          "durationMs": 273331,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/42/61/5d/42615d17-cd1b-7df9-0499-fd2f91ed4a0b/mzaf_6366981168563517332.plus.aac.p.m4a"
+        },
+        {
+          "no": 14,
+          "side": "B",
+          "title": "Xin Còn Gọi Tên Nhau",
+          "durationMs": 196347,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/d8/3b/fe/d83bfee5-c314-674d-f812-4e62e46362cb/mzaf_2345636930999529060.plus.aac.p.m4a"
+        },
+        {
+          "no": 15,
+          "side": "B",
+          "title": "Vết Lăn Trầm",
+          "durationMs": 194231,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/83/17/28/831728b1-e947-2240-cd38-54ce278d359b/mzaf_2672003126466128322.plus.aac.p.m4a"
+        },
+        {
+          "no": 16,
+          "side": "B",
+          "title": "Dấu Chân Địa Đàng",
+          "durationMs": 236545,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/a7/fd/fb/a7fdfbb6-6ecb-102f-9e54-9ceb712b8127/mzaf_5273292611055403439.plus.aac.p.m4a"
+        },
+        {
+          "no": 17,
+          "side": "B",
+          "title": "Rồi Mai Tôi Đưa Em",
+          "durationMs": 219768,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/71/05/63/71056390-de99-613e-c4f1-2d7539520727/mzaf_16422894767864966327.plus.aac.p.m4a"
+        },
+        {
+          "no": 18,
+          "side": "B",
+          "title": "Tình Khúc Thứ Nhất",
+          "durationMs": 343560,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/d1/a3/fe/d1a3feac-29b0-0ba3-afa8-73de63ee56d9/mzaf_17870052755527785983.plus.aac.p.m4a"
+        },
+        {
+          "no": 19,
+          "side": "B",
+          "title": "Hương Xưa",
+          "durationMs": 307495,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/4a/09/05/4a0905f7-da1b-2481-c92a-fd89a8ea5ce6/mzaf_1186885588762405577.plus.aac.p.m4a"
+        },
+        {
+          "no": 20,
+          "side": "B",
+          "title": "Dạ Khúc",
+          "durationMs": 261899,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/b1/69/e0/b169e03e-8864-bded-beef-e91935a38f42/mzaf_6474628938951794263.plus.aac.p.m4a"
+        }
+      ],
+      "region": "vn",
+      "itunesCollectionId": 1560959623,
+      "isFeatured": false
+    },
+    {
+      "slug": "ngay-xua-hoang-thi-thai-thanh",
+      "title": "Ngày Xưa Hoàng Thị",
+      "artistSlug": "thai-thanh",
+      "artistName": "Thái Thanh",
+      "genre": "viet-nam-xua",
+      "format": "LP12",
+      "discs": 1,
+      "rpm": 33,
+      "year": 2000,
+      "label": "Diễm Xưa Productions",
+      "country": "Việt Nam",
+      "catalogNo": "MB-VX-003",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 1090000,
+      "stock": 5,
+      "coverSrc": "/covers/ngay-xua-hoang-thi-thai-thanh.jpg",
+      "accentColor": "#ad6539",
+      "description": "Giọng ca Thái Thanh trong những bản nhạc về một thời đã xa, trong trẻo và đầy hoài niệm.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Ngày Xưa Hoàng Thị",
+          "durationMs": 395640,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/25/47/5e/25475e3c-b546-ce04-06dc-9dd8c1a46684/mzaf_16512963362031298700.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "Nửa Hồn Thương Đau",
+          "durationMs": 264933,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/9b/bd/c7/9bbdc7dd-04a0-7564-d8d8-915bf1f99633/mzaf_9997919374337503607.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "Ngọc Lan",
+          "durationMs": 359987,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/71/5e/2f/715e2fb9-7564-f1d4-1635-7b8c3c3c8771/mzaf_4142688021869995491.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "A",
+          "title": "Tình Ca",
+          "durationMs": 501893,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fb/9e/8e/fb9e8e1f-1fcc-8d9e-3c36-4482ed044878/mzaf_11666008660002777492.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "A",
+          "title": "Mùa Thu Không Trở Lại",
+          "durationMs": 406227,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/39/c4/a8/39c4a881-e5e3-85a1-9e59-5f702c64e6df/mzaf_16309671293970512908.plus.aac.p.m4a"
+        },
+        {
+          "no": 6,
+          "side": "B",
+          "title": "Nghìn Trùng Xa Cách",
+          "durationMs": 358853,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/98/23/cc/9823cc2f-5dc1-90f0-c115-89aadbaf431a/mzaf_13602104646514205459.plus.aac.p.m4a"
+        },
+        {
+          "no": 7,
+          "side": "B",
+          "title": "Tình Cầm",
+          "durationMs": 221160,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/fb/a5/ba/fba5ba91-b593-457d-8f4f-d1eaa7fbb063/mzaf_11636489787415907852.plus.aac.p.m4a"
+        },
+        {
+          "no": 8,
+          "side": "B",
+          "title": "Mầu Kỷ Niệm",
+          "durationMs": 328093,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/84/cf/6c/84cf6c81-f54a-72c8-ff68-fa5bd2739822/mzaf_11121200311082150504.plus.aac.p.m4a"
+        },
+        {
+          "no": 9,
+          "side": "B",
+          "title": "Bến Cũ (Biệt Ly)",
+          "durationMs": 439213,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/88/73/d9/8873d99e-e82c-dfb6-6b28-5ecec48d8e0e/mzaf_10222600017048614238.plus.aac.p.m4a"
+        }
+      ],
+      "region": "vn",
+      "itunesCollectionId": 1702124724,
+      "isFeatured": false
+    },
+    {
+      "slug": "1989-taylor-swift",
+      "title": "1989",
+      "artistSlug": "taylor-swift",
+      "artistName": "Taylor Swift",
+      "genre": "us-uk-pop",
+      "format": "LP12",
+      "discs": 1,
+      "rpm": 33,
+      "year": 2014,
+      "label": "Big Machine Records",
+      "country": "Hoa Kỳ",
+      "catalogNo": "MB-UP-001",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 1350000,
+      "stock": 10,
+      "coverSrc": "/covers/1989-taylor-swift.jpg",
+      "accentColor": "#ceaf7e",
+      "description": "Album pop chói sáng của Taylor Swift với Shake It Off, Blank Space và Style.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Welcome To New York",
+          "durationMs": 212600,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/f2/da/44f2daa3-2376-438a-02e8-bdb3ce32b37c/mzaf_13441752673723468494.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "Blank Space",
+          "durationMs": 231833,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/b4/f6/97b4f65f-f334-771c-a4f5-5e7b9b42634f/mzaf_17056874752218225925.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "Style",
+          "durationMs": 231000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/97/e5/e797e534-4b92-1ede-116f-78565732fb8b/mzaf_6239584281452429330.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "A",
+          "title": "Out of the Woods",
+          "durationMs": 235800,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/4b/66/714b6697-1a29-8121-3a5f-51bcaef5ca86/mzaf_84547397048034685.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "A",
+          "title": "All You Had To Do Was Stay",
+          "durationMs": 193289,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/1c/0f/c71c0f65-21ef-2472-2109-f9d06a303ee0/mzaf_17672638822219365494.plus.aac.p.m4a"
+        },
+        {
+          "no": 6,
+          "side": "A",
+          "title": "Shake It Off",
+          "durationMs": 219209,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/86/32/048632f7-a5c5-0f5d-6213-a9e89c3a99b3/mzaf_8458239339293825693.plus.aac.p.m4a"
+        },
+        {
+          "no": 7,
+          "side": "A",
+          "title": "I Wish You Would",
+          "durationMs": 207435,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/62/0f/cb620f68-a07a-29b3-2566-d564d5c05c4e/mzaf_10454815901458313045.plus.aac.p.m4a"
+        },
+        {
+          "no": 8,
+          "side": "B",
+          "title": "Bad Blood",
+          "durationMs": 211933,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/0c/b6/290cb6f1-ddc6-a36c-e120-753c175152d8/mzaf_9436312145049158466.plus.aac.p.m4a"
+        },
+        {
+          "no": 9,
+          "side": "B",
+          "title": "Wildest Dreams",
+          "durationMs": 220433,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/91/84/d0918464-ed0d-eed2-89bd-1d3b2ebe85c5/mzaf_5128468383438758741.plus.aac.p.m4a"
+        },
+        {
+          "no": 10,
+          "side": "B",
+          "title": "How You Get the Girl",
+          "durationMs": 247533,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/30/3d/73303dc9-a77c-f60e-7716-36141f57abce/mzaf_1737790061706116001.plus.aac.p.m4a"
+        },
+        {
+          "no": 11,
+          "side": "B",
+          "title": "This Love",
+          "durationMs": 250100,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/b1/6c/2ab16c11-3d92-c19f-9890-0e10a41666d7/mzaf_2857621706315634879.plus.aac.p.m4a"
+        },
+        {
+          "no": 12,
+          "side": "B",
+          "title": "I Know Places",
+          "durationMs": 195700,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/49/e1/4049e177-a571-0913-a48d-46b902a35b92/mzaf_11463630883470304800.plus.aac.p.m4a"
+        },
+        {
+          "no": 13,
+          "side": "B",
+          "title": "Clean",
+          "durationMs": 271000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/87/58/60875866-eed8-2421-8822-fac84fe8f2a9/mzaf_3063878246971590341.plus.aac.p.m4a"
+        }
+      ],
+      "region": "intl",
+      "itunesCollectionId": 1440935467,
+      "isFeatured": true
+    },
+    {
+      "slug": "21-adele",
+      "title": "21",
+      "artistSlug": "adele",
+      "artistName": "Adele",
+      "genre": "us-uk-pop",
+      "format": "LP12",
+      "discs": 1,
+      "rpm": 33,
+      "year": 2011,
+      "label": "XL Recordings Ltd",
+      "country": "Anh",
+      "catalogNo": "MB-UP-002",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 1240000,
+      "stock": 9,
+      "coverSrc": "/covers/21-adele.jpg",
+      "accentColor": "#c8872b",
+      "description": "Album soul-pop đẫm cảm xúc với Rolling in the Deep và Someone Like You.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Rolling In the Deep",
+          "durationMs": 228093,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/ab/e5/84abe549-c9d6-3de2-cdd0-90e9256a637e/mzaf_7958095177960014950.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "Rumour Has It",
+          "durationMs": 223267,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/3b/bb/343bbbcd-7566-1c74-f113-2dfa6eaadd35/mzaf_1438841618222605760.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "Turning Tables",
+          "durationMs": 250000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/d8/09/06d80978-5e76-2521-5be3-881653b081aa/mzaf_10939451443530491575.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "A",
+          "title": "Don't You Remember",
+          "durationMs": 243200,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/03/33/89033346-f1dd-7c08-89a5-10c3c84fa16f/mzaf_1545324247931381849.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "A",
+          "title": "Set Fire to the Rain",
+          "durationMs": 242974,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/4c/48/b54c484a-39ff-a68f-4673-5080b5a144d9/mzaf_3109465133967708144.plus.aac.p.m4a"
+        },
+        {
+          "no": 6,
+          "side": "A",
+          "title": "He Won't Go",
+          "durationMs": 278040,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fa/f4/4e/faf44e1e-752f-a617-7069-33918c76807d/mzaf_8668743977707533051.plus.aac.p.m4a"
+        },
+        {
+          "no": 7,
+          "side": "B",
+          "title": "Take It All",
+          "durationMs": 228293,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/05/0d/fe050dde-eb33-8678-eebc-61680915b001/mzaf_13691553868419433980.plus.aac.p.m4a"
+        },
+        {
+          "no": 8,
+          "side": "B",
+          "title": "I'll Be Waiting",
+          "durationMs": 241351,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/55/a1/2755a133-bdbf-5325-da2e-e09ab57ba60d/mzaf_7279206235831772028.plus.aac.p.m4a"
+        },
+        {
+          "no": 9,
+          "side": "B",
+          "title": "One and Only",
+          "durationMs": 348227,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/30/80/15308008-03af-b65c-097a-7c7485e0f092/mzaf_2134158824874572055.plus.aac.p.m4a"
+        },
+        {
+          "no": 10,
+          "side": "B",
+          "title": "Lovesong",
+          "durationMs": 316240,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/4b/bb/204bbb2f-9f43-4ae1-8d3e-92f7bfa6288a/mzaf_8140043482705344038.plus.aac.p.m4a"
+        },
+        {
+          "no": 11,
+          "side": "B",
+          "title": "Someone Like You",
+          "durationMs": 285240,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/7c/82/cc7c82b6-0f0c-a362-952f-6389dbc603ba/mzaf_15156534524546439842.plus.aac.p.m4a"
+        },
+        {
+          "no": 12,
+          "side": "B",
+          "title": "I Found a Boy (Bonus Track)",
+          "durationMs": 217339,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/6f/5f/6d6f5f9f-2726-a716-e498-3156b27c729b/mzaf_3111719513433194626.plus.aac.p.m4a"
+        }
+      ],
+      "region": "intl",
+      "itunesCollectionId": 403037872,
+      "isFeatured": false
+    },
+    {
+      "slug": "bad-habits-ed-sheeran",
+      "title": "Bad Habits",
+      "artistSlug": "ed-sheeran",
+      "artistName": "Ed Sheeran",
+      "genre": "us-uk-pop",
+      "format": "SINGLE7",
+      "discs": 1,
+      "rpm": 45,
+      "year": 2021,
+      "label": "Asylum Records UK",
+      "country": "Anh",
+      "catalogNo": "MB-UP-003S",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 490000,
+      "stock": 20,
+      "coverSrc": "/covers/bad-habits-ed-sheeran.jpg",
+      "accentColor": "#da130b",
+      "description": "Đĩa đơn synth-pop sôi động của Ed Sheeran, ép trên đĩa 7 inch.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Bad Habits",
+          "durationMs": 230747,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/08/5d/f2085d7c-a4d0-451b-4d1d-ccc3057ab6e2/mzaf_11771336260379351390.plus.aac.p.m4a"
+        }
+      ],
+      "region": "intl",
+      "itunesCollectionId": 1571330207,
+      "isFeatured": false
+    },
+    {
+      "slug": "a-night-at-the-opera-queen",
+      "title": "A Night At The Opera",
+      "artistSlug": "queen",
+      "artistName": "Queen",
+      "genre": "rock",
+      "format": "LP12",
+      "discs": 1,
+      "rpm": 33,
+      "year": 1975,
+      "label": "Hollywood Records",
+      "country": "Anh",
+      "catalogNo": "MB-RK-001",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 1390000,
+      "stock": 7,
+      "coverSrc": "/covers/a-night-at-the-opera-queen.jpg",
+      "accentColor": "#c99f58",
+      "description": "Album có Bohemian Rhapsody, tuyệt tác của Queen và của lịch sử rock.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Death On Two Legs (Dedicated To...)",
+          "durationMs": 223094,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/28/20/5e28200b-038e-0103-74e4-d42b830f63be/mzaf_9707247292846353614.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "Lazing On A Sunday Afternoon",
+          "durationMs": 67226,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/ce/a6/21cea627-93b0-2ea8-0fdc-da741c2daf5d/mzaf_16670840482155527016.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "I'm In Love With My Car",
+          "durationMs": 185067,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/c3/28/cec328be-123e-4676-0b56-979da8b0607a/mzaf_2487985145306024596.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "A",
+          "title": "You're My Best Friend",
+          "durationMs": 172424,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/ea/ba/46eabae0-f3c5-4922-ff11-98d74071b883/mzaf_3268199874735136391.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "A",
+          "title": "'39",
+          "durationMs": 210643,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/e0/74/52e074b4-2e24-e215-a91a-dffb863cad13/mzaf_12226798629381086838.plus.aac.p.m4a"
+        },
+        {
+          "no": 6,
+          "side": "A",
+          "title": "Sweet Lady",
+          "durationMs": 243867,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/97/22/0497229c-6919-778e-2180-c4f069a10c76/mzaf_18144816650663438250.plus.aac.p.m4a"
+        },
+        {
+          "no": 7,
+          "side": "B",
+          "title": "Seaside Rendezvous",
+          "durationMs": 139879,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/21/ec/7b21ec89-d918-0fab-cb5f-12fbedcde743/mzaf_15290382995348942150.plus.aac.p.m4a"
+        },
+        {
+          "no": 8,
+          "side": "B",
+          "title": "The Prophet's Song",
+          "durationMs": 500786,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a2/49/fe/a249fe5a-b7bb-c3f2-41f1-7790c9e20c8b/mzaf_12400665953356831155.plus.aac.p.m4a"
+        },
+        {
+          "no": 9,
+          "side": "B",
+          "title": "Love Of My Life",
+          "durationMs": 219055,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/c7/a3/6fc7a31c-7a1e-41a8-1548-af881c44d4ed/mzaf_13234219584251779565.plus.aac.p.m4a"
+        },
+        {
+          "no": 10,
+          "side": "B",
+          "title": "Good Company",
+          "durationMs": 203440,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/63/43/0263430c-6e0e-14a0-e906-cc752b3819b2/mzaf_12398372955988772681.plus.aac.p.m4a"
+        },
+        {
+          "no": 11,
+          "side": "B",
+          "title": "Bohemian Rhapsody",
+          "durationMs": 354320,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/4e/34/bb4e34c4-4ab4-3e20-f540-ab21d4ffaeec/mzaf_4435862130650849095.plus.aac.p.m4a"
+        },
+        {
+          "no": 12,
+          "side": "B",
+          "title": "God Save the Queen",
+          "durationMs": 75131,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/e1/d1/aee1d187-9432-c20d-ebac-e0253af31536/mzaf_6001383918450165862.plus.aac.p.m4a"
+        }
+      ],
+      "region": "intl",
+      "itunesCollectionId": 6781023399,
+      "isFeatured": true
+    },
+    {
+      "slug": "mtv-unplugged-in-new-york-nirvana",
+      "title": "MTV Unplugged In New York (Live Acoustic)",
+      "artistSlug": "nirvana",
+      "artistName": "Nirvana",
+      "genre": "rock",
+      "format": "LP12",
+      "discs": 1,
+      "rpm": 33,
+      "year": 1994,
+      "label": "UMG Recordings, Inc.",
+      "country": "Hoa Kỳ",
+      "catalogNo": "MB-RK-002",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 1180000,
+      "stock": 0,
+      "coverSrc": "/covers/mtv-unplugged-in-new-york-nirvana.jpg",
+      "accentColor": "#c15b68",
+      "description": "Buổi biểu diễn acoustic thu âm trực tiếp, mộc và đau đáu của Nirvana.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "About a Girl (Live Acoustic)",
+          "durationMs": 218000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/81/5f/29815fb5-3bee-196d-b23e-8eebd33f4969/mzaf_8432476780808121556.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "Come As You Are (Live Acoustic)",
+          "durationMs": 253907,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/a3/1c/a5a31c7b-709b-8518-d39f-deb776d06eaf/mzaf_9744333989581019517.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "Jesus Doesn't Want Me for a Sunbeam (Live Acoustic)",
+          "durationMs": 277267,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/9b/44/229b44da-771c-eaa3-4386-641d0055eb1a/mzaf_5865941368302490700.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "A",
+          "title": "The Man Who Sold the World (Live Acoustic)",
+          "durationMs": 261093,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/dd/7d/e5dd7db8-6b62-b4ff-f749-cdc5de368793/mzaf_17046380605655525749.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "A",
+          "title": "Pennyroyal Tea (Live Acoustic)",
+          "durationMs": 220507,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/e7/c3/9ae7c345-b7ba-d0f3-bbbe-2cd5992c8f9d/mzaf_14073725269733282552.plus.aac.p.m4a"
+        },
+        {
+          "no": 6,
+          "side": "A",
+          "title": "Dumb (Live Acoustic)",
+          "durationMs": 172933,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/7b/d4/2a7bd4c1-70a1-5c41-5e11-fb8c61e5caf3/mzaf_12831409827828410534.plus.aac.p.m4a"
+        },
+        {
+          "no": 7,
+          "side": "A",
+          "title": "Polly (Live Acoustic)",
+          "durationMs": 196467,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/04/fb/4a/04fb4a92-1472-a57d-9dac-0debc9d9c362/mzaf_218889737571131276.plus.aac.p.m4a"
+        },
+        {
+          "no": 8,
+          "side": "B",
+          "title": "On a Plain (Live Acoustic)",
+          "durationMs": 224733,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/92/21/dd922162-4584-77d7-51b2-ed5aca21e714/mzaf_17062315394565605019.plus.aac.p.m4a"
+        },
+        {
+          "no": 9,
+          "side": "B",
+          "title": "Something In the Way (Live Acoustic)",
+          "durationMs": 241533,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/88/7b/e8887b44-fe45-d8a2-661e-48c0687c089d/mzaf_10345445753113971534.plus.aac.p.m4a"
+        },
+        {
+          "no": 10,
+          "side": "B",
+          "title": "Plateau (Live Acoustic)",
+          "durationMs": 218133,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/57/24/6b5724c1-ee50-4337-9003-5dd29fc953ee/mzaf_14961077864309758659.plus.aac.p.m4a"
+        },
+        {
+          "no": 11,
+          "side": "B",
+          "title": "Oh, Me (Live Acoustic)",
+          "durationMs": 206160,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/f5/22/05f52227-e2dd-35c7-af59-3f1b4298a5bb/mzaf_5329837725712310446.plus.aac.p.m4a"
+        },
+        {
+          "no": 12,
+          "side": "B",
+          "title": "Lake of Fire (Live Acoustic)",
+          "durationMs": 175973,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/44/4b/db444b42-db0e-fcf1-cba8-4c0ef4ddf8de/mzaf_4770629432194014710.plus.aac.p.m4a"
+        },
+        {
+          "no": 13,
+          "side": "B",
+          "title": "All Apologies (Live Acoustic)",
+          "durationMs": 263227,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a6/ee/f3/a6eef3d1-eaf8-6df5-e5ea-90dc35479d96/mzaf_6271522583779091323.plus.aac.p.m4a"
+        },
+        {
+          "no": 14,
+          "side": "B",
+          "title": "Where Did You Sleep Last Night (Live Acoustic)",
+          "durationMs": 306067,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/49/ee/3449eea4-5ba9-32b9-a0ed-789e2af7ca7c/mzaf_11895617767092305084.plus.aac.p.m4a"
+        }
+      ],
+      "region": "intl",
+      "itunesCollectionId": 1440892370,
+      "isFeatured": false
+    },
+    {
+      "slug": "wish-you-were-here-pink-floyd",
+      "title": "Wish You Were Here",
+      "artistSlug": "pink-floyd",
+      "artistName": "Pink Floyd",
+      "genre": "rock",
+      "format": "LP12",
+      "discs": 1,
+      "rpm": 33,
+      "year": 1975,
+      "label": "Pink Floyd Music Ltd.",
+      "country": "Anh",
+      "catalogNo": "MB-RK-003",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 1320000,
+      "stock": 6,
+      "coverSrc": "/covers/wish-you-were-here-pink-floyd.jpg",
+      "accentColor": "#7e9dce",
+      "description": "Album progressive rock kinh điển của Pink Floyd, nổi bật với Shine On You Crazy Diamond.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Shine On You Crazy Diamond, Pts. 1-5",
+          "durationMs": 814800,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/da/7a/6ada7ac2-f2a3-dba5-d2a4-b0dfbda9d4e0/mzaf_17383746587171584872.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "Welcome to the Machine",
+          "durationMs": 450707,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/cb/91/4dcb9171-f211-9cdf-c702-0fb68853c6aa/mzaf_10653579218533401657.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "Have a Cigar",
+          "durationMs": 307400,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/83/78/1d837818-ce05-2fc9-76be-3b9050e61d5d/mzaf_10807137204805942680.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "B",
+          "title": "Wish You Were Here",
+          "durationMs": 338467,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/73/b0/ca73b075-9f43-5ba2-4a9c-494d2e2b1d6e/mzaf_16835053037302358726.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "B",
+          "title": "Shine On You Crazy Diamond, Pts. 6-9",
+          "durationMs": 745080,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/4d/ca/f64dca5a-ee09-165e-8344-434f7cf6b57b/mzaf_2549862962447717735.plus.aac.p.m4a"
+        }
+      ],
+      "region": "intl",
+      "itunesCollectionId": 1065973975,
+      "isFeatured": false
+    },
+    {
+      "slug": "kind-of-blue-miles-davis",
+      "title": "Kind of Blue",
+      "artistSlug": "miles-davis",
+      "artistName": "Miles Davis",
+      "genre": "jazz",
+      "format": "LP12",
+      "discs": 1,
+      "rpm": 33,
+      "year": 1959,
+      "label": "Columbia / Sony Music",
+      "country": "Hoa Kỳ",
+      "catalogNo": "MB-JZ-001",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 1280000,
+      "stock": 8,
+      "coverSrc": "/covers/kind-of-blue-miles-davis.jpg",
+      "accentColor": "#c8872b",
+      "description": "Album jazz bán chạy nhất mọi thời đại, với So What và Blue in Green.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "So What",
+          "durationMs": 547983,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/e8/0a/54e80a8b-1d60-6b59-e908-6fd65c4ff783/mzaf_2469862574651846302.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "Freddie Freeloader",
+          "durationMs": 588411,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/a1/16/47a116d0-40e5-a1ed-6a52-d8af1e21deb0/mzaf_8345337894870074911.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "Blue In Green",
+          "durationMs": 335939,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/5d/60/af5d603d-d0db-c066-3fe6-54bb2b51bdfb/mzaf_1714770531795139058.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "B",
+          "title": "All Blues",
+          "durationMs": 692897,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/fd/e6/68fde6cb-d822-989b-b355-66cf8f8a67a4/mzaf_15826989764965426693.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "B",
+          "title": "Flamenco Sketches",
+          "durationMs": 561105,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/50/34/f15034d6-05e2-952c-3e86-f767c079c8bb/mzaf_6910963868402689544.plus.aac.p.m4a"
+        }
+      ],
+      "region": "intl",
+      "itunesCollectionId": 268443092,
+      "isFeatured": true
+    },
+    {
+      "slug": "come-away-with-me-norah-jones",
+      "title": "Come Away with Me (Remastered)",
+      "artistSlug": "norah-jones",
+      "artistName": "Norah Jones",
+      "genre": "jazz",
+      "format": "LP12",
+      "discs": 1,
+      "rpm": 33,
+      "year": 2002,
+      "label": "Blue Note Records",
+      "country": "Hoa Kỳ",
+      "catalogNo": "MB-JZ-002",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 1120000,
+      "stock": 11,
+      "coverSrc": "/covers/come-away-with-me-norah-jones.jpg",
+      "accentColor": "#365fb0",
+      "description": "Album ra mắt êm ái của Norah Jones, với Don't Know Why.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Don't Know Why",
+          "durationMs": 186251,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/40/1b/ec401b94-f065-e718-5594-ba454534e9fb/mzaf_5073922107001451440.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "Seven Years",
+          "durationMs": 145414,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/f1/f3/44f1f388-5b94-0e92-638e-b3cb6e12b158/mzaf_2102989040936688174.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "Cold Cold Heart",
+          "durationMs": 218600,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/be/b1/57beb180-4407-85ae-cbc5-83b6535c3b09/mzaf_6232651664928080014.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "A",
+          "title": "Feelin' the Same Way",
+          "durationMs": 177373,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/85/82/de85826f-9e83-35fb-8720-deba5547aef6/mzaf_2348181984984236034.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "A",
+          "title": "Come Away with Me",
+          "durationMs": 198227,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/a3/e0/9da3e061-4232-d2b1-ff70-754629f37bef/mzaf_8831322408586665295.plus.aac.p.m4a"
+        },
+        {
+          "no": 6,
+          "side": "A",
+          "title": "Shoot the Moon",
+          "durationMs": 236840,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/1f/9b/a41f9b6e-60a1-1163-fe45-cb3b1cee3c3e/mzaf_14604310311236390561.plus.aac.p.m4a"
+        },
+        {
+          "no": 7,
+          "side": "A",
+          "title": "Turn Me On",
+          "durationMs": 154800,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/0a/fd/a80afdbe-daed-ef07-119a-041377a01cba/mzaf_16936423843271419818.plus.aac.p.m4a"
+        },
+        {
+          "no": 8,
+          "side": "B",
+          "title": "Lonestar",
+          "durationMs": 186093,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/87/f0/1087f0f7-eab1-8f34-dac2-115d4ee3a277/mzaf_14250045053110435555.plus.aac.p.m4a"
+        },
+        {
+          "no": 9,
+          "side": "B",
+          "title": "I've Got to See You Again",
+          "durationMs": 253333,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/03/01/f1030185-cb96-9b1e-6758-a87c33a678c9/mzaf_15739080095361005977.plus.aac.p.m4a"
+        },
+        {
+          "no": 10,
+          "side": "B",
+          "title": "Painter Song",
+          "durationMs": 162040,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/a2/ae/e2a2ae04-cafe-38b9-bee2-5ff5fffdeaec/mzaf_7997630221255337309.plus.aac.p.m4a"
+        },
+        {
+          "no": 11,
+          "side": "B",
+          "title": "One Flight Down",
+          "durationMs": 185769,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/f3/83/75f38393-65a5-5f48-7c87-cf500e126654/mzaf_9874769694798092903.plus.aac.p.m4a"
+        },
+        {
+          "no": 12,
+          "side": "B",
+          "title": "Nightingale",
+          "durationMs": 251828,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/07/4f/7a074f5e-c59e-c596-3c60-0ac7f1b061e7/mzaf_14927654503195086079.plus.aac.p.m4a"
+        },
+        {
+          "no": 13,
+          "side": "B",
+          "title": "The Long Day Is Over",
+          "durationMs": 165137,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/7c/0e/7e7c0e63-b374-f048-eb60-13b26d421ff5/mzaf_13057275367452417549.plus.aac.p.m4a"
+        },
+        {
+          "no": 14,
+          "side": "B",
+          "title": "The Nearness of You",
+          "durationMs": 187769,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/03/a6/7503a6bd-ff6c-7f9a-754d-a33d67cd4f37/mzaf_17494335926206377667.plus.aac.p.m4a"
+        }
+      ],
+      "region": "intl",
+      "itunesCollectionId": 1624173298,
+      "isFeatured": false
+    },
+    {
+      "slug": "songs-for-swingin-lovers-frank-sinatra",
+      "title": "Songs for Swingin' Lovers!",
+      "artistSlug": "frank-sinatra",
+      "artistName": "Frank Sinatra",
+      "genre": "jazz",
+      "format": "LP12",
+      "discs": 1,
+      "rpm": 33,
+      "year": 1956,
+      "label": "Capitol Records, LLC",
+      "country": "Hoa Kỳ",
+      "catalogNo": "MB-JZ-003",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 1060000,
+      "stock": 7,
+      "coverSrc": "/covers/songs-for-swingin-lovers-frank-sinatra.jpg",
+      "accentColor": "#b7642e",
+      "description": "Album swing sang trọng của Frank Sinatra, hợp với ly rượu cuối ngày.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "You Make Me Feel So Young",
+          "durationMs": 176720,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/88/59/d3/8859d35d-dfcd-dcdb-6e96-6946bad9a90e/mzaf_4450312660922028386.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "It Happened In Monterey",
+          "durationMs": 155973,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/f3/07/42f307e9-1f6a-ac76-42a9-4f33acfc7a94/mzaf_17029548391614304755.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "You're Getting to Be a Habit With Me",
+          "durationMs": 138747,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/5a/27/0a5a27db-76fd-d115-cc31-15218822b8f7/mzaf_9915434436806004458.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "A",
+          "title": "You Brought a New Kind of Love to Me",
+          "durationMs": 167027,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/eb/23/49/eb2349bb-ce36-7df6-04fe-ad65c427566f/mzaf_4301902714595635509.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "A",
+          "title": "Too Marvelous for Words",
+          "durationMs": 149040,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/ab/27/6aab2740-1b7f-38f1-6f49-6d51dcb55134/mzaf_11348648344026613083.plus.aac.p.m4a"
+        },
+        {
+          "no": 6,
+          "side": "A",
+          "title": "Old Devil Moon",
+          "durationMs": 236400,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/b5/d5/fdb5d53e-e539-c595-8c00-7300e732bb98/mzaf_1206033895037601237.plus.aac.p.m4a"
+        },
+        {
+          "no": 7,
+          "side": "A",
+          "title": "Pennies from Heaven",
+          "durationMs": 163013,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/16/56/2a165611-9f02-5758-f8bc-c932c8f3a78b/mzaf_12656205142659064709.plus.aac.p.m4a"
+        },
+        {
+          "no": 8,
+          "side": "A",
+          "title": "Love Is Here to Stay",
+          "durationMs": 160707,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/de/bf/c5debfd8-31ef-a13f-e6fa-6cb5f26a6dbb/mzaf_18288627356614249172.plus.aac.p.m4a"
+        },
+        {
+          "no": 9,
+          "side": "B",
+          "title": "I've Got You Under My Skin",
+          "durationMs": 224000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/c5/63/03c563f3-da9c-39dd-6b38-042428511477/mzaf_1362176521401549303.plus.aac.p.m4a"
+        },
+        {
+          "no": 10,
+          "side": "B",
+          "title": "I Thought About You",
+          "durationMs": 149560,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/53/3a/51/533a51d8-8523-a593-66b7-99bd202d33b2/mzaf_17063430211694294218.plus.aac.p.m4a"
+        },
+        {
+          "no": 11,
+          "side": "B",
+          "title": "We'll Be Together Again",
+          "durationMs": 265960,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/b0/c5/b9b0c5e5-a5fd-cd49-2e3b-f2b9a9665792/mzaf_17829469278148929525.plus.aac.p.m4a"
+        },
+        {
+          "no": 12,
+          "side": "B",
+          "title": "Makin' Whoopee",
+          "durationMs": 187107,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/15/6f/4c156f71-3425-f310-87c2-e424c12108b0/mzaf_4509561450225353238.plus.aac.p.m4a"
+        },
+        {
+          "no": 13,
+          "side": "B",
+          "title": "Swingin' Down the Lane",
+          "durationMs": 174373,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/c3/90/7ec3909a-73e1-9de4-58f3-ae8aebc8ba0f/mzaf_9538799793649145188.plus.aac.p.m4a"
+        },
+        {
+          "no": 14,
+          "side": "B",
+          "title": "Anything Goes",
+          "durationMs": 163120,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/e0/de/b5e0de6d-210f-1c54-abe4-acbde2c6516a/mzaf_12176069694791469850.plus.aac.p.m4a"
+        },
+        {
+          "no": 15,
+          "side": "B",
+          "title": "How About You?",
+          "durationMs": 166987,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/94/21/96942118-abef-1650-9646-2b4de9fac738/mzaf_11134015841948815515.plus.aac.p.m4a"
+        }
+      ],
+      "region": "intl",
+      "itunesCollectionId": 1440841946,
+      "isFeatured": false
+    },
+    {
+      "slug": "spiritual-state-nujabes",
+      "title": "Spiritual State",
+      "artistSlug": "nujabes",
+      "artistName": "Nujabes",
+      "genre": "lofi-chill",
+      "format": "LP12",
+      "discs": 1,
+      "rpm": 33,
+      "year": 2011,
+      "label": "Hydeout Productions",
+      "country": "Nhật Bản",
+      "catalogNo": "MB-LF-001",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 1210000,
+      "stock": 6,
+      "coverSrc": "/covers/spiritual-state-nujabes.jpg",
+      "accentColor": "#df4f83",
+      "description": "Album jazz hip-hop trầm lắng của Nujabes, nền tảng của phong cách lofi.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Spiritual State (feat. Uyama Hiroto)",
+          "durationMs": 391893,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/57/98/1c579821-d8b8-56d0-6893-7b0a53018888/mzaf_2726284831359730305.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "Sky is Tumbling (feat. Cise Star)",
+          "durationMs": 269360,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/e4/cb/09e4cb82-2311-9658-7470-469dac3a53db/mzaf_16936019328376770369.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "Gone Are the Days (feat. Uyama Hiroto)",
+          "durationMs": 362227,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/1b/27/271b2732-91a1-3f3a-7d50-b50dec31fe98/mzaf_3583727637902688696.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "A",
+          "title": "Spiral",
+          "durationMs": 220867,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f1/a6/f1/f1a6f157-18ac-9b3c-064c-86d8c00a65a8/mzaf_5428997956626958736.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "A",
+          "title": "City Lights (feat. Pase Rock & Substantial)",
+          "durationMs": 194293,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/8c/4e/e58c4eef-793e-dbe9-0a78-64749fe41936/mzaf_7692058914807498173.plus.aac.p.m4a"
+        },
+        {
+          "no": 6,
+          "side": "A",
+          "title": "Color of Autumn",
+          "durationMs": 103813,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/fb/f7/dffbf770-4763-113c-274e-318dd34e4baa/mzaf_15747250565397284977.plus.aac.p.m4a"
+        },
+        {
+          "no": 7,
+          "side": "A",
+          "title": "Dawn on the Side",
+          "durationMs": 315453,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/05/77/380577eb-ef03-db30-566b-b74342ba6b76/mzaf_15760922887031535877.plus.aac.p.m4a"
+        },
+        {
+          "no": 8,
+          "side": "B",
+          "title": "Yes (feat. Pase Rock)",
+          "durationMs": 471000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/a5/b6/4aa5b6f3-820c-dbf7-de42-43da7f7d8cb7/mzaf_14519216435277379434.plus.aac.p.m4a"
+        },
+        {
+          "no": 9,
+          "side": "B",
+          "title": "Rainyway Back Home",
+          "durationMs": 156480,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/2c/ef/c12cefc1-2725-8571-11c6-53e4cc353db3/mzaf_4976651711582296564.plus.aac.p.m4a"
+        },
+        {
+          "no": 10,
+          "side": "B",
+          "title": "Far Fowls",
+          "durationMs": 264680,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/9b/bc/5d9bbc67-ecd4-7c60-2324-14a1c2f40984/mzaf_6045460528973774464.plus.aac.p.m4a"
+        },
+        {
+          "no": 11,
+          "side": "B",
+          "title": "Fellows",
+          "durationMs": 123867,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9b/2b/18/9b2b18cc-50dd-b623-a262-17be5e72f6ce/mzaf_1930560742571827661.plus.aac.p.m4a"
+        },
+        {
+          "no": 12,
+          "side": "B",
+          "title": "Waiting for the Clouds (feat. Substantial)",
+          "durationMs": 232307,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/9c/79/739c795b-b2c3-6c2f-4526-5ab279ea9927/mzaf_10051671245703213767.plus.aac.p.m4a"
+        },
+        {
+          "no": 13,
+          "side": "B",
+          "title": "Prayer",
+          "durationMs": 209267,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/f1/78/68f178a1-776b-fe22-582d-670bbac0ae26/mzaf_2690585794302387573.plus.aac.p.m4a"
+        },
+        {
+          "no": 14,
+          "side": "B",
+          "title": "Island (feat. Uyama Hiroto & haruka nakamura)",
+          "durationMs": 307467,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/d4/c0/f3d4c057-f712-d5d2-cc77-4774534f86ce/mzaf_6266197154162249663.plus.aac.p.m4a"
+        }
+      ],
+      "region": "intl",
+      "itunesCollectionId": 1078912616,
+      "isFeatured": false
+    },
+    {
+      "slug": "life-jinsang",
+      "title": "Life",
+      "artistSlug": "jinsang",
+      "artistName": "Jinsang",
+      "genre": "lofi-chill",
+      "format": "LP12",
+      "discs": 2,
+      "rpm": 33,
+      "year": 2016,
+      "label": "Vinyl Digital GmbH",
+      "country": "Hoa Kỳ",
+      "catalogNo": "MB-LF-002",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 890000,
+      "stock": 14,
+      "coverSrc": "/covers/life-jinsang.jpg",
+      "accentColor": "#c8872b",
+      "description": "Những beat lofi mượt mà của Jinsang để học bài hay làm việc đêm khuya.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Genesis",
+          "durationMs": 84365,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/83/47/038347aa-de96-cf1a-51c8-35da7fba3c31/mzaf_8913297273715775378.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "Birthday",
+          "durationMs": 76279,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/61/34/33613436-1d8a-4c5f-0714-2f99fecf2922/mzaf_7317938928611435961.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "Return",
+          "durationMs": 116745,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c7/28/15/c72815b0-8787-86e0-6e98-8cbe710149a6/mzaf_13225199230825933131.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "A",
+          "title": "Bliss",
+          "durationMs": 89438,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/23/73/a5237376-c5c0-fc2e-01ab-f2b5f515d043/mzaf_8206299882992470995.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "A",
+          "title": "Herewego",
+          "durationMs": 136673,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/d2/75/85d2755f-33bc-d7cc-9958-2f6054749e12/mzaf_8726144890831708681.plus.aac.p.m4a"
+        },
+        {
+          "no": 6,
+          "side": "A",
+          "title": "In the Clouds",
+          "durationMs": 117221,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/83/ee/1783ee74-3bbb-e966-c37a-2bcd72e04b8b/mzaf_4253349104165017952.plus.aac.p.m4a"
+        },
+        {
+          "no": 7,
+          "side": "A",
+          "title": "Growth",
+          "durationMs": 110793,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/55/05/5e550580-8075-b5e0-a147-a71da92ff9b8/mzaf_5797607427068704880.plus.aac.p.m4a"
+        },
+        {
+          "no": 8,
+          "side": "A",
+          "title": "Last Autumn",
+          "durationMs": 58639,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/2c/ca/da2cca18-c2a5-b277-9a9b-10ca64c4107e/mzaf_18390191178940548415.plus.aac.p.m4a"
+        },
+        {
+          "no": 9,
+          "side": "A",
+          "title": "Untold",
+          "durationMs": 95144,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/6b/9a/466b9a2e-b6e1-30ff-f6ec-707054fb1ee8/mzaf_9947160894162501714.plus.aac.p.m4a"
+        },
+        {
+          "no": 10,
+          "side": "A",
+          "title": "Reflection",
+          "durationMs": 173947,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/ba/24/fdba248e-bce5-5bba-1ef2-cdabb1941e1e/mzaf_5745736915217695134.plus.aac.p.m4a"
+        },
+        {
+          "no": 11,
+          "side": "A",
+          "title": "Untitled6",
+          "durationMs": 45293,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/f9/9a/2ff99a2a-c99f-f83a-64b7-badd6d29ab2d/mzaf_14921847214619294551.plus.aac.p.m4a"
+        },
+        {
+          "no": 12,
+          "side": "A",
+          "title": "Struggles",
+          "durationMs": 107139,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/7a/fe/dd7afe86-4880-697e-d41f-c0bee24d6a41/mzaf_1617688278165150304.plus.aac.p.m4a"
+        },
+        {
+          "no": 13,
+          "side": "B",
+          "title": "Journey",
+          "durationMs": 158913,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/a7/71/85a7715a-a312-3ec4-2ae3-e6a1c64e6ac1/mzaf_11984449566354738499.plus.aac.p.m4a"
+        },
+        {
+          "no": 14,
+          "side": "B",
+          "title": "Cold Seas",
+          "durationMs": 172870,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/5c/65/ae5c65fc-4263-6731-22b9-d103be637ca1/mzaf_2836069702257122618.plus.aac.p.m4a"
+        },
+        {
+          "no": 15,
+          "side": "B",
+          "title": "Affection",
+          "durationMs": 117495,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/7f/5a/277f5a90-6ca3-a8e8-931c-8dd7c1d472fd/mzaf_4569701282117560653.plus.aac.p.m4a"
+        },
+        {
+          "no": 16,
+          "side": "B",
+          "title": "Distance",
+          "durationMs": 72284,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/bc/17/c4bc17c4-992f-0225-f7af-3f79d6db21c1/mzaf_10408930442506027240.plus.aac.p.m4a"
+        },
+        {
+          "no": 17,
+          "side": "B",
+          "title": "Tunnel Vision",
+          "durationMs": 126514,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/bc/fd/46bcfd9e-4be6-ca23-7057-3edf75b0d46b/mzaf_4900512274624134767.plus.aac.p.m4a"
+        },
+        {
+          "no": 18,
+          "side": "B",
+          "title": "Night Hike",
+          "durationMs": 127389,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/ec/60/46ec6095-c768-11ed-334d-02349f167b4c/mzaf_6185730414524617944.plus.aac.p.m4a"
+        },
+        {
+          "no": 19,
+          "side": "B",
+          "title": "Pereceptionz",
+          "durationMs": 78221,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/8f/71/e38f7155-a9b8-0656-89c5-b27b4712167a/mzaf_1732262024202535401.plus.aac.p.m4a"
+        },
+        {
+          "no": 20,
+          "side": "B",
+          "title": "Alone, Together",
+          "durationMs": 131139,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/7b/ac/a37bacb6-4a74-f7c7-e852-073a2bbd1a82/mzaf_2394832583236065764.plus.aac.p.m4a"
+        },
+        {
+          "no": 21,
+          "side": "B",
+          "title": "Eyes",
+          "durationMs": 70120,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/b7/2d/95b72d15-b864-00fc-4aa7-5f384ff44790/mzaf_3988893163507409933.plus.aac.p.m4a"
+        },
+        {
+          "no": 22,
+          "side": "B",
+          "title": "Stratosphere",
+          "durationMs": 126101,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/0e/11/ea0e1163-18bf-6921-60cd-628c5d70c344/mzaf_7135152460804645358.plus.aac.p.m4a"
+        },
+        {
+          "no": 23,
+          "side": "B",
+          "title": "Past Memory",
+          "durationMs": 129668,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/b5/da/7fb5da95-c2e3-6c16-631d-3693cd0bfe0e/mzaf_15333814529943047938.plus.aac.p.m4a"
+        },
+        {
+          "no": 24,
+          "side": "B",
+          "title": "Learning",
+          "durationMs": 151087,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/52/58/30525848-597e-61ae-5a89-c9410c26e038/mzaf_11806876907186249486.plus.aac.p.m4a"
+        }
+      ],
+      "region": "intl",
+      "itunesCollectionId": 1860643744,
+      "isFeatured": false
+    },
+    {
+      "slug": "other-side-of-phase-nujabes",
+      "title": "Other Side of Phase",
+      "artistSlug": "nujabes",
+      "artistName": "Nujabes",
+      "genre": "lofi-chill",
+      "format": "SINGLE7",
+      "discs": 1,
+      "rpm": 45,
+      "year": 2004,
+      "label": "Hydeout Productions",
+      "country": "Nhật Bản",
+      "catalogNo": "MB-LF-003S",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 590000,
+      "stock": 9,
+      "coverSrc": "/covers/other-side-of-phase-nujabes.jpg",
+      "accentColor": "#b04135",
+      "description": "Đĩa đơn 7 inch của Nujabes cho người sưu tầm.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Other Side of Phase",
+          "durationMs": 238733,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/5e/55/e65e557c-6103-3621-3117-08d124be3e0b/mzaf_2003433181185861280.plus.aac.p.m4a"
+        }
+      ],
+      "region": "intl",
+      "itunesCollectionId": 1536887673,
+      "isFeatured": false
+    },
+    {
+      "slug": "first-love-yiruma",
+      "title": "First Love",
+      "artistSlug": "yiruma",
+      "artistName": "Yiruma",
+      "genre": "khong-loi-co-dien",
+      "format": "LP12",
+      "discs": 1,
+      "rpm": 33,
+      "year": 2001,
+      "label": "Stomp Music",
+      "country": "Hàn Quốc",
+      "catalogNo": "MB-CL-001",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 990000,
+      "stock": 10,
+      "coverSrc": "/covers/first-love-yiruma.jpg",
+      "accentColor": "#cca978",
+      "description": "Album piano trong trẻo của Yiruma, có River Flows in You.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "I",
+          "durationMs": 250520,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/50/f1/32/50f1325a-9fcd-2cc5-4ea7-23079ecbcfce/mzaf_18278062301129719583.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "May Be",
+          "durationMs": 240533,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/be/01/76be014c-af99-39b9-3cf5-91703a373840/mzaf_17637661534684824657.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "Love Me",
+          "durationMs": 245600,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/01/69/38/016938a2-3cda-e944-e7ea-7f8aa2723868/mzaf_9922214120803759922.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "A",
+          "title": "River Flows In You",
+          "durationMs": 188787,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/e8/db/5de8db2a-16e9-9952-1e92-72c8bd66c466/mzaf_12453809584145821574.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "A",
+          "title": "Passing By",
+          "durationMs": 277133,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/34/08/ee340871-14da-7d55-bcef-99632a9d776a/mzaf_791412327738346761.plus.aac.p.m4a"
+        },
+        {
+          "no": 6,
+          "side": "A",
+          "title": "It's Your Day",
+          "durationMs": 221013,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/ee/e1/c1eee182-bf0a-e593-6994-651f2b6303ba/mzaf_12537980249407387869.plus.aac.p.m4a"
+        },
+        {
+          "no": 7,
+          "side": "A",
+          "title": "When the Love Falls",
+          "durationMs": 197573,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/73/72/71737297-6b08-69e9-f75c-495104249589/mzaf_7251946883578162336.plus.aac.p.m4a"
+        },
+        {
+          "no": 8,
+          "side": "A",
+          "title": "Left My Hearts",
+          "durationMs": 192027,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/c3/c6/b1c3c627-1717-dbf8-6400-ce2bf494ba13/mzaf_6410017314875646822.plus.aac.p.m4a"
+        },
+        {
+          "no": 9,
+          "side": "B",
+          "title": "Time Forgets...",
+          "durationMs": 297907,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/a9/a4/daa9a47a-3f0b-e475-0947-50e61422ae55/mzaf_8839684275790457265.plus.aac.p.m4a"
+        },
+        {
+          "no": 10,
+          "side": "B",
+          "title": "On the Way",
+          "durationMs": 278613,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/94/16/01941613-7ba4-bdcb-f726-19e41872173c/mzaf_1700023115191831150.plus.aac.p.m4a"
+        },
+        {
+          "no": 11,
+          "side": "B",
+          "title": "Till I Find You",
+          "durationMs": 223000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/24/e9/c324e9b7-7b6a-2347-b671-301478f8edab/mzaf_18257126823183200016.plus.aac.p.m4a"
+        },
+        {
+          "no": 12,
+          "side": "B",
+          "title": "If I Could See You Again",
+          "durationMs": 205213,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6b/2c/6f/6b2c6f89-85ee-8500-38fd-3474637b3b44/mzaf_3775502329162548135.plus.aac.p.m4a"
+        },
+        {
+          "no": 13,
+          "side": "B",
+          "title": "Dream a Little Dream of Me",
+          "durationMs": 132400,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0a/ff/e7/0affe7ea-ba0b-8ef3-3684-5194e93a54d7/mzaf_5940141834888425864.plus.aac.p.m4a"
+        },
+        {
+          "no": 14,
+          "side": "B",
+          "title": "I...",
+          "durationMs": 255347,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/23/4f/3a234f07-a106-dbdf-ac6b-6bf7fc9996e4/mzaf_4911656671129964316.plus.aac.p.m4a"
+        },
+        {
+          "no": 15,
+          "side": "B",
+          "title": "Farewell",
+          "durationMs": 150520,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/48/91/28489197-0a86-6242-e9ac-a21c00a5c49c/mzaf_238821912031173829.plus.aac.p.m4a"
+        }
+      ],
+      "region": "intl",
+      "itunesCollectionId": 1436677753,
+      "isFeatured": false
+    },
+    {
+      "slug": "chopin-nocturnes-rubinstein",
+      "title": "Chopin: Nocturnes",
+      "artistSlug": "arthur-rubinstein",
+      "artistName": "Arthur Rubinstein",
+      "genre": "khong-loi-co-dien",
+      "format": "LP12",
+      "discs": 1,
+      "rpm": 33,
+      "year": 1967,
+      "label": "Sony Music Entertainment",
+      "country": "Ba Lan",
+      "catalogNo": "MB-CL-002",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 1090000,
+      "stock": 5,
+      "coverSrc": "/covers/chopin-nocturnes-rubinstein.jpg",
+      "accentColor": "#c15b68",
+      "description": "Nocturne của Chopin qua tay Arthur Rubinstein, bản thu được yêu mến suốt nhiều thập niên.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Nocturnes, Op. 9: No. 1 in B-Flat Minor",
+          "durationMs": 326379,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/1f/88/5a1f8843-1f42-c0a2-8573-d16799ba50a5/mzaf_14496169072698250160.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "Nocturnes, Op. 9: No. 2 in E-Flat Major",
+          "durationMs": 270137,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/c3/0b/14c30ba4-f94e-08d8-d691-f7f045a06064/mzaf_4258878573682678465.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "Nocturnes, Op. 9: No. 3 in B Major",
+          "durationMs": 411990,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/75/6c/6e756c68-38d9-90e7-bb4c-7e6686fdebae/mzaf_11986684309451692852.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "A",
+          "title": "Nocturnes, Op. 15: No. 1 in F Major",
+          "durationMs": 263568,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/e8/1c/a7e81c5b-585d-2e63-0204-ed742e1d15f4/mzaf_1569646836277383373.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "A",
+          "title": "Nocturnes, Op. 15: No. 2 in F-Sharp Major",
+          "durationMs": 239369,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/72/73/58727306-e30e-ceef-2a3e-d18d245081c6/mzaf_3545690539862333016.plus.aac.p.m4a"
+        },
+        {
+          "no": 6,
+          "side": "A",
+          "title": "Nocturnes, Op. 15: No. 3 in G Minor",
+          "durationMs": 306832,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/f5/91/f1f591b1-bc1e-a53a-5a6a-61797a64fa6f/mzaf_9336533164017298611.plus.aac.p.m4a"
+        },
+        {
+          "no": 7,
+          "side": "A",
+          "title": "Nocturnes, Op. 27: No. 1 in C-Sharp Minor",
+          "durationMs": 341925,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/08/05/d708052c-e531-58e7-6fd8-ea001c455375/mzaf_758402884284840121.plus.aac.p.m4a"
+        },
+        {
+          "no": 8,
+          "side": "A",
+          "title": "Nocturnes, Op. 27: No. 2 in D-Flat Major",
+          "durationMs": 380464,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/58/9b/96589b20-0f99-430a-344e-80ef1f69c23f/mzaf_2772889417008379077.plus.aac.p.m4a"
+        },
+        {
+          "no": 9,
+          "side": "A",
+          "title": "Nocturnes, Op. 32: No. 1 in B Major",
+          "durationMs": 285721,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/86/b6/c586b641-41ac-d718-8ed2-0fe87f1b2dc8/mzaf_8190679281208752574.plus.aac.p.m4a"
+        },
+        {
+          "no": 10,
+          "side": "A",
+          "title": "Nocturnes, Op. 32: No. 2 in A-Flat Major",
+          "durationMs": 351039,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/95/c5/db95c524-0548-45d8-6885-30ecc874ef85/mzaf_1723350947554845730.plus.aac.p.m4a"
+        },
+        {
+          "no": 11,
+          "side": "B",
+          "title": "Nocturnes, Op. 37: No. 1 in G Minor",
+          "durationMs": 382327,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/78/02/0678025c-985b-90f3-110e-3e0c18c2137a/mzaf_6545361542913091089.plus.aac.p.m4a"
+        },
+        {
+          "no": 12,
+          "side": "B",
+          "title": "Nocturnes, Op. 37: No. 2 in G Major",
+          "durationMs": 416548,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/6d/82/456d82fc-c982-12ca-7c5e-469b638dc928/mzaf_521515937224498644.plus.aac.p.m4a"
+        },
+        {
+          "no": 13,
+          "side": "B",
+          "title": "Nocturnes, Op. 48: No. 1 in C Minor",
+          "durationMs": 355396,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/23/05/fe23059e-eea3-6e90-e9f7-0d49bc81b6d5/mzaf_5984044833746443103.plus.aac.p.m4a"
+        },
+        {
+          "no": 14,
+          "side": "B",
+          "title": "Nocturnes, Op. 48: No. 2 in F-Sharp Minor",
+          "durationMs": 443893,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/0c/6a/ea0c6a0a-90b6-2ba6-971f-f25858004f1d/mzaf_16936018462444573948.plus.aac.p.m4a"
+        },
+        {
+          "no": 15,
+          "side": "B",
+          "title": "Nocturnes, Op. 55: No. 1 in F Minor",
+          "durationMs": 341507,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/91/2f/bd912fba-957c-2960-e43b-0d5d0e0f66eb/mzaf_14376724704906419848.plus.aac.p.m4a"
+        },
+        {
+          "no": 16,
+          "side": "B",
+          "title": "Nocturnes, Op. 55: No. 2 in E-Flat Major",
+          "durationMs": 350582,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/9f/99/269f99c8-a61d-558a-7c54-158cd48732bf/mzaf_4552792660696630655.plus.aac.p.m4a"
+        },
+        {
+          "no": 17,
+          "side": "B",
+          "title": "Nocturnes, Op. 62: No. 1 in B Major",
+          "durationMs": 413567,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/b8/cd/69b8cdbb-1c67-ef8b-d924-826d6fabc664/mzaf_9568184604664522911.plus.aac.p.m4a"
+        },
+        {
+          "no": 18,
+          "side": "B",
+          "title": "Nocturnes, Op. 62: No. 2 in E Major",
+          "durationMs": 321599,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/72/1c/3c721cbd-87f8-efde-0ee0-be58fc64f043/mzaf_18331966062322195190.plus.aac.p.m4a"
+        },
+        {
+          "no": 19,
+          "side": "B",
+          "title": "Nocturne No. 19 in E Minor, Op. 72 No. 1",
+          "durationMs": 283946,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/e0/c1/80e0c168-5bfc-d787-161d-713a092dd57d/mzaf_5360499105530526210.plus.aac.p.m4a"
+        }
+      ],
+      "region": "intl",
+      "itunesCollectionId": 594180316,
+      "isFeatured": false
+    },
+    {
+      "slug": "divenire-ludovico-einaudi",
+      "title": "Divenire",
+      "artistSlug": "ludovico-einaudi",
+      "artistName": "Ludovico Einaudi",
+      "genre": "khong-loi-co-dien",
+      "format": "LP12",
+      "discs": 1,
+      "rpm": 33,
+      "year": 2006,
+      "label": "Decca Music Group Limited",
+      "country": "Ý",
+      "catalogNo": "MB-CL-003",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 1230000,
+      "stock": 6,
+      "coverSrc": "/covers/divenire-ludovico-einaudi.jpg",
+      "accentColor": "#a6843f",
+      "description": "Piano và dàn dây của Ludovico Einaudi, vừa tối giản vừa giàu cảm xúc.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Uno",
+          "durationMs": 227560,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/92/08/b6920890-82f9-d997-789a-81892f9b19f2/mzaf_16704244747246792456.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "Divenire",
+          "durationMs": 402240,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/37/46/bf374633-74e2-af27-de05-d1d0e1a7afc3/mzaf_1906019954864963062.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "Monday",
+          "durationMs": 355000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/2b/cb/8b2bcbc5-f585-fd17-45f6-9760592d6a89/mzaf_9647179788880711432.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "A",
+          "title": "Andare",
+          "durationMs": 422067,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/e0/43/dbe043c8-12fc-4f47-d718-65ff81796325/mzaf_17333193032783475116.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "A",
+          "title": "Rose",
+          "durationMs": 256227,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/ed/e6/fbede626-f6f4-6b30-ec5f-22c10e9bd542/mzaf_2020087976987778174.plus.aac.p.m4a"
+        },
+        {
+          "no": 6,
+          "side": "A",
+          "title": "Primavera",
+          "durationMs": 443733,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/b8/22/0fb82254-e28c-0986-d88f-b6507f42f433/mzaf_4657612884297169529.plus.aac.p.m4a"
+        },
+        {
+          "no": 7,
+          "side": "B",
+          "title": "Oltremare",
+          "durationMs": 660000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/81/c3/5781c333-4891-f6ff-3fe0-0be281fbda68/mzaf_4159226945642803870.plus.aac.p.m4a"
+        },
+        {
+          "no": 8,
+          "side": "B",
+          "title": "L'Origine Nascosta",
+          "durationMs": 191907,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/f8/08/41f808dc-c928-c148-ba6c-be12aac70130/mzaf_11441542588209917074.plus.aac.p.m4a"
+        },
+        {
+          "no": 9,
+          "side": "B",
+          "title": "Fly",
+          "durationMs": 278933,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/a3/a8/9aa3a805-4293-dc9a-9e06-7163edc45b9a/mzaf_4070260735455344019.plus.aac.p.m4a"
+        },
+        {
+          "no": 10,
+          "side": "B",
+          "title": "Ascolta",
+          "durationMs": 288733,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/3a/9c/b13a9c64-c940-ff7a-388d-43a7890c3be0/mzaf_16343942978458334936.plus.aac.p.m4a"
+        },
+        {
+          "no": 11,
+          "side": "B",
+          "title": "Ritornare",
+          "durationMs": 532000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/13/0d/3b130d9e-4271-2aa0-d5f9-eb865a6dd8bc/mzaf_16879977386586256759.plus.aac.p.m4a"
+        },
+        {
+          "no": 12,
+          "side": "B",
+          "title": "Svanire",
+          "durationMs": 448560,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/1c/8c/221c8c5f-7257-848e-0336-dc41c46dc3a3/mzaf_1561666455923901584.plus.aac.p.m4a"
+        }
+      ],
+      "region": "intl",
+      "itunesCollectionId": 1741557194,
+      "isFeatured": false
+    },
+    {
+      "slug": "get-up-newjeans",
+      "title": "Get Up",
+      "artistSlug": "newjeans",
+      "artistName": "NewJeans",
+      "genre": "chau-a-the-gioi",
+      "format": "LP12",
+      "discs": 1,
+      "rpm": 33,
+      "year": 2023,
+      "label": "ADOR Co., Ltd.",
+      "country": "Hàn Quốc",
+      "catalogNo": "MB-AW-001",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 1090000,
+      "stock": 12,
+      "coverSrc": "/covers/get-up-newjeans.jpg",
+      "accentColor": "#73b2d9",
+      "description": "EP K-Pop tươi mát của NewJeans với Super Shy và ETA.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "New Jeans",
+          "durationMs": 108987,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/fa/58/a1fa5822-ae67-1034-afcd-572c6d0cb264/mzaf_5691875287854100815.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "Super Shy",
+          "durationMs": 154667,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/79/f3/bb79f38e-575d-5d68-a765-7160f27dc198/mzaf_7070253468473867952.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "ETA",
+          "durationMs": 151373,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/eb/dc/fbebdc04-d035-0b34-6df7-7c7e73e1c5ce/mzaf_1666920854414573023.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "B",
+          "title": "Cool With You",
+          "durationMs": 147880,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/59/53/aa59533b-71e8-cf81-d8a1-29da229caa8f/mzaf_12452112547662327605.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "B",
+          "title": "Get Up",
+          "durationMs": 36227,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9a/04/7f/9a047f4f-1936-b01e-92cd-cacd94e58996/mzaf_10570954596436510811.plus.aac.p.m4a"
+        },
+        {
+          "no": 6,
+          "side": "B",
+          "title": "ASAP",
+          "durationMs": 134387,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/0e/96/9d0e96d8-678c-0d58-67ed-f83d6bcd3c57/mzaf_208859305911599617.plus.aac.p.m4a"
+        }
+      ],
+      "region": "intl",
+      "itunesCollectionId": 1695951888,
+      "isFeatured": true
+    },
+    {
+      "slug": "idol-yoasobi",
+      "title": "Idol",
+      "artistSlug": "yoasobi",
+      "artistName": "YOASOBI",
+      "genre": "chau-a-the-gioi",
+      "format": "SINGLE7",
+      "discs": 1,
+      "rpm": 45,
+      "year": 2023,
+      "label": "YOASOBI",
+      "country": "Nhật Bản",
+      "catalogNo": "MB-AW-002S",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 650000,
+      "stock": 13,
+      "coverSrc": "/covers/idol-yoasobi.jpg",
+      "accentColor": "#3f4ca6",
+      "description": "Đĩa đơn J-Pop bùng nổ của YOASOBI, ép trên đĩa 7 inch.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Idol",
+          "durationMs": 213234,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/41/5f/22415fb2-41ea-1fac-9634-0756f93b5dfe/mzaf_10463951643567109887.plus.aac.p.m4a"
+        }
+      ],
+      "region": "intl",
+      "itunesCollectionId": 1688334284,
+      "isFeatured": false
+    },
+    {
+      "slug": "edith-piaf",
+      "title": "Édith Piaf",
+      "artistSlug": "edith-piaf",
+      "artistName": "Édith Piaf",
+      "genre": "chau-a-the-gioi",
+      "format": "LP12",
+      "discs": 2,
+      "rpm": 33,
+      "year": 2017,
+      "label": "Parlophone / Warner Music France, A Warner Music Group Company",
+      "country": "Pháp",
+      "catalogNo": "MB-AW-003",
+      "condition": "Mới · Nguyên seal",
+      "priceVnd": 1160000,
+      "stock": 6,
+      "coverSrc": "/covers/edith-piaf.jpg",
+      "accentColor": "#463fa6",
+      "description": "Tuyển tập chanson của Édith Piaf, giọng hát biểu tượng của nước Pháp.",
+      "tracks": [
+        {
+          "no": 1,
+          "side": "A",
+          "title": "Les trois cloches (Remasterisé en 2015)",
+          "durationMs": 249480,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/a5/f3/77a5f31a-6c2f-40e3-b914-2971a9d26bcc/mzaf_9351826231881725054.plus.aac.p.m4a"
+        },
+        {
+          "no": 2,
+          "side": "A",
+          "title": "Dans les prisons de Nantes (Remasterisé en 2015)",
+          "durationMs": 149000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/fd/ad/8afdadcf-95d9-7a35-327b-b2c9870f85a9/mzaf_4747329864635770753.plus.aac.p.m4a"
+        },
+        {
+          "no": 3,
+          "side": "A",
+          "title": "Céline (Remasterisé en 2015)",
+          "durationMs": 194293,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/54/f0/8954f038-d663-144c-d1c2-df10f43d6b84/mzaf_17421133820103419763.plus.aac.p.m4a"
+        },
+        {
+          "no": 4,
+          "side": "A",
+          "title": "Le Roi a fait battre tambour (Remasterisé en 2015)",
+          "durationMs": 161747,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/18/81/ea18817b-0399-1d95-d94d-a8eff343dea9/mzaf_17133569329591686574.plus.aac.p.m4a"
+        },
+        {
+          "no": 5,
+          "side": "A",
+          "title": "La complainte du Roi Renaud",
+          "durationMs": 246627,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/af/22/1faf22b8-3bcf-d24f-4359-eeb006deefb2/mzaf_4014577776030004787.plus.aac.p.m4a"
+        },
+        {
+          "no": 6,
+          "side": "A",
+          "title": "La vie en rose (Remasterisé en 2015)",
+          "durationMs": 185493,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/d6/54/0fd654ae-5e01-84cd-29c5-b5155b1230dc/mzaf_9631409938868429306.plus.aac.p.m4a"
+        },
+        {
+          "no": 7,
+          "side": "A",
+          "title": "C'est pour ça (Extrait de \"Neuf garçons et un cœur\") [Remasterisé en 2015]",
+          "durationMs": 240507,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/9c/e2/e39ce2cd-634c-ea16-edf7-8b3f13fc9429/mzaf_7589067877973092061.plus.aac.p.m4a"
+        },
+        {
+          "no": 8,
+          "side": "A",
+          "title": "Les amants de Paris (Remasterisé en 2015)",
+          "durationMs": 190893,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/8e/c8/758ec835-df8c-1e76-8766-059fff7faa1c/mzaf_12891648045316721785.plus.aac.p.m4a"
+        },
+        {
+          "no": 9,
+          "side": "A",
+          "title": "Il a chanté (Remasterisé en 2015)",
+          "durationMs": 271480,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/e4/51/84e451c5-f72b-30f7-1234-eaf397f4bc06/mzaf_9732227494505658821.plus.aac.p.m4a"
+        },
+        {
+          "no": 10,
+          "side": "A",
+          "title": "Hymne à l'amour (Remasterisé en 2015)",
+          "durationMs": 205760,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/88/c7/f288c791-73a5-c1f7-ec5f-84ee14392294/mzaf_2922846517136001838.plus.aac.p.m4a"
+        },
+        {
+          "no": 11,
+          "side": "A",
+          "title": "C'est toi (Remasterisé en 2015)",
+          "durationMs": 222240,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/20/a9/d920a951-b83e-fabe-d448-2787a2130ec9/mzaf_7244356786661283386.plus.aac.p.m4a"
+        },
+        {
+          "no": 12,
+          "side": "A",
+          "title": "Padam, padam (Remasterisé en 2015)",
+          "durationMs": 197000,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/5f/ad/8e5fad7b-ee03-1a92-2138-5c0014adb856/mzaf_11310608515133195281.plus.aac.p.m4a"
+        },
+        {
+          "no": 13,
+          "side": "B",
+          "title": "Pour qu'elle soit jolie ma chanson (Remasterisé en 2015)",
+          "durationMs": 209947,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/c4/ef/01c4efbb-511e-ac82-ec0b-dc2794ba4704/mzaf_1631316551605407912.plus.aac.p.m4a"
+        },
+        {
+          "no": 14,
+          "side": "B",
+          "title": "L'accordéoniste (Live) [Remasterisé en 2015]",
+          "durationMs": 217147,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3d/ae/e3/3daee347-8120-430a-0a2d-b8ba0203c510/mzaf_10783394028340475819.plus.aac.p.m4a"
+        },
+        {
+          "no": 15,
+          "side": "B",
+          "title": "Les amants d'un jour (Remasterisé en 2015)",
+          "durationMs": 193720,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/2d/0a/372d0a01-992c-bd31-a4c8-0eb4d8458f6e/mzaf_17310860540890245981.plus.aac.p.m4a"
+        },
+        {
+          "no": 16,
+          "side": "B",
+          "title": "La foule (Remasterisé en 2015)",
+          "durationMs": 177733,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/a5/39/14a5393c-6d25-eed3-8284-e5961bc0c309/mzaf_334441753286803036.plus.aac.p.m4a"
+        },
+        {
+          "no": 17,
+          "side": "B",
+          "title": "Mon manège à moi (Tu me fais tourner la tête) [Remasterisé en 2015]",
+          "durationMs": 180507,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/9c/cf/b29ccfb9-e8c6-384a-e26c-23ae176ced17/mzaf_13386676778452883677.plus.aac.p.m4a"
+        },
+        {
+          "no": 18,
+          "side": "B",
+          "title": "Milord (Remasterisé en 2015)",
+          "durationMs": 270733,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/9b/b1/1a9bb1be-224c-ca4a-d29c-1cbf2353e97d/mzaf_507811577768458513.plus.aac.p.m4a"
+        },
+        {
+          "no": 19,
+          "side": "B",
+          "title": "Non, je ne regrette rien (Remasterisé en 2015)",
+          "durationMs": 142413,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/11/4c/fd114cdd-4818-6492-3385-84e96e53dde7/mzaf_3257532559251704731.plus.aac.p.m4a"
+        },
+        {
+          "no": 20,
+          "side": "B",
+          "title": "Les amants (Remasterisé en 2015)",
+          "durationMs": 235533,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/5b/66/725b664b-af0f-b85f-8316-453a6740b6ec/mzaf_12227026325552288613.plus.aac.p.m4a"
+        },
+        {
+          "no": 21,
+          "side": "B",
+          "title": "A quoi ça sert l'amour ? (Remasterisé en 2015)",
+          "durationMs": 148293,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/1a/06/451a0635-4371-b85b-761f-e44be8494b9e/mzaf_12329060198544512438.plus.aac.p.m4a"
+        },
+        {
+          "no": 22,
+          "side": "B",
+          "title": "The Three Bells (Remasterisé en 2015)",
+          "durationMs": 205640,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/df/1b/2cdf1bf5-65fe-f569-ea09-427a6bccd72d/mzaf_3853369553034630974.plus.aac.p.m4a"
+        },
+        {
+          "no": 23,
+          "side": "B",
+          "title": "Autumn Leaves (Remasterisé en 2015)",
+          "durationMs": 207027,
+          "previewSrc": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/bf/9b/75bf9b0e-b414-801d-b1a3-72d5a31b05a1/mzaf_6385441505272641059.plus.aac.p.m4a"
+        }
+      ],
+      "region": "intl",
+      "itunesCollectionId": 1317914013,
+      "isFeatured": false
+    }
+  ],
+  "artists": [
+    {
+      "slug": "hoang-thuy-linh",
+      "name": "Hoàng Thùy Linh",
+      "photoSrc": "/artists/hoang-thuy-linh.jpg",
+      "bio": "Hoàng Thùy Linh là một nữ ca sĩ, diễn viên kiêm người mẫu người Việt Nam. Bắt đầu được biết đến sau khi tham gia đóng chính trong phim truyền hình Nhật ký Vàng Anh, cô chuyển hướng sang con đường ca hát chuyên nghiệp vào năm 2010.",
+      "country": "Việt Nam"
+    },
+    {
+      "slug": "vu",
+      "name": "Vũ.",
+      "photoSrc": "/artists/vu.jpg",
+      "bio": "Hoàng Thái Vũ, thường được biết đến với nghệ danh Vũ, là một nam ca sĩ kiêm nhạc sĩ sáng tác ca khúc người Việt Nam. Sinh ra trong gia đình có bố là quân nhân và mẹ là giáo viên, Vũ thường đăng tải các sáng tác của mình trên các Soundcloud. Trước khi đi hát, Vũ từng gia nhập quân ngũ và làm giảng viên tiếng Anh tại Trường Sĩ quan Đặc công.",
+      "country": "Việt Nam"
+    },
+    {
+      "slug": "den",
+      "name": "Đen",
+      "photoSrc": "/artists/den.jpg",
+      "bio": "Nguyễn Đức Cường, thường được biết đến với nghệ danh Đen Vâu hoặc Đen, là một nam rapper và nhạc sĩ người Việt Nam. Xuất thân từ cộng đồng rap underground, anh được công chúng biết đến rộng rãi qua \"Đưa nhau đi trốn\", bản nhạc hợp tác với Linh Cáo đoạt giải \"Ca khúc rap/hip hop được yêu thích\" tại Zing Music Awards 2015.",
+      "country": "Việt Nam"
+    },
+    {
+      "slug": "khanh-ly",
+      "name": "Khánh Ly",
+      "photoSrc": "/artists/khanh-ly.jpg",
+      "bio": "Nguyễn Thị Lệ Mai, thường được biết đến với nghệ danh Khánh Ly, là nữ ca sĩ hải ngoại người Mỹ gốc Việt. Bà nổi tiếng với giọng nữ trung trầm. Bắt đầu sự nghiệp ca hát từ những năm 1960, gắn liền với các ca khúc của Trịnh Công Sơn, Khánh Ly là một trong những tiếng hát tiêu biểu nhất của dòng tân nhạc và nằm trong số những nghệ sĩ Việt Nam có doanh số âm nhạc cao nhất lịch sử.",
+      "country": "Việt Nam"
+    },
+    {
+      "slug": "le-thu",
+      "name": "Lệ Thu",
+      "photoSrc": "/artists/le-thu.jpg",
+      "bio": "Lệ Thu, có tên khai sinh là Bùi Thị Oanh và tên thánh là Cecilia, là một cố ca sĩ người Mỹ gốc Việt, một trong những giọng ca nổi tiếng của nền tân nhạc Việt Nam. Tiếng hát của Lệ Thu tuy không gắn với một nhạc sĩ nào, nhưng bà là người trình bày rất thành công nhiều ca khúc của Phạm Duy, Cung Tiến, Đoàn Chuẩn, Trịnh Công Sơn, Phạm Đình Chương, Trường Sa...",
+      "country": "Việt Nam"
+    },
+    {
+      "slug": "thai-thanh",
+      "name": "Thái Thanh",
+      "photoSrc": "/artists/thai-thanh.jpg",
+      "bio": "Thái Thanh là ca sĩ được mệnh danh là tiếng hát vượt thời gian của tân nhạc Việt Nam.",
+      "country": "Việt Nam"
+    },
+    {
+      "slug": "taylor-swift",
+      "name": "Taylor Swift",
+      "photoSrc": "/artists/taylor-swift.jpg",
+      "bio": "Taylor Alison Swift là một nữ ca sĩ kiêm nhạc sĩ sáng tác bài hát người Mỹ. Được đánh giá là một nhân vật tiêu biểu trong nền âm nhạc đại chúng và là tâm điểm thu hút mọi sự chú ý của công chúng, cô được biết đến nhờ sở hữu phong cách sáng tác nhạc mang đậm chất tự sự, khả năng biến hóa không ngừng trong nghệ thuật và tầm ảnh hưởng văn hóa sâu rộng.",
+      "country": "Hoa Kỳ"
+    },
+    {
+      "slug": "adele",
+      "name": "Adele",
+      "photoSrc": "/artists/adele.jpg",
+      "bio": "Adele Laurie Blue Adkins MBE là một nữ ca sĩ, nhạc sĩ nổi tiếng người Anh.",
+      "country": "Anh"
+    },
+    {
+      "slug": "ed-sheeran",
+      "name": "Ed Sheeran",
+      "photoSrc": "/artists/ed-sheeran.jpg",
+      "bio": "Edward Christopher Sheeran (sinh ngày 17 tháng 2 năm 1991), thường được biết đến với nghệ danh Ed Sheeran là một nam ca sĩ-nhạc sĩ người Anh. Ed được sinh ra tại Hebden Bridge, Yorkshire và lớn lên tại Framlingham, Suffolk.",
+      "country": "Anh"
+    },
+    {
+      "slug": "queen",
+      "name": "Queen",
+      "photoSrc": "/artists/queen.jpg",
+      "bio": "Queen là một ban nhạc rock người Anh được thành lập tại London vào năm 1970. Đội hình kinh điển của họ bao gồm Freddie Mercury, Brian May, Roger Taylor và John Deacon (bass).",
+      "country": "Anh"
+    },
+    {
+      "slug": "nirvana",
+      "name": "Nirvana",
+      "photoSrc": "/artists/nirvana.jpg",
+      "bio": "Nirvana là một ban nhạc rock người Mỹ được thành lập ở Aberdeen, Washington vào năm 1987. Ban nhạc do giọng ca chính kiêm nghệ sĩ guitar Kurt Cobain và tay bass Krist Novoselic thành lập, họ đã trải qua nhiều tay trống khác nhau, đáng chú ý nhất là Chad Channing, trước khi chiêu mộ Dave Grohl vào năm 1990.",
+      "country": "Hoa Kỳ"
+    },
+    {
+      "slug": "pink-floyd",
+      "name": "Pink Floyd",
+      "photoSrc": "/artists/pink-floyd.jpg",
+      "bio": "Pink Floyd là một ban nhạc progressive rock của Anh đã tạo nên được sự công nhận rộng lớn với phong cách psychedelic rock, đã được họ phát triển cho dòng nhạc progressive rock của họ. Họ cũng được biết đến với những ca từ mang tính triết lý, những khám phá về mặt âm thanh, và những bìa album đầy sáng tạo nghệ thuật, và những buổi live show hoành tráng.",
+      "country": "Anh"
+    },
+    {
+      "slug": "miles-davis",
+      "name": "Miles Davis",
+      "photoSrc": "/artists/miles-davis.jpg",
+      "bio": "Miles Dewey Davis III là một nhạc sĩ nhạc Jazz người Mỹ, là một trong những người có ảnh hưởng lớn trong thế kỷ 20. Là một nghệ sĩ trumpet, chỉ huy dàn nhạc và một nhà soạn nhạc tài năng, Davis là một trong những người đi đầu trong sự phát triển nhạc jazz từ thời Chiến tranh thế giới thứ hai đến thập niên 1990, trở thành \"hình tượng khổng lồ\" của nhạc Jazz.",
+      "country": "Hoa Kỳ"
+    },
+    {
+      "slug": "norah-jones",
+      "name": "Norah Jones",
+      "photoSrc": "/artists/norah-jones.jpg",
+      "bio": "Geethali Norah Jones Shankar, với nghệ danh là Norah Jones, là một nữ ca sĩ kiêm nhạc sĩ, diễn viên và nhạc công chơi piano, guitar, keyboard người Mỹ mang trong mình các dòng máu Anglo, Ấn Độ và Bengal. Cô là con gái của nghệ sĩ đàn sitar nổi tiếng người Ấn Độ, Ravi Shankar, chị em cùng cha khác mẹ với Anoushka Shankar.",
+      "country": "Hoa Kỳ"
+    },
+    {
+      "slug": "frank-sinatra",
+      "name": "Frank Sinatra",
+      "photoSrc": "/artists/frank-sinatra.jpg",
+      "bio": "Francis Albert Sinatra là một nam ca sĩ, diễn viên và nhà sản xuất người Mỹ. Sinatra là một trong những nghệ sĩ trình diễn thành công nhất thập niên 1940, 1950 và 1960. Ông là một trong những nghệ sĩ âm nhạc có số lượng đĩa bán chạy nhất thế giới, với hơn 150 triệu bản thu âm được tiêu thụ.",
+      "country": "Hoa Kỳ"
+    },
+    {
+      "slug": "nujabes",
+      "name": "Nujabes",
+      "photoSrc": null,
+      "bio": "Seba Jun là một nhà sản xuất âm nhạc hip hop và DJ người Nhật, thường thu âm dưới tên gọi Nujabes , cách đánh vần ngược lại tên của mình theo thứ tự họ tên của người Nhật. Nujabes, thường được phát âm là, cũng là chủ sở hữu của chuỗi phòng thu đặt tại Shibuya, T Records và Guinness Records, và là người sáng lập ra hãng thu âm độc lập Hydeout Productions.",
+      "country": "Nhật Bản"
+    },
+    {
+      "slug": "jinsang",
+      "name": "Jinsang",
+      "photoSrc": null,
+      "bio": "Jinsang là nhà sản xuất lofi hip-hop người Mỹ gốc Hàn.",
+      "country": "Hoa Kỳ"
+    },
+    {
+      "slug": "yiruma",
+      "name": "Yiruma",
+      "photoSrc": "/artists/yiruma.jpg",
+      "bio": "Yiruma là một nghệ sĩ dương cầm người Hàn Quốc. Anh bắt đầu chơi piano khi 5 tuổi và theo gia đình chuyển đến London định cư khi 11 tuổi, anh theo học tại trường năng khiếu Purcell of Music.",
+      "country": "Hàn Quốc"
+    },
+    {
+      "slug": "arthur-rubinstein",
+      "name": "Arthur Rubinstein",
+      "photoSrc": "/artists/arthur-rubinstein.jpg",
+      "bio": "Arthur Rubinstein là nghệ sĩ piano người Mỹ gốc Ba Lan nổi tiếng với những bản nhạc Chopin và được xem như là một trong những nghệ sĩ piano vĩ đại nhất thế kỉ 20. Ông đến Paris để khởi đầu sự nghiệp vào năm 1904, và lần cuối biểu diễn trên sân khấu vào tháng 5 năm 1976. Arthur Rubinstein nhận được nhiều giải thưởng quan trọng, trong đó có giải Grammy.",
+      "country": "Ba Lan"
+    },
+    {
+      "slug": "ludovico-einaudi",
+      "name": "Ludovico Einaudi",
+      "photoSrc": "/artists/ludovico-einaudi.jpg",
+      "bio": "Ludovico Einaudi OMRI là một nhạc sĩ dương cầm và nhà soạn nhạc người Ý. Ông được huấn luyện tại Conservatorio Verdi ở Milan bởi nhà soạn nhạc Luciano Berio đầu thập niên 1980. Einaudi bắt đầu sự nghiệp như là một nhà soạn nhạc cổ điển, nhưng chẳng bao lâu đã phối hợp với các loại nhạc khác như pop, rock, world music, và folk music.",
+      "country": "Ý"
+    },
+    {
+      "slug": "newjeans",
+      "name": "NewJeans",
+      "photoSrc": "/artists/newjeans.jpg",
+      "bio": "NewJeans là một nhóm nhạc nữ Hàn Quốc được thành lập và quản lý bởi ADOR. Nhóm bao gồm 4 thành viên: Minji, Hanni, Haerin và Hyein. Đội hình ban đầu của NewJeans bao gồm 5 thành viên. Tuy nhiên vào ngày 29 tháng 12 năm 2025, công ty quản lý thông báo thành viên Danielle đã bị chấm dứt hợp đồng độc quyền và rời nhóm vì lý do kiện tụng.",
+      "country": "Hàn Quốc"
+    },
+    {
+      "slug": "yoasobi",
+      "name": "YOASOBI",
+      "photoSrc": "/artists/yoasobi.jpg",
+      "bio": "Yoasobi là một ban nhạc được thành lập vào năm 2019 bởi Sony Music Entertainment Japan, gồm nhà sản xuất nhạc Vocaloid Ayase và ca sĩ ikura. Với khẩu hiệu \"âm nhạc từ tiểu thuyết\", nhóm ban đầu phát hành các bài hát dựa trên những truyện ngắn chọn lọc được đăng trên Monogatary.com, một trang web truyền thông xã hội dành cho các tác giả.",
+      "country": "Nhật Bản"
+    },
+    {
+      "slug": "edith-piaf",
+      "name": "Édith Piaf",
+      "photoSrc": "/artists/edith-piaf.jpg",
+      "bio": "Édith Giovanna Gassion, thường được biết đến với nghệ danh Édith Piaf và trước đó là La Môme Piaf là nữ ca sĩ huyền thoại của Pháp thế kỷ 20. Édith Piaf được biết tới qua rất nhiều bài hát nổi tiếng như La Vie en rose, Non, je ne regrette rien, Hymne à l'amour, Mon légionnaire, Padam Padam hay Milord.",
+      "country": "Pháp"
+    }
+  ]
+}

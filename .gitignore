@@ -1,0 +1,23 @@
+.superpowers/
+node_modules/
+.next/
+.env*
+!.env.example
+
+# vercel
+.vercel
+
+# misc
+.DS_Store
+*.pem
+/coverage
+/out/
+/build
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+/test-results/
+/playwright-report/
+
+# e2e build output
+/.next-e2e/

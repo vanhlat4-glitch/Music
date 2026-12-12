@@ -1,0 +1,614 @@
+{
+  "genres": [
+    {
+      "slug": "v-pop",
+      "name": "V-Pop",
+      "tagline": "Nhạc Việt đương đại, từ sân khấu đến phòng thu."
+    },
+    {
+      "slug": "viet-nam-xua",
+      "name": "Việt Nam xưa",
+      "tagline": "Giọng hát một thời, tình khúc không tuổi."
+    },
+    {
+      "slug": "us-uk-pop",
+      "name": "US-UK Pop",
+      "tagline": "Những bản pop làm nên thế giới."
+    },
+    {
+      "slug": "rock",
+      "name": "Rock",
+      "tagline": "Guitar, trống và những cú bùng nổ."
+    },
+    {
+      "slug": "jazz",
+      "name": "Jazz",
+      "tagline": "Ngẫu hứng dưới ánh đèn vàng."
+    },
+    {
+      "slug": "lofi-chill",
+      "name": "Lofi & Chill",
+      "tagline": "Nhịp chậm cho buổi tối yên tĩnh."
+    },
+    {
+      "slug": "khong-loi-co-dien",
+      "name": "Không lời & Cổ điển",
+      "tagline": "Piano và dàn nhạc, không cần lời."
+    },
+    {
+      "slug": "chau-a-the-gioi",
+      "name": "Châu Á & Thế giới",
+      "tagline": "K-Pop, J-Pop, chanson và hơn thế nữa."
+    }
+  ],
+  "_note": "price, stock, description, bio fallback, catalogNo, condition are invented (not from iTunes/Wikipedia).",
+  "items": [
+    {
+      "slug": "link-hoang-thuy-linh",
+      "collectionId": 1637486476,
+      "query": "Hoàng Thùy Linh LINK",
+      "entity": "album",
+      "genre": "v-pop",
+      "format": "LP12",
+      "priceVnd": 1150000,
+      "stock": 12,
+      "isFeatured": true,
+      "region": "vn",
+      "artistCountry": "Việt Nam",
+      "wiki": {
+        "vi": [
+          "Hoàng Thùy Linh"
+        ],
+        "en": [
+          "Hoang Thuy Linh"
+        ]
+      },
+      "description": "Album tổng hợp màu sắc dân gian và điện tử của Hoàng Thùy Linh, với những bài hát gây tiếng vang như See Tình.",
+      "bio": "Hoàng Thùy Linh là ca sĩ, diễn viên người Việt Nam, nổi tiếng với phong cách pha trộn chất liệu dân gian vào nhạc pop đương đại.",
+      "label": "The Leader Entertainment"
+    },
+    {
+      "slug": "bao-tang-cua-nuoi-tiec",
+      "collectionId": 1770496699,
+      "query": "Vũ. Bảo Tàng Của Nuối Tiếc",
+      "entity": "album",
+      "genre": "v-pop",
+      "format": "LP12",
+      "priceVnd": 1050000,
+      "stock": 8,
+      "isFeatured": false,
+      "region": "vn",
+      "artistCountry": "Việt Nam",
+      "wiki": {
+        "vi": [
+          "Vũ (ca sĩ)",
+          "Vũ. (ca sĩ)"
+        ],
+        "en": [
+          "Vũ (singer)"
+        ]
+      },
+      "description": "Album mới của Vũ. với những bản ballad dịu dàng về ký ức và nuối tiếc, hợp để nghe một mình vào buổi tối.",
+      "bio": "Vũ. là nhạc sĩ, ca sĩ người Việt Nam, được yêu mến nhờ giọng hát trầm ấm và ca từ giàu cảm xúc."
+    },
+    {
+      "slug": "dua-nhau-di-tron-chill",
+      "collectionId": 1637380022,
+      "query": "Đưa Nhau Đi Trốn Chill Version",
+      "entity": "album",
+      "genre": "v-pop",
+      "format": "SINGLE7",
+      "priceVnd": 520000,
+      "stock": 15,
+      "isFeatured": false,
+      "region": "vn",
+      "artistName": "Đen",
+      "artistCountry": "Việt Nam",
+      "wiki": {
+        "vi": [
+          "Đen (rapper)",
+          "Đen Vâu"
+        ],
+        "en": [
+          "Đen (rapper)"
+        ]
+      },
+      "description": "Bản chill của ca khúc rap tình cảm nổi tiếng, ép trên đĩa 7 inch 45 vòng/phút.",
+      "bio": "Đen, tên thật Nguyễn Đức Cường, là rapper người Việt Nam với những ca khúc mộc mạc, gần gũi.",
+      "label": "Đen Vâu"
+    },
+    {
+      "slug": "tinh-nho-khanh-ly",
+      "collectionId": 1601354412,
+      "query": "Khánh Ly Tình Nhớ",
+      "entity": "album",
+      "genre": "viet-nam-xua",
+      "format": "LP12",
+      "priceVnd": 1290000,
+      "stock": 6,
+      "isFeatured": true,
+      "region": "vn",
+      "artistCountry": "Việt Nam",
+      "wiki": {
+        "vi": [
+          "Khánh Ly"
+        ],
+        "en": [
+          "Khánh Ly"
+        ]
+      },
+      "description": "Tuyển tập những tình khúc qua giọng ca Khánh Ly, trầm buồn và da diết như một buổi chiều Sài Gòn xưa.",
+      "bio": "Khánh Ly là ca sĩ nổi tiếng gắn liền với nhạc Trịnh Công Sơn, được xem là một trong những giọng hát biểu tượng của tân nhạc Việt Nam."
+    },
+    {
+      "slug": "tac-pham-de-doi-le-thu",
+      "collectionId": 1560959623,
+      "query": "Lệ Thu Tác Phẩm Để Đời",
+      "entity": "album",
+      "genre": "viet-nam-xua",
+      "format": "LP12",
+      "priceVnd": 1190000,
+      "stock": 0,
+      "isFeatured": false,
+      "region": "vn",
+      "artistCountry": "Việt Nam",
+      "wiki": {
+        "vi": [
+          "Lệ Thu"
+        ],
+        "en": [
+          "Lệ Thu"
+        ]
+      },
+      "description": "Những ca khúc để đời của Lệ Thu, giọng hát sang và ấm của nhạc tiền chiến và nhạc vàng.",
+      "bio": "Lệ Thu là ca sĩ người Việt Nam, nổi tiếng từ thập niên 1960 với giọng hát ấm, cao sang."
+    },
+    {
+      "slug": "ngay-xua-hoang-thi-thai-thanh",
+      "collectionId": 1702124724,
+      "query": "Thái Thanh Ngày Xưa Hoàng Thị",
+      "entity": "album",
+      "genre": "viet-nam-xua",
+      "format": "LP12",
+      "priceVnd": 1090000,
+      "stock": 5,
+      "isFeatured": false,
+      "region": "vn",
+      "artistCountry": "Việt Nam",
+      "wiki": {
+        "vi": [
+          "Thái Thanh"
+        ],
+        "en": [
+          "Thai Thanh"
+        ]
+      },
+      "description": "Giọng ca Thái Thanh trong những bản nhạc về một thời đã xa, trong trẻo và đầy hoài niệm.",
+      "bio": "Thái Thanh là ca sĩ được mệnh danh là tiếng hát vượt thời gian của tân nhạc Việt Nam."
+    },
+    {
+      "slug": "1989-taylor-swift",
+      "collectionId": 1440935467,
+      "query": "Taylor Swift 1989",
+      "entity": "album",
+      "genre": "us-uk-pop",
+      "format": "LP12",
+      "priceVnd": 1350000,
+      "stock": 10,
+      "isFeatured": true,
+      "region": "intl",
+      "artistCountry": "Hoa Kỳ",
+      "wiki": {
+        "vi": [
+          "Taylor Swift"
+        ],
+        "en": [
+          "Taylor Swift"
+        ]
+      },
+      "description": "Album pop chói sáng của Taylor Swift với Shake It Off, Blank Space và Style.",
+      "bio": "Taylor Swift là ca sĩ, nhạc sĩ người Mỹ, một trong những nghệ sĩ bán đĩa nhiều nhất thế giới.",
+      "label": "Big Machine Records"
+    },
+    {
+      "slug": "21-adele",
+      "collectionId": 403037872,
+      "query": "Adele 21",
+      "entity": "album",
+      "genre": "us-uk-pop",
+      "format": "LP12",
+      "priceVnd": 1240000,
+      "stock": 9,
+      "isFeatured": false,
+      "region": "intl",
+      "artistCountry": "Anh",
+      "wiki": {
+        "vi": [
+          "Adele"
+        ],
+        "en": [
+          "Adele"
+        ]
+      },
+      "description": "Album soul-pop đẫm cảm xúc với Rolling in the Deep và Someone Like You.",
+      "bio": "Adele là ca sĩ, nhạc sĩ người Anh, nổi tiếng với giọng hát mạnh và những bản ballad day dứt."
+    },
+    {
+      "slug": "bad-habits-ed-sheeran",
+      "collectionId": 1571330207,
+      "query": "Ed Sheeran Bad Habits",
+      "entity": "album",
+      "genre": "us-uk-pop",
+      "format": "SINGLE7",
+      "priceVnd": 490000,
+      "stock": 20,
+      "isFeatured": false,
+      "region": "intl",
+      "artistCountry": "Anh",
+      "wiki": {
+        "vi": [
+          "Ed Sheeran"
+        ],
+        "en": [
+          "Ed Sheeran"
+        ]
+      },
+      "description": "Đĩa đơn synth-pop sôi động của Ed Sheeran, ép trên đĩa 7 inch.",
+      "bio": "Ed Sheeran là ca sĩ, nhạc sĩ người Anh, nổi tiếng với phong cách acoustic pop.",
+      "label": "Asylum Records UK"
+    },
+    {
+      "slug": "a-night-at-the-opera-queen",
+      "collectionId": 6781023399,
+      "query": "Queen A Night at the Opera",
+      "entity": "album",
+      "genre": "rock",
+      "format": "LP12",
+      "priceVnd": 1390000,
+      "stock": 7,
+      "isFeatured": true,
+      "region": "intl",
+      "artistCountry": "Anh",
+      "wiki": {
+        "vi": [
+          "Queen (ban nhạc)"
+        ],
+        "en": [
+          "Queen (band)"
+        ]
+      },
+      "description": "Album có Bohemian Rhapsody, tuyệt tác của Queen và của lịch sử rock.",
+      "bio": "Queen là ban nhạc rock người Anh với giọng ca huyền thoại Freddie Mercury.",
+      "label": "Hollywood Records"
+    },
+    {
+      "slug": "mtv-unplugged-in-new-york-nirvana",
+      "collectionId": 1440892370,
+      "query": "Nirvana MTV Unplugged",
+      "entity": "album",
+      "genre": "rock",
+      "format": "LP12",
+      "priceVnd": 1180000,
+      "stock": 0,
+      "isFeatured": false,
+      "region": "intl",
+      "artistCountry": "Hoa Kỳ",
+      "wiki": {
+        "vi": [
+          "Nirvana (ban nhạc)"
+        ],
+        "en": [
+          "Nirvana (band)"
+        ]
+      },
+      "description": "Buổi biểu diễn acoustic thu âm trực tiếp, mộc và đau đáu của Nirvana.",
+      "bio": "Nirvana là ban nhạc grunge người Mỹ do Kurt Cobain thành lập."
+    },
+    {
+      "slug": "wish-you-were-here-pink-floyd",
+      "collectionId": 1065973975,
+      "query": "Pink Floyd Wish You Were Here",
+      "entity": "album",
+      "genre": "rock",
+      "format": "LP12",
+      "priceVnd": 1320000,
+      "stock": 6,
+      "isFeatured": false,
+      "region": "intl",
+      "artistCountry": "Anh",
+      "wiki": {
+        "vi": [
+          "Pink Floyd"
+        ],
+        "en": [
+          "Pink Floyd"
+        ]
+      },
+      "description": "Album progressive rock kinh điển của Pink Floyd, nổi bật với Shine On You Crazy Diamond.",
+      "bio": "Pink Floyd là ban nhạc rock progressive người Anh nổi tiếng với các album concept.",
+      "label": "Pink Floyd Music Ltd."
+    },
+    {
+      "slug": "kind-of-blue-miles-davis",
+      "collectionId": 268443092,
+      "query": "Miles Davis Kind of Blue",
+      "entity": "album",
+      "genre": "jazz",
+      "format": "LP12",
+      "priceVnd": 1280000,
+      "stock": 8,
+      "isFeatured": true,
+      "region": "intl",
+      "artistCountry": "Hoa Kỳ",
+      "wiki": {
+        "vi": [
+          "Miles Davis"
+        ],
+        "en": [
+          "Miles Davis"
+        ]
+      },
+      "description": "Album jazz bán chạy nhất mọi thời đại, với So What và Blue in Green.",
+      "bio": "Miles Davis là nghệ sĩ kèn trumpet và nhà soạn nhạc jazz người Mỹ có ảnh hưởng bậc nhất.",
+      "label": "Columbia / Sony Music"
+    },
+    {
+      "slug": "come-away-with-me-norah-jones",
+      "collectionId": 1624173298,
+      "query": "Norah Jones Come Away With Me",
+      "entity": "album",
+      "genre": "jazz",
+      "format": "LP12",
+      "priceVnd": 1120000,
+      "stock": 11,
+      "isFeatured": false,
+      "region": "intl",
+      "artistCountry": "Hoa Kỳ",
+      "wiki": {
+        "vi": [
+          "Norah Jones"
+        ],
+        "en": [
+          "Norah Jones"
+        ]
+      },
+      "description": "Album ra mắt êm ái của Norah Jones, với Don't Know Why.",
+      "bio": "Norah Jones là ca sĩ, nghệ sĩ piano người Mỹ, đoạt nhiều giải Grammy.",
+      "label": "Blue Note Records"
+    },
+    {
+      "slug": "songs-for-swingin-lovers-frank-sinatra",
+      "collectionId": 1440841946,
+      "query": "Frank Sinatra Songs for Swingin' Lovers",
+      "entity": "album",
+      "genre": "jazz",
+      "format": "LP12",
+      "priceVnd": 1060000,
+      "stock": 7,
+      "isFeatured": false,
+      "region": "intl",
+      "artistCountry": "Hoa Kỳ",
+      "wiki": {
+        "vi": [
+          "Frank Sinatra"
+        ],
+        "en": [
+          "Frank Sinatra"
+        ]
+      },
+      "description": "Album swing sang trọng của Frank Sinatra, hợp với ly rượu cuối ngày.",
+      "bio": "Frank Sinatra là ca sĩ, diễn viên người Mỹ, một biểu tượng của nhạc pop thế kỷ 20."
+    },
+    {
+      "slug": "spiritual-state-nujabes",
+      "collectionId": 1078912616,
+      "query": "Nujabes Spiritual State",
+      "entity": "album",
+      "genre": "lofi-chill",
+      "format": "LP12",
+      "priceVnd": 1210000,
+      "stock": 6,
+      "isFeatured": false,
+      "region": "intl",
+      "artistCountry": "Nhật Bản",
+      "wiki": {
+        "vi": [
+          "Nujabes"
+        ],
+        "en": [
+          "Nujabes"
+        ]
+      },
+      "description": "Album jazz hip-hop trầm lắng của Nujabes, nền tảng của phong cách lofi.",
+      "bio": "Nujabes là nhà sản xuất âm nhạc người Nhật, người mở đường cho jazz hip-hop."
+    },
+    {
+      "slug": "life-jinsang",
+      "collectionId": 1860643744,
+      "query": "Jinsang Life",
+      "entity": "album",
+      "genre": "lofi-chill",
+      "format": "LP12",
+      "priceVnd": 890000,
+      "stock": 14,
+      "isFeatured": false,
+      "region": "intl",
+      "artistCountry": "Hoa Kỳ",
+      "wiki": {
+        "vi": [],
+        "en": [
+          "Jinsang"
+        ]
+      },
+      "description": "Những beat lofi mượt mà của Jinsang để học bài hay làm việc đêm khuya.",
+      "bio": "Jinsang là nhà sản xuất lofi hip-hop người Mỹ gốc Hàn."
+    },
+    {
+      "slug": "other-side-of-phase-nujabes",
+      "collectionId": 1536887673,
+      "query": "Nujabes Other Side of Phase",
+      "entity": "album",
+      "genre": "lofi-chill",
+      "format": "SINGLE7",
+      "priceVnd": 590000,
+      "stock": 9,
+      "isFeatured": false,
+      "region": "intl",
+      "artistCountry": "Nhật Bản",
+      "wiki": {
+        "vi": [
+          "Nujabes"
+        ],
+        "en": [
+          "Nujabes"
+        ]
+      },
+      "description": "Đĩa đơn 7 inch của Nujabes cho người sưu tầm.",
+      "bio": "Nujabes là nhà sản xuất âm nhạc người Nhật, người mở đường cho jazz hip-hop."
+    },
+    {
+      "slug": "first-love-yiruma",
+      "collectionId": 1436677753,
+      "query": "Yiruma First Love",
+      "entity": "album",
+      "genre": "khong-loi-co-dien",
+      "format": "LP12",
+      "priceVnd": 990000,
+      "stock": 10,
+      "isFeatured": false,
+      "region": "intl",
+      "title": "First Love",
+      "artistCountry": "Hàn Quốc",
+      "wiki": {
+        "vi": [
+          "Yiruma"
+        ],
+        "en": [
+          "Yiruma"
+        ]
+      },
+      "description": "Album piano trong trẻo của Yiruma, có River Flows in You.",
+      "bio": "Yiruma là nghệ sĩ piano và nhà soạn nhạc người Hàn Quốc gốc Anh.",
+      "label": "Stomp Music"
+    },
+    {
+      "slug": "chopin-nocturnes-rubinstein",
+      "collectionId": 594180316,
+      "query": "Chopin Nocturnes Rubinstein",
+      "entity": "album",
+      "genre": "khong-loi-co-dien",
+      "format": "LP12",
+      "priceVnd": 1090000,
+      "stock": 5,
+      "isFeatured": false,
+      "region": "intl",
+      "artistCountry": "Ba Lan",
+      "wiki": {
+        "vi": [
+          "Arthur Rubinstein"
+        ],
+        "en": [
+          "Arthur Rubinstein"
+        ]
+      },
+      "description": "Nocturne của Chopin qua tay Arthur Rubinstein, bản thu được yêu mến suốt nhiều thập niên.",
+      "bio": "Arthur Rubinstein là nghệ sĩ piano người Ba Lan gốc Do Thái, một trong những nghệ sĩ piano lớn nhất thế kỷ 20."
+    },
+    {
+      "slug": "divenire-ludovico-einaudi",
+      "collectionId": 1741557194,
+      "query": "Ludovico Einaudi Divenire",
+      "entity": "album",
+      "genre": "khong-loi-co-dien",
+      "format": "LP12",
+      "priceVnd": 1230000,
+      "stock": 6,
+      "isFeatured": false,
+      "region": "intl",
+      "artistCountry": "Ý",
+      "wiki": {
+        "vi": [
+          "Ludovico Einaudi"
+        ],
+        "en": [
+          "Ludovico Einaudi"
+        ]
+      },
+      "description": "Piano và dàn dây của Ludovico Einaudi, vừa tối giản vừa giàu cảm xúc.",
+      "bio": "Ludovico Einaudi là nhà soạn nhạc và nghệ sĩ piano người Ý."
+    },
+    {
+      "slug": "get-up-newjeans",
+      "collectionId": 1695951888,
+      "query": "NewJeans Get Up",
+      "entity": "album",
+      "genre": "chau-a-the-gioi",
+      "format": "LP12",
+      "priceVnd": 1090000,
+      "stock": 12,
+      "isFeatured": true,
+      "region": "intl",
+      "title": "Get Up",
+      "artistCountry": "Hàn Quốc",
+      "wiki": {
+        "vi": [
+          "NewJeans"
+        ],
+        "en": [
+          "NewJeans"
+        ]
+      },
+      "description": "EP K-Pop tươi mát của NewJeans với Super Shy và ETA.",
+      "bio": "NewJeans là nhóm nhạc nữ Hàn Quốc ra mắt năm 2022."
+    },
+    {
+      "slug": "idol-yoasobi",
+      "collectionId": 1688334284,
+      "query": "YOASOBI Idol",
+      "entity": "album",
+      "genre": "chau-a-the-gioi",
+      "format": "SINGLE7",
+      "priceVnd": 650000,
+      "stock": 13,
+      "isFeatured": false,
+      "region": "intl",
+      "artistCountry": "Nhật Bản",
+      "wiki": {
+        "vi": [
+          "Yoasobi"
+        ],
+        "en": [
+          "Yoasobi"
+        ]
+      },
+      "description": "Đĩa đơn J-Pop bùng nổ của YOASOBI, ép trên đĩa 7 inch.",
+      "bio": "YOASOBI là bộ đôi âm nhạc Nhật Bản gồm nhà soạn nhạc Ayase và ca sĩ Ikura.",
+      "label": "YOASOBI"
+    },
+    {
+      "slug": "edith-piaf",
+      "collectionId": 1317914013,
+      "query": "Edith Piaf",
+      "entity": "album",
+      "genre": "chau-a-the-gioi",
+      "format": "LP12",
+      "priceVnd": 1160000,
+      "stock": 6,
+      "isFeatured": false,
+      "region": "intl",
+      "title": "Édith Piaf",
+      "artistName": "Édith Piaf",
+      "artistCountry": "Pháp",
+      "wiki": {
+        "vi": [
+          "Édith Piaf"
+        ],
+        "en": [
+          "Édith Piaf"
+        ]
+      },
+      "description": "Tuyển tập chanson của Édith Piaf, giọng hát biểu tượng của nước Pháp.",
+      "bio": "Édith Piaf là ca sĩ người Pháp, một biểu tượng của chanson."
+    }
+  ]
+}

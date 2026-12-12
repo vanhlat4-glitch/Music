@@ -1,0 +1,953 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mặt B — Tài liệu Thiết kế: Use Case · Sitemap · MoSCoW</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Be Vietnam Pro', 'Segoe UI', Arial, sans-serif;
+      background: #f4f4f5;
+      color: #000000;
+      padding: 28px 24px 72px;
+      line-height: 1.55;
+    }
+    .wrap {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+    }
+    .toolbar, .card {
+      background: #ffffff;
+      border: 1.5px solid #000000;
+      padding: 20px 24px;
+    }
+    .toolbar {
+      position: sticky;
+      top: 12px;
+      z-index: 20;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+    }
+    .toolbar h1 { font-size: 18px; font-weight: 700; }
+    .toolbar p, .card-sub { font-size: 13px; color: #3f3f46; margin-top: 2px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+    .btn {
+      cursor: pointer;
+      border: 1.5px solid #000000;
+      background: #ffffff;
+      color: #000000;
+      padding: 8px 14px;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      transition: background 0.15s, color 0.15s;
+    }
+    .btn:hover { background: #e4e4e7; }
+    .btn-primary { background: #000000; color: #ffffff; }
+    .btn-primary:hover { background: #27272a; }
+
+    .toc {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .toc a {
+      text-decoration: none;
+      color: #000000;
+      border: 1px solid #000000;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      background: #fafafa;
+    }
+    .toc a.sec-link { background: #000000; color: #ffffff; }
+    .toc a:hover { background: #27272a; color: #ffffff; }
+
+    .part-banner {
+      background: #000000;
+      color: #ffffff;
+      padding: 12px 18px;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+    .card-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1.5px solid #000000;
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+    .card-head h2 { font-size: 17px; font-weight: 700; }
+    .sheet {
+      display: flex;
+      justify-content: center;
+      overflow-x: auto;
+      padding-bottom: 8px;
+    }
+    .sheet svg {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      margin-top: 16px;
+    }
+    th, td {
+      border: 1px solid #000000;
+      padding: 9px 12px;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      background: #f4f4f5;
+      font-weight: 700;
+      width: 210px;
+    }
+    .grid-table th { width: auto; white-space: nowrap; }
+    ol.flow-list {
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    code {
+      font-family: Consolas, monospace;
+      font-size: 12px;
+      background: #f4f4f5;
+      padding: 1px 5px;
+      border: 1px solid #d4d4d8;
+    }
+    .note {
+      margin-top: 12px;
+      font-size: 12.5px;
+      color: #3f3f46;
+    }
+    @media print {
+      body { background: #ffffff; padding: 0; }
+      .toolbar, .actions { display: none; }
+      .card { border: 1px solid #000000; break-inside: avoid; page-break-inside: avoid; }
+      .part-banner { break-after: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <!-- Thanh điều hướng tổng -->
+    <header class="toolbar">
+      <div style="flex:1; min-width:300px;">
+        <h1>Mặt B — Bộ Sơ đồ Thiết kế (Use Case · Sitemap · MoSCoW)</h1>
+        <p>Tài liệu gộp chuẩn đen trắng học thuật (#000000 trên #ffffff) — hỗ trợ xuất PNG (3×), SVG và in PDF.</p>
+        <nav class="toc" aria-label="Mục lục tài liệu">
+          <a href="#part-usecase" class="sec-link">I. Use Case</a>
+          <a href="#uc-overview">Tổng quát</a>
+          <a href="#detail-uc01">UC01</a>
+          <a href="#detail-uc02">UC02</a>
+          <a href="#detail-uc03">UC03</a>
+          <a href="#detail-uc04">UC04</a>
+          <a href="#detail-uc05">UC05</a>
+          <a href="#part-sitemap" class="sec-link">II. Sitemap</a>
+          <a href="#part-moscow" class="sec-link">III. MoSCoW</a>
+        </nav>
+      </div>
+      <div class="actions">
+        <button type="button" id="print-btn" class="btn btn-primary">In / Lưu toàn bộ PDF</button>
+      </div>
+    </header>
+
+    <!-- ================================================================ -->
+    <!-- PHẦN I: USE CASE                                                 -->
+    <!-- ================================================================ -->
+    <div id="part-usecase" class="part-banner">Phần I · Sơ đồ Use Case Tổng quát &amp; Phân rã Chi tiết</div>
+
+    <section id="uc-overview" class="card" aria-labelledby="ov-title">
+      <div class="card-head">
+        <div>
+          <h2 id="ov-title">1.0 Sơ đồ Use Case Tổng quát (5 Use Cases · 1 Tác nhân Khách hàng)</h2>
+          <p class="card-sub">Khách hàng thực hiện được cả 5 nhóm chức năng; mua sắm và đặt hàng không bắt buộc đăng nhập.</p>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn btn-primary" data-export-png="svg-overview" data-filename="mat-b-usecase-tong-quat-3x.png">Tải PNG (3×)</button>
+          <button type="button" class="btn" data-export-svg="svg-overview" data-filename="mat-b-usecase-tong-quat.svg">Tải SVG</button>
+        </div>
+      </div>
+
+      <div class="sheet">
+        <svg id="svg-overview" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 740" width="1120" height="740" role="img" aria-label="Sơ đồ Use Case Tổng quát Mặt B">
+          <rect x="0" y="0" width="1120" height="740" fill="#ffffff" />
+          <g>
+            <rect x="360" y="40" width="700" height="660" rx="6" fill="#ffffff" stroke="#000000" stroke-width="2.2" />
+            <text x="710" y="78" text-anchor="middle" fill="#000000" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Hệ thống Cửa hàng Đĩa than Mặt B</text>
+          </g>
+          <g stroke="#000000" stroke-width="1.8" fill="none">
+            <line x1="234" y1="385" x2="495" y2="155" />
+            <line x1="234" y1="385" x2="495" y2="270" />
+            <line x1="234" y1="385" x2="495" y2="385" />
+            <line x1="234" y1="385" x2="495" y2="500" />
+            <line x1="234" y1="385" x2="495" y2="615" />
+          </g>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" fill="#000000" text-anchor="middle">
+            <circle cx="175" cy="335" r="20" fill="#ffffff" stroke="#000000" stroke-width="2.2" />
+            <line x1="175" y1="355" x2="175" y2="415" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="142" y1="376" x2="208" y2="376" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="175" y1="415" x2="148" y2="458" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="175" y1="415" x2="202" y2="458" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <text x="175" y="484">Khách hàng</text>
+          </g>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="16" font-weight="500" fill="#000000" text-anchor="middle">
+            <ellipse cx="710" cy="155" rx="215" ry="44" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="710" y="160">Khám phá &amp; Tìm kiếm đĩa than</text>
+            <ellipse cx="710" cy="270" rx="215" ry="44" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="710" y="275">Nghe thử đĩa than</text>
+            <ellipse cx="710" cy="385" rx="215" ry="44" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="710" y="390">Quản lý Giỏ hàng &amp; Yêu thích</text>
+            <ellipse cx="710" cy="500" rx="215" ry="44" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="710" y="505">Đặt hàng &amp; Thanh toán</text>
+            <ellipse cx="710" cy="615" rx="215" ry="44" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="710" y="620">Quản lý Tài khoản &amp; Đơn hàng</text>
+          </g>
+        </svg>
+      </div>
+
+      <table class="grid-table">
+        <thead>
+          <tr><th>Mã UC</th><th>Tên Use Case</th><th>Tác nhân</th><th>Tóm tắt phạm vi chức năng</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>UC01</strong></td><td>Khám phá &amp; Tìm kiếm đĩa than</td><td>Khách hàng</td><td>Trang chủ 3D (<code>/</code>), Giới thiệu (<code>/gioi-thieu</code>), Tìm/Lọc/Sắp xếp Cửa hàng (<code>/cua-hang</code>), Chi tiết đĩa (<code>/dia/[slug]</code>) &amp; Nghệ sĩ (<code>/nghe-si</code>).</td></tr>
+          <tr><td><strong>UC02</strong></td><td>Nghe thử đĩa than</td><td>Khách hàng</td><td>Mở Phòng nghe từ trang chi tiết đĩa, phát đoạn 30s, chọn bài Mặt A/B, chuyển bài, chỉnh âm lượng.</td></tr>
+          <tr><td><strong>UC03</strong></td><td>Quản lý Giỏ hàng &amp; Yêu thích</td><td>Khách hàng</td><td>Thả tim lưu/bỏ lưu đĩa (<code>/yeu-thich</code>), thêm vào giỏ kèm Toast, chỉnh số lượng hoặc xóa ở <code>CartDrawer</code> / <code>/gio-hang</code>.</td></tr>
+          <tr><td><strong>UC04</strong></td><td>Đặt hàng &amp; Thanh toán</td><td>Khách hàng</td><td>Quy trình 3 bước tại <code>/thanh-toan</code>: 1. Thông tin → 2. Vận chuyển → 3. Thanh toán (QR sao chép STK/mã đơn hoặc COD).</td></tr>
+          <tr><td><strong>UC05</strong></td><td>Quản lý Tài khoản &amp; Đơn hàng</td><td>Khách hàng</td><td>Đăng ký/Đăng nhập (<code>/dang-nhap</code>), đăng xuất, xem lịch sử đơn và hủy đơn đang xử lý tại <code>/tai-khoan</code>.</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- UC01 -->
+    <section id="detail-uc01" class="card" aria-labelledby="uc01-title">
+      <div class="card-head">
+        <div>
+          <h2 id="uc01-title">1.1 Chi tiết UC01 — Khám phá &amp; Tìm kiếm đĩa than</h2>
+          <p class="card-sub">Duyệt trang chủ 3D, lọc đa tiêu chí ở cửa hàng, xem chi tiết sản phẩm và nghệ sĩ.</p>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn btn-primary" data-export-png="svg-uc01" data-filename="mat-b-uc01-chi-tiet-3x.png">Tải PNG (3×)</button>
+          <button type="button" class="btn" data-export-svg="svg-uc01" data-filename="mat-b-uc01-chi-tiet.svg">Tải SVG</button>
+        </div>
+      </div>
+
+      <div class="sheet">
+        <svg id="svg-uc01" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520" role="img" aria-label="Sơ đồ chi tiết UC01">
+          <rect x="0" y="0" width="1120" height="520" fill="#ffffff" />
+          <rect x="260" y="24" width="830" height="472" rx="6" fill="#ffffff" stroke="#000000" stroke-width="2.2" />
+          <text x="675" y="60" text-anchor="middle" fill="#000000" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">UC01 · Khám phá &amp; Tìm kiếm đĩa than</text>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#000000" text-anchor="middle">
+            <circle cx="125" cy="215" r="18" fill="#ffffff" stroke="#000000" stroke-width="2.2" />
+            <line x1="125" y1="233" x2="125" y2="288" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="95" y1="252" x2="155" y2="252" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="125" y1="288" x2="100" y2="328" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="125" y1="288" x2="150" y2="328" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <text x="125" y="352">Khách hàng</text>
+          </g>
+          <g stroke="#000000" stroke-width="1.8" fill="none">
+            <line x1="176" y1="258" x2="300" y2="125" />
+            <line x1="176" y1="258" x2="300" y2="225" />
+            <line x1="176" y1="258" x2="300" y2="325" />
+            <line x1="176" y1="258" x2="300" y2="425" />
+          </g>
+          <g stroke="#000000" stroke-width="1.6" fill="none">
+            <line x1="740" y1="225" x2="613" y2="225" stroke-dasharray="6,5" />
+            <polyline points="625,219 612,225 625,231" stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="740" y1="325" x2="613" y2="325" stroke-dasharray="6,5" />
+            <polyline points="625,319 612,325 625,331" stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="740" y1="425" x2="610" y2="342" stroke-dasharray="6,5" />
+            <polyline points="623,343 609,341 616,353" stroke-linecap="round" stroke-linejoin="round" />
+          </g>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="13" font-style="italic" fill="#000000" text-anchor="middle">
+            <text x="675" y="216">&lt;&lt;extend&gt;&gt;</text>
+            <text x="675" y="316">&lt;&lt;extend&gt;&gt;</text>
+            <text x="688" y="376">&lt;&lt;extend&gt;&gt;</text>
+          </g>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#000000" text-anchor="middle">
+            <ellipse cx="455" cy="125" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="455" y="130">Xem Trang chủ 3D &amp; Giới thiệu</text>
+            <ellipse cx="455" cy="225" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="455" y="230">Tìm kiếm, Lọc &amp; Sắp xếp đĩa</text>
+            <ellipse cx="455" cy="325" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="455" y="330">Xem chi tiết đĩa than</text>
+            <ellipse cx="455" cy="425" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="455" y="430">Xem danh sách &amp; tiểu sử Nghệ sĩ</text>
+            <ellipse cx="895" cy="225" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="895" y="230">Gỡ bộ lọc qua Filter Chip</text>
+            <ellipse cx="895" cy="325" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="895" y="330">Chuyển góc ảnh (Cross-fade)</text>
+            <ellipse cx="895" cy="425" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" stroke-dasharray="5,3" />
+            <text x="895" y="430">Mở Phòng nghe (UC02)</text>
+          </g>
+        </svg>
+      </div>
+
+      <table>
+        <tr><th>Tác nhân</th><td>Khách hàng.</td></tr>
+        <tr><th>Điều kiện tiên quyết</th><td>Truy cập website Mặt B (<code>/</code>, <code>/cua-hang</code>, <code>/dia/[slug]</code>, <code>/nghe-si</code>).</td></tr>
+        <tr><th>Luồng sự kiện chính</th><td>
+          <ol class="flow-list">
+            <li>Khách hàng xem sân khấu đĩa 3D trên trang chủ (<code>/</code>) và bấm <strong>Vào cửa hàng</strong>.</li>
+            <li>Tại <code>/cua-hang</code>, nhập từ khóa tìm kiếm, chọn bộ lọc (Thể loại, Định dạng LP 12″ / Single 7″, Khoảng giá, Khu vực) hoặc đổi sắp xếp.</li>
+            <li>Hệ thống lọc tức thì, cập nhật số đĩa và hiện <strong>Active Filter Chips</strong> (bấm <code>×</code> để gỡ từng tiêu chí hoặc <em>Xóa hết</em>).</li>
+            <li>Mở <code>/dia/[slug]</code> để xem bộ ảnh (cross-fade khi đổi thumbnail), thông số kỹ thuật, tracklist Mặt A/B hoặc bấm sang trang Nghệ sĩ (<code>/nghe-si/[slug]</code>).</li>
+          </ol>
+        </td></tr>
+        <tr><th>Luồng ngoại lệ</th><td>Không có đĩa khớp bộ lọc → hiện trạng thái trống kèm nút <strong>Xóa bộ lọc</strong>.</td></tr>
+      </table>
+    </section>
+
+    <!-- UC02 -->
+    <section id="detail-uc02" class="card" aria-labelledby="uc02-title">
+      <div class="card-head">
+        <div>
+          <h2 id="uc02-title">1.2 Chi tiết UC02 — Nghe thử đĩa than (Phòng nghe)</h2>
+          <p class="card-sub">Mở overlay máy hát cổ, chọn bài ở Mặt A/B và điều khiển phát đoạn nghe thử 30 giây.</p>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn btn-primary" data-export-png="svg-uc02" data-filename="mat-b-uc02-chi-tiet-3x.png">Tải PNG (3×)</button>
+          <button type="button" class="btn" data-export-svg="svg-uc02" data-filename="mat-b-uc02-chi-tiet.svg">Tải SVG</button>
+        </div>
+      </div>
+
+      <div class="sheet">
+        <svg id="svg-uc02" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520" role="img" aria-label="Sơ đồ chi tiết UC02">
+          <rect x="0" y="0" width="1120" height="520" fill="#ffffff" />
+          <rect x="260" y="24" width="830" height="472" rx="6" fill="#ffffff" stroke="#000000" stroke-width="2.2" />
+          <text x="675" y="60" text-anchor="middle" fill="#000000" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">UC02 · Nghe thử đĩa than (Phòng nghe)</text>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#000000" text-anchor="middle">
+            <circle cx="125" cy="215" r="18" fill="#ffffff" stroke="#000000" stroke-width="2.2" />
+            <line x1="125" y1="233" x2="125" y2="288" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="95" y1="252" x2="155" y2="252" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="125" y1="288" x2="100" y2="328" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="125" y1="288" x2="150" y2="328" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <text x="125" y="352">Khách hàng</text>
+          </g>
+          <g stroke="#000000" stroke-width="1.8" fill="none">
+            <line x1="176" y1="258" x2="300" y2="225" />
+            <line x1="176" y1="258" x2="300" y2="415" />
+          </g>
+          <g stroke="#000000" stroke-width="1.6" fill="none">
+            <line x1="610" y1="205" x2="737" y2="128" stroke-dasharray="6,5" />
+            <polyline points="723,129 738,127 730,139" stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="740" y1="225" x2="613" y2="225" stroke-dasharray="6,5" />
+            <polyline points="625,219 612,225 625,231" stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="740" y1="325" x2="610" y2="245" stroke-dasharray="6,5" />
+            <polyline points="623,246 609,244 616,256" stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="740" y1="425" x2="585" y2="255" stroke-dasharray="6,5" />
+            <polyline points="598,259 584,254 589,268" stroke-linecap="round" stroke-linejoin="round" />
+          </g>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="13" font-style="italic" fill="#000000" text-anchor="middle">
+            <text x="664" y="152">&lt;&lt;include&gt;&gt;</text>
+            <text x="675" y="216">&lt;&lt;extend&gt;&gt;</text>
+            <text x="688" y="278">&lt;&lt;extend&gt;&gt;</text>
+            <text x="690" y="336">&lt;&lt;extend&gt;&gt;</text>
+          </g>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#000000" text-anchor="middle">
+            <ellipse cx="455" cy="225" rx="155" ry="38" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="455" y="230">Mở Phòng nghe (Overlay)</text>
+            <ellipse cx="455" cy="415" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="455" y="420">Đóng Phòng nghe (✕ / Esc)</text>
+            <ellipse cx="895" cy="125" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="895" y="130">Phát bản nghe thử 30s</text>
+            <ellipse cx="895" cy="225" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="895" y="230">Chọn bài hát (Mặt A / Mặt B)</text>
+            <ellipse cx="895" cy="325" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="895" y="330">Phát / Tạm dừng / Chuyển bài</text>
+            <ellipse cx="895" cy="425" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="895" y="430">Chỉnh âm lượng &amp; Tắt tiếng</text>
+          </g>
+        </svg>
+      </div>
+
+      <table>
+        <tr><th>Tác nhân</th><td>Khách hàng.</td></tr>
+        <tr><th>Điều kiện tiên quyết</th><td>Đang ở trang chi tiết đĩa (<code>/dia/[slug]</code>) có ít nhất một bài hát có <code>previewSrc</code>.</td></tr>
+        <tr><th>Luồng sự kiện chính</th><td>
+          <ol class="flow-list">
+            <li>Bấm nút <strong>NGHE THỬ</strong> → mở overlay Phòng nghe với bìa đĩa, máy hát đĩa quay và phát ngay bài đầu tiên.</li>
+            <li>Bài đang phát hiện chữ vàng kèm sóng nhạc <code>MiniEq</code> (không viền khung) và đồng hồ đếm <code>0:xx / 0:30 · Bản nghe thử 30s</code>.</li>
+            <li>Chọn bài ở Mặt A/B, chuyển bài trước/sau, tạm dừng/phát, chỉnh âm lượng hoặc bấm <code>✕</code> / <code>Esc</code> để đóng.</li>
+          </ol>
+        </td></tr>
+        <tr><th>Luồng ngoại lệ</th><td>Bài không có bản nghe thử bị làm mờ (disabled); chuyển trang sẽ tự dừng phát nhạc.</td></tr>
+      </table>
+    </section>
+
+    <!-- UC03 -->
+    <section id="detail-uc03" class="card" aria-labelledby="uc03-title">
+      <div class="card-head">
+        <div>
+          <h2 id="uc03-title">1.3 Chi tiết UC03 — Quản lý Giỏ hàng &amp; Yêu thích</h2>
+          <p class="card-sub">Thả tim lưu đĩa và thao tác thêm/chỉnh giỏ hàng kèm phản hồi Toast &amp; huy hiệu GIỎ (n).</p>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn btn-primary" data-export-png="svg-uc03" data-filename="mat-b-uc03-chi-tiet-3x.png">Tải PNG (3×)</button>
+          <button type="button" class="btn" data-export-svg="svg-uc03" data-filename="mat-b-uc03-chi-tiet.svg">Tải SVG</button>
+        </div>
+      </div>
+
+      <div class="sheet">
+        <svg id="svg-uc03" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520" role="img" aria-label="Sơ đồ chi tiết UC03">
+          <rect x="0" y="0" width="1120" height="520" fill="#ffffff" />
+          <rect x="260" y="24" width="830" height="472" rx="6" fill="#ffffff" stroke="#000000" stroke-width="2.2" />
+          <text x="675" y="60" text-anchor="middle" fill="#000000" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">UC03 · Quản lý Giỏ hàng &amp; Yêu thích</text>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#000000" text-anchor="middle">
+            <circle cx="125" cy="215" r="18" fill="#ffffff" stroke="#000000" stroke-width="2.2" />
+            <line x1="125" y1="233" x2="125" y2="288" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="95" y1="252" x2="155" y2="252" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="125" y1="288" x2="100" y2="328" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="125" y1="288" x2="150" y2="328" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <text x="125" y="352">Khách hàng</text>
+          </g>
+          <g stroke="#000000" stroke-width="1.8" fill="none">
+            <line x1="176" y1="258" x2="300" y2="125" />
+            <line x1="176" y1="258" x2="300" y2="225" />
+            <line x1="176" y1="258" x2="300" y2="325" />
+            <line x1="176" y1="258" x2="300" y2="425" />
+          </g>
+          <g stroke="#000000" stroke-width="1.6" fill="none">
+            <line x1="610" y1="125" x2="737" y2="185" stroke-dasharray="6,5" />
+            <polyline points="723,186 738,186 729,174" stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="610" y1="325" x2="737" y2="205" stroke-dasharray="6,5" />
+            <polyline points="724,207 738,204 733,218" stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="740" y1="425" x2="613" y2="425" stroke-dasharray="6,5" />
+            <polyline points="625,419 612,425 625,431" stroke-linecap="round" stroke-linejoin="round" />
+          </g>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="13" font-style="italic" fill="#000000" text-anchor="middle">
+            <text x="678" y="142">&lt;&lt;include&gt;&gt;</text>
+            <text x="676" y="286">&lt;&lt;include&gt;&gt;</text>
+            <text x="675" y="416">&lt;&lt;extend&gt;&gt;</text>
+          </g>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#000000" text-anchor="middle">
+            <ellipse cx="455" cy="125" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="455" y="130">Lưu / Bỏ lưu đĩa yêu thích</text>
+            <ellipse cx="455" cy="225" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="455" y="230">Xem danh sách Yêu thích</text>
+            <ellipse cx="455" cy="325" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="455" y="330">Thêm đĩa vào giỏ hàng</text>
+            <ellipse cx="455" cy="425" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="455" y="430">Xem Giỏ hàng (Drawer / Trang)</text>
+            <ellipse cx="895" cy="195" rx="155" ry="38" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="895" y="200">Hiện Toast &amp; cập nhật GIỎ (n)</text>
+            <ellipse cx="895" cy="425" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="895" y="430">Đổi số lượng / Xóa sản phẩm</text>
+          </g>
+        </svg>
+      </div>
+
+      <table>
+        <tr><th>Tác nhân</th><td>Khách hàng.</td></tr>
+        <tr><th>Điều kiện tiên quyết</th><td>Đĩa còn hàng (đối với thao tác thêm giỏ) hoặc đang duyệt cửa hàng / trang chi tiết đĩa.</td></tr>
+        <tr><th>Luồng sự kiện chính</th><td>
+          <ol class="flow-list">
+            <li>Bấm icon Trái tim hoặc <em>Thêm vào yêu thích</em> → lưu/bỏ lưu vào <code>matb-wishlist</code>, tim nảy và hiện Toast (kèm link tới <code>/yeu-thich</code>).</li>
+            <li>Bấm <strong>Thêm vào giỏ</strong> → cộng dồn vào giỏ hàng, làm nảy <code>GIỎ (n)</code> trên Header và hiện Toast có nút <em>Xem giỏ</em>.</li>
+            <li>Bấm <code>GIỎ (n)</code> mở <code>CartDrawer</code> hoặc vào <code>/gio-hang</code> để tăng/giảm số lượng và xóa đĩa.</li>
+          </ol>
+        </td></tr>
+        <tr><th>Luồng ngoại lệ</th><td>Số lượng không vượt quá tồn kho; đĩa hết hàng (<code>stock = 0</code>) bị vô hiệu hóa nút thêm giỏ.</td></tr>
+      </table>
+    </section>
+
+    <!-- UC04 (đồng bộ đúng 3 bước: 1. Thông tin -> 2. Vận chuyển -> 3. Thanh toán) -->
+    <section id="detail-uc04" class="card" aria-labelledby="uc04-title">
+      <div class="card-head">
+        <div>
+          <h2 id="uc04-title">1.4 Chi tiết UC04 — Đặt hàng &amp; Thanh toán (3 bước)</h2>
+          <p class="card-sub">Đồng bộ đúng 3 bước trên web (/thanh-toan): 1. Thông tin → 2. Vận chuyển → 3. Thanh toán (QR / COD).</p>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn btn-primary" data-export-png="svg-uc04" data-filename="mat-b-uc04-chi-tiet-3x.png">Tải PNG (3×)</button>
+          <button type="button" class="btn" data-export-svg="svg-uc04" data-filename="mat-b-uc04-chi-tiet.svg">Tải SVG</button>
+        </div>
+      </div>
+
+      <div class="sheet">
+        <svg id="svg-uc04" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520" role="img" aria-label="Sơ đồ chi tiết UC04">
+          <rect x="0" y="0" width="1120" height="520" fill="#ffffff" />
+          <rect x="260" y="24" width="830" height="472" rx="6" fill="#ffffff" stroke="#000000" stroke-width="2.2" />
+          <text x="675" y="60" text-anchor="middle" fill="#000000" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">UC04 · Đặt hàng &amp; Thanh toán</text>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#000000" text-anchor="middle">
+            <circle cx="125" cy="215" r="18" fill="#ffffff" stroke="#000000" stroke-width="2.2" />
+            <line x1="125" y1="233" x2="125" y2="288" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="95" y1="252" x2="155" y2="252" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="125" y1="288" x2="100" y2="328" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="125" y1="288" x2="150" y2="328" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <text x="125" y="352">Khách hàng</text>
+          </g>
+          <g stroke="#000000" stroke-width="1.8" fill="none">
+            <line x1="176" y1="258" x2="300" y2="125" />
+            <line x1="176" y1="258" x2="300" y2="265" />
+            <line x1="176" y1="258" x2="300" y2="395" />
+          </g>
+          <g stroke="#000000" stroke-width="1.6" fill="none">
+            <!-- extend: Tự điền tên & email -> 1. Thông tin -->
+            <line x1="740" y1="125" x2="613" y2="125" stroke-dasharray="6,5" />
+            <polyline points="625,119 612,125 625,131" stroke-linecap="round" stroke-linejoin="round" />
+            <!-- extend: Sao chép STK/Mã đơn -> 3. Thanh toán -->
+            <line x1="740" y1="325" x2="610" y2="382" stroke-dasharray="6,5" />
+            <polyline points="623,383 609,383 618,372" stroke-linecap="round" stroke-linejoin="round" />
+            <!-- include: 3. Thanh toán -> Tạo mã đơn & Xóa giỏ -->
+            <line x1="610" y1="408" x2="737" y2="435" stroke-dasharray="6,5" />
+            <polyline points="724,438 738,435 727,427" stroke-linecap="round" stroke-linejoin="round" />
+          </g>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="13" font-style="italic" fill="#000000" text-anchor="middle">
+            <text x="675" y="116">&lt;&lt;extend&gt;&gt;</text>
+            <text x="675" y="344">&lt;&lt;extend&gt;&gt;</text>
+            <text x="675" y="438">&lt;&lt;include&gt;&gt;</text>
+          </g>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#000000" text-anchor="middle">
+            <ellipse cx="455" cy="125" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="455" y="130">1. Thông tin giao hàng</text>
+            <ellipse cx="455" cy="265" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="455" y="270">2. Vận chuyển (Tiêu chuẩn/Nhanh)</text>
+            <ellipse cx="455" cy="395" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="455" y="400">3. Thanh toán (QR / COD)</text>
+            <ellipse cx="895" cy="125" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="895" y="130">Tự điền tên &amp; email (nếu đăng nhập)</text>
+            <ellipse cx="895" cy="325" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="895" y="330">Sao chép STK &amp; Mã đơn hàng</text>
+            <ellipse cx="895" cy="435" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="895" y="440">Tạo mã đơn MB &amp; Xóa giỏ hàng</text>
+          </g>
+        </svg>
+      </div>
+
+      <table>
+        <tr><th>Tác nhân</th><td>Khách hàng (không bắt buộc đăng nhập; nếu đã đăng nhập sẽ được tự điền sẵn họ tên và email).</td></tr>
+        <tr><th>Điều kiện tiên quyết</th><td>Giỏ hàng có ít nhất 1 đĩa than khi mở <code>/thanh-toan</code>.</td></tr>
+        <tr><th>Luồng sự kiện chính</th><td>
+          <ol class="flow-list">
+            <li><strong>Bước 1 — Thông tin:</strong> Nhập họ tên, số điện thoại, email (tự điền nếu đã đăng nhập), tỉnh/quận và địa chỉ giao hàng.</li>
+            <li><strong>Bước 2 — Vận chuyển:</strong> Chọn <em>Giao tiêu chuẩn (3–5 ngày)</em> hoặc <em>Giao nhanh (1–2 ngày)</em>; hệ thống tính lại phí vận chuyển và tổng tiền.</li>
+            <li><strong>Bước 3 — Thanh toán:</strong> Chọn <em>Chuyển khoản QR</em> (có nút <strong>Sao chép</strong> STK/mã đơn) hoặc <em>COD</em>, xác nhận đặt hàng → lưu đơn trạng thái <code>Đang xử lý</code>, xóa giỏ và mở <code>/dat-hang-thanh-cong</code>.</li>
+          </ol>
+        </td></tr>
+        <tr><th>Luồng ngoại lệ</th><td>Giỏ hàng trống sẽ tự chuyển về <code>/gio-hang</code>; sai định dạng thông tin sẽ báo lỗi và focus đúng ô nhập.</td></tr>
+      </table>
+    </section>
+
+    <!-- UC05 -->
+    <section id="detail-uc05" class="card" aria-labelledby="uc05-title">
+      <div class="card-head">
+        <div>
+          <h2 id="uc05-title">1.5 Chi tiết UC05 — Quản lý Tài khoản &amp; Đơn hàng</h2>
+          <p class="card-sub">Khách hàng đăng ký, đăng nhập tài khoản để theo dõi lịch sử và hủy đơn hàng đang xử lý.</p>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn btn-primary" data-export-png="svg-uc05" data-filename="mat-b-uc05-chi-tiet-3x.png">Tải PNG (3×)</button>
+          <button type="button" class="btn" data-export-svg="svg-uc05" data-filename="mat-b-uc05-chi-tiet.svg">Tải SVG</button>
+        </div>
+      </div>
+
+      <div class="sheet">
+        <svg id="svg-uc05" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 520" width="1120" height="520" role="img" aria-label="Sơ đồ chi tiết UC05">
+          <rect x="0" y="0" width="1120" height="520" fill="#ffffff" />
+          <rect x="260" y="24" width="830" height="472" rx="6" fill="#ffffff" stroke="#000000" stroke-width="2.2" />
+          <text x="675" y="60" text-anchor="middle" fill="#000000" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">UC05 · Quản lý Tài khoản &amp; Đơn hàng</text>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="16" font-weight="600" fill="#000000" text-anchor="middle">
+            <circle cx="125" cy="215" r="18" fill="#ffffff" stroke="#000000" stroke-width="2.2" />
+            <line x1="125" y1="233" x2="125" y2="288" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="95" y1="252" x2="155" y2="252" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="125" y1="288" x2="100" y2="328" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <line x1="125" y1="288" x2="150" y2="328" stroke="#000000" stroke-width="2.2" stroke-linecap="round" />
+            <text x="125" y="352">Khách hàng</text>
+          </g>
+          <g stroke="#000000" stroke-width="1.8" fill="none">
+            <line x1="176" y1="258" x2="300" y2="125" />
+            <line x1="176" y1="258" x2="300" y2="225" />
+            <line x1="176" y1="258" x2="300" y2="325" />
+            <line x1="176" y1="258" x2="300" y2="425" />
+          </g>
+          <g stroke="#000000" stroke-width="1.6" fill="none">
+            <line x1="610" y1="315" x2="737" y2="235" stroke-dasharray="6,5" />
+            <polyline points="723,236 738,234 730,247" stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="740" y1="335" x2="613" y2="335" stroke-dasharray="6,5" />
+            <polyline points="625,329 612,335 625,341" stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="895" y1="371" x2="895" y2="401" stroke-dasharray="6,5" />
+            <polyline points="889,390 895,402 901,390" stroke-linecap="round" stroke-linejoin="round" />
+          </g>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="13" font-style="italic" fill="#000000" text-anchor="middle">
+            <text x="665" y="264">&lt;&lt;include&gt;&gt;</text>
+            <text x="675" y="326">&lt;&lt;extend&gt;&gt;</text>
+            <text x="945" y="390">&lt;&lt;include&gt;&gt;</text>
+          </g>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="14.5" font-weight="500" fill="#000000" text-anchor="middle">
+            <ellipse cx="455" cy="125" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="455" y="130">Đăng ký tài khoản</text>
+            <ellipse cx="455" cy="225" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="455" y="230">Đăng nhập hệ thống</text>
+            <ellipse cx="455" cy="325" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="455" y="330">Xem hồ sơ &amp; Lịch sử đơn</text>
+            <ellipse cx="455" cy="425" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="455" y="430">Đăng xuất tài khoản</text>
+            <ellipse cx="895" cy="225" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="895" y="230">Xác thực phiên đăng nhập</text>
+            <ellipse cx="895" cy="335" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="895" y="340">Hủy đơn hàng đang xử lý</text>
+            <ellipse cx="895" cy="440" rx="155" ry="36" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="895" y="445">Xác nhận hủy nội tuyến</text>
+          </g>
+        </svg>
+      </div>
+
+      <table>
+        <tr><th>Tác nhân</th><td>Khách hàng.</td></tr>
+        <tr><th>Điều kiện tiên quyết</th><td>Truy cập trang <code>/dang-nhap</code> (hoặc đã đăng nhập khi vào <code>/tai-khoan</code>).</td></tr>
+        <tr><th>Luồng sự kiện chính</th><td>
+          <ol class="flow-list">
+            <li>Chuyển tab <strong>Đăng ký</strong> / <strong>Đăng nhập</strong> tại <code>/dang-nhap</code> để tạo hoặc vào tài khoản; Header đổi sang tên người dùng.</li>
+            <li>Tại <code>/tai-khoan</code>, xem họ tên, email, lối tắt sang <code>/yeu-thich</code> và toàn bộ lịch sử đơn hàng đã đặt.</li>
+            <li>Với đơn ở trạng thái <code>Đang xử lý</code>, bấm <strong>Hủy đơn</strong> → chọn <em>Xác nhận hủy</em> ngay tại dòng đơn để chuyển sang <code>Đã hủy</code>, hoặc bấm <strong>Đăng xuất</strong>.</li>
+          </ol>
+        </td></tr>
+        <tr><th>Luồng ngoại lệ</th><td>Chưa đăng nhập vào <code>/tai-khoan</code> bị đẩy về <code>/dang-nhap</code>; sai mật khẩu/trùng email hiện thông báo lỗi.</td></tr>
+      </table>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- PHẦN II: SITEMAP                                                 -->
+    <!-- ================================================================ -->
+    <div id="part-sitemap" class="part-banner">Phần II · Sơ đồ Cấu trúc Thông tin (Sitemap)</div>
+
+    <section class="card" aria-labelledby="sm-sec-title">
+      <div class="card-head">
+        <div>
+          <h2 id="sm-sec-title">2.0 Sơ đồ Sitemap (Cây phân cấp giao diện &amp; Overlay)</h2>
+          <p class="card-sub">Bao phủ toàn bộ trang người dùng (nét liền) và Overlay / Drawer / Tác vụ nội tuyến (nét đứt).</p>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn btn-primary" data-export-png="svg-sitemap" data-filename="mat-b-sitemap-3x.png">Tải PNG (3×)</button>
+          <button type="button" class="btn" data-export-svg="svg-sitemap" data-filename="mat-b-sitemap.svg">Tải SVG</button>
+        </div>
+      </div>
+
+      <div class="sheet">
+        <svg id="svg-sitemap" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 740" width="1260" height="740" role="img" aria-label="Sơ đồ Sitemap Mặt B">
+          <rect x="0" y="0" width="1260" height="740" fill="#ffffff" />
+          <text x="630" y="40" text-anchor="middle" fill="#000000" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Sơ đồ Cấu trúc Thông tin (Sitemap) — Mặt B</text>
+          <g stroke="#000000" stroke-width="1.8" fill="none">
+            <line x1="630" y1="138" x2="630" y2="175" />
+            <line x1="130" y1="175" x2="1130" y2="175" />
+            <line x1="130" y1="175" x2="130" y2="210" />
+            <line x1="330" y1="175" x2="330" y2="210" />
+            <line x1="530" y1="175" x2="530" y2="210" />
+            <line x1="730" y1="175" x2="730" y2="210" />
+            <line x1="930" y1="175" x2="930" y2="210" />
+            <line x1="1130" y1="175" x2="1130" y2="210" />
+            <line x1="130" y1="280" x2="130" y2="325" />
+            <line x1="130" y1="395" x2="130" y2="440" stroke-dasharray="5,4" />
+            <line x1="330" y1="280" x2="330" y2="325" />
+            <line x1="530" y1="280" x2="530" y2="325" stroke-dasharray="5,4" />
+            <line x1="530" y1="395" x2="530" y2="440" />
+            <line x1="530" y1="510" x2="530" y2="555" />
+            <line x1="730" y1="280" x2="730" y2="325" />
+            <line x1="730" y1="395" x2="730" y2="440" stroke-dasharray="5,4" />
+          </g>
+          <text x="380" y="167" text-anchor="middle" fill="#000000" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="11.5" font-style="italic">Điều hướng toàn cục (Header &amp; Footer)</text>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" text-anchor="middle" fill="#000000">
+            <rect x="520" y="68" width="220" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2.2" />
+            <text x="630" y="86" font-size="11" font-weight="600">0.0 · ROOT PAGE</text>
+            <text x="630" y="107" font-size="15" font-weight="700">Trang chủ (3D Hero)</text>
+            <text x="630" y="126" font-size="11.5" font-family="Consolas, monospace">/</text>
+          </g>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" text-anchor="middle" fill="#000000">
+            <rect x="40" y="210" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="130" y="228" font-size="10.5" font-weight="600">1.0 · PAGE</text>
+            <text x="130" y="249" font-size="14" font-weight="700">Cửa hàng</text>
+            <text x="130" y="268" font-size="11.5" font-family="Consolas, monospace">/cua-hang</text>
+            <rect x="40" y="325" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="130" y="343" font-size="10.5" font-weight="600">1.1 · PAGE</text>
+            <text x="130" y="364" font-size="14" font-weight="700">Chi tiết đĩa than</text>
+            <text x="130" y="383" font-size="11.5" font-family="Consolas, monospace">/dia/[slug]</text>
+            <rect x="40" y="440" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="1.8" stroke-dasharray="6,4" />
+            <text x="130" y="458" font-size="10.5" font-weight="600">1.1.1 · OVERLAY</text>
+            <text x="130" y="479" font-size="14" font-weight="700">Phòng nghe 30s</text>
+            <text x="130" y="498" font-size="11" font-family="Consolas, monospace">ListeningOverlay</text>
+
+            <rect x="240" y="210" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="330" y="228" font-size="10.5" font-weight="600">2.0 · PAGE</text>
+            <text x="330" y="249" font-size="14" font-weight="700">Nghệ sĩ</text>
+            <text x="330" y="268" font-size="11.5" font-family="Consolas, monospace">/nghe-si</text>
+            <rect x="240" y="325" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="330" y="343" font-size="10.5" font-weight="600">2.1 · PAGE</text>
+            <text x="330" y="364" font-size="14" font-weight="700">Hồ sơ nghệ sĩ</text>
+            <text x="330" y="383" font-size="11.5" font-family="Consolas, monospace">/nghe-si/[slug]</text>
+
+            <rect x="440" y="210" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="1.8" stroke-dasharray="6,4" />
+            <text x="530" y="228" font-size="10.5" font-weight="600">3.0 · DRAWER OVERLAY</text>
+            <text x="530" y="249" font-size="14" font-weight="700">Ngăn kéo Giỏ</text>
+            <text x="530" y="268" font-size="11" font-family="Consolas, monospace">CartDrawer · GIỎ (n)</text>
+            <rect x="440" y="325" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="530" y="343" font-size="10.5" font-weight="600">3.1 · PAGE</text>
+            <text x="530" y="364" font-size="14" font-weight="700">Giỏ hàng</text>
+            <text x="530" y="383" font-size="11.5" font-family="Consolas, monospace">/gio-hang</text>
+            <rect x="440" y="440" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="530" y="458" font-size="10.5" font-weight="600">3.2 · PAGE (3 BƯỚC)</text>
+            <text x="530" y="479" font-size="14" font-weight="700">Thanh toán</text>
+            <text x="530" y="498" font-size="11.5" font-family="Consolas, monospace">/thanh-toan</text>
+            <rect x="440" y="555" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="530" y="573" font-size="10.5" font-weight="600">3.2.1 · PAGE</text>
+            <text x="530" y="594" font-size="14" font-weight="700">Đặt hàng xong</text>
+            <text x="530" y="613" font-size="10.5" font-family="Consolas, monospace">/dat-hang-thanh-cong</text>
+
+            <rect x="640" y="210" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="730" y="228" font-size="10.5" font-weight="600">4.0 · PAGE</text>
+            <text x="730" y="249" font-size="14" font-weight="700">Đăng nhập / ĐK</text>
+            <text x="730" y="268" font-size="11.5" font-family="Consolas, monospace">/dang-nhap</text>
+            <rect x="640" y="325" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="730" y="343" font-size="10.5" font-weight="600">4.1 · PAGE</text>
+            <text x="730" y="364" font-size="14" font-weight="700">Tài khoản &amp; Đơn</text>
+            <text x="730" y="383" font-size="11.5" font-family="Consolas, monospace">/tai-khoan</text>
+            <rect x="640" y="440" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="1.8" stroke-dasharray="6,4" />
+            <text x="730" y="458" font-size="10.5" font-weight="600">4.1.1 · INLINE ACTION</text>
+            <text x="730" y="479" font-size="14" font-weight="700">Hủy đơn hàng</text>
+            <text x="730" y="498" font-size="11" font-family="Consolas, monospace">Xác nhận tại chỗ</text>
+
+            <rect x="840" y="210" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="930" y="228" font-size="10.5" font-weight="600">5.0 · PAGE (FOOTER)</text>
+            <text x="930" y="249" font-size="14" font-weight="700">Đĩa yêu thích</text>
+            <text x="930" y="268" font-size="11.5" font-family="Consolas, monospace">/yeu-thich</text>
+
+            <rect x="1040" y="210" width="180" height="70" rx="5" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="1130" y="228" font-size="10.5" font-weight="600">6.0 · PAGE (FOOTER)</text>
+            <text x="1130" y="249" font-size="14" font-weight="700">Giới thiệu</text>
+            <text x="1130" y="268" font-size="11.5" font-family="Consolas, monospace">/gioi-thieu</text>
+          </g>
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="12.5" fill="#000000">
+            <rect x="40" y="654" width="1180" height="54" rx="4" fill="#fafafa" stroke="#000000" stroke-width="1.4" />
+            <text x="64" y="686" font-weight="700">Chú giải:</text>
+            <rect x="148" y="669" width="38" height="24" rx="3" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <text x="198" y="686">Trang độc lập (Route Page)</text>
+            <rect x="408" y="669" width="38" height="24" rx="3" fill="#ffffff" stroke="#000000" stroke-width="1.8" stroke-dasharray="5,3" />
+            <text x="458" y="686">Overlay / Drawer / Thao tác nội tuyến</text>
+            <line x1="736" y1="681" x2="774" y2="681" stroke="#000000" stroke-width="1.8" />
+            <text x="786" y="686">Phân cấp trang</text>
+            <line x1="920" y1="681" x2="958" y2="681" stroke="#000000" stroke-width="1.8" stroke-dasharray="5,4" />
+            <text x="970" y="686">Mở lớp phủ trên trang hiện tại</text>
+          </g>
+        </svg>
+      </div>
+
+      <table class="grid-table">
+        <thead>
+          <tr><th>Mã</th><th>Tên màn hình / Thành phần</th><th>Đường dẫn / Loại</th><th>Vị trí truy cập</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>0.0</strong></td><td>Trang chủ (3D Hero)</td><td><code>/</code> (Page)</td><td>Logo <strong>MẶT B</strong> trên Header</td></tr>
+          <tr><td><strong>1.0</strong></td><td>Cửa hàng</td><td><code>/cua-hang</code> (Page)</td><td>Header, Footer, nút <em>Vào cửa hàng</em></td></tr>
+          <tr><td><strong>1.1</strong></td><td>Chi tiết đĩa than</td><td><code>/dia/[slug]</code> (Page)</td><td>Click thẻ đĩa ở Cửa hàng / Trang chủ / Yêu thích / Nghệ sĩ</td></tr>
+          <tr><td><strong>1.1.1</strong></td><td>Phòng nghe 30s</td><td><code>ListeningOverlay</code> (Modal)</td><td>Nút <strong>NGHE THỬ</strong> trên trang Chi tiết đĩa</td></tr>
+          <tr><td><strong>2.0 / 2.1</strong></td><td>Nghệ sĩ &amp; Hồ sơ</td><td><code>/nghe-si</code>, <code>/nghe-si/[slug]</code></td><td>Header, Footer, liên kết nghệ sĩ ở trang Chi tiết đĩa</td></tr>
+          <tr><td><strong>3.0 / 3.1</strong></td><td>Ngăn kéo Giỏ &amp; Giỏ hàng</td><td><code>CartDrawer</code>, <code>/gio-hang</code></td><td>Click <strong>GIỎ (n)</strong> trên Header hoặc Toast <em>Xem giỏ</em></td></tr>
+          <tr><td><strong>3.2 / 3.2.1</strong></td><td>Thanh toán &amp; Hoàn tất</td><td><code>/thanh-toan</code>, <code>/dat-hang-thanh-cong</code></td><td>Từ Giỏ hàng qua 3 bước (Thông tin → Vận chuyển → Thanh toán)</td></tr>
+          <tr><td><strong>4.0 / 4.1</strong></td><td>Đăng nhập &amp; Tài khoản</td><td><code>/dang-nhap</code>, <code>/tai-khoan</code></td><td>Mục <strong>ĐĂNG NHẬP</strong> / tên tài khoản trên Header, Footer</td></tr>
+          <tr><td><strong>5.0 / 6.0</strong></td><td>Yêu thích &amp; Giới thiệu</td><td><code>/yeu-thich</code>, <code>/gioi-thieu</code></td><td>Footer, Tài khoản, Toast <em>Xem</em></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ================================================================ -->
+    <!-- PHẦN III: MOSCOW                                                 -->
+    <!-- ================================================================ -->
+    <div id="part-moscow" class="part-banner">Phần III · Ma trận Ưu tiên Tính năng (MoSCoW)</div>
+
+    <section class="card" aria-labelledby="mc-sec-title">
+      <div class="card-head">
+        <div>
+          <h2 id="mc-sec-title">3.0 Ma trận MoSCoW — Phân loại phạm vi sản phẩm Mặt B</h2>
+          <p class="card-sub">Xác định rõ hạng mục cốt lõi (Must), nâng cao trải nghiệm HCI (Should), điểm nhấn thẩm mỹ (Could) và giới hạn đồ án (Won't).</p>
+        </div>
+        <div class="actions">
+          <button type="button" class="btn btn-primary" data-export-png="svg-moscow" data-filename="mat-b-moscow-3x.png">Tải PNG (3×)</button>
+          <button type="button" class="btn" data-export-svg="svg-moscow" data-filename="mat-b-moscow.svg">Tải SVG</button>
+        </div>
+      </div>
+
+      <div class="sheet">
+        <svg id="svg-moscow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-label="Ma trận MoSCoW Mặt B">
+          <rect x="0" y="0" width="1200" height="720" fill="#ffffff" />
+          <text x="600" y="42" text-anchor="middle" fill="#000000" font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" font-size="20" font-weight="700">Ma trận Ưu tiên Tính năng MoSCoW — Mặt B</text>
+
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" fill="#000000">
+            <rect x="40" y="68" width="548" height="296" rx="6" fill="#ffffff" stroke="#000000" stroke-width="2.2" />
+            <rect x="40" y="68" width="548" height="48" rx="6" fill="#000000" />
+            <rect x="40" y="106" width="548" height="10" fill="#000000" />
+            <text x="62" y="99" fill="#ffffff" font-size="16" font-weight="700">M · MUST HAVE (Bắt buộc phải có)</text>
+            <text x="568" y="98" text-anchor="end" fill="#ffffff" font-size="12" font-weight="500">Cốt lõi vận hành</text>
+            <g font-size="14" font-weight="500">
+              <text x="64" y="148">• Tìm kiếm, lọc đa tiêu chí &amp; sắp xếp đĩa than (/cua-hang)</text>
+              <text x="64" y="182">• Xem chi tiết đĩa, thông số &amp; tracklist (/dia/[slug])</text>
+              <text x="64" y="216">• Phòng nghe thử 30s (chọn bài Mặt A/B, phát / tạm dừng)</text>
+              <text x="64" y="250">• Quản lý Giỏ hàng &amp; kiểm soát số lượng theo tồn kho</text>
+              <text x="64" y="284">• Đặt hàng &amp; Thanh toán 3 bước (Thông tin → Vận chuyển → QR/COD)</text>
+              <text x="64" y="318">• Điều hướng toàn cục &amp; bố cục Responsive (Desktop / Mobile)</text>
+            </g>
+          </g>
+
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" fill="#000000">
+            <rect x="612" y="68" width="548" height="296" rx="6" fill="#ffffff" stroke="#000000" stroke-width="2.2" />
+            <rect x="612" y="68" width="548" height="48" rx="6" fill="#f4f4f5" stroke="#000000" stroke-width="2.2" />
+            <text x="634" y="99" font-size="16" font-weight="700">S · SHOULD HAVE (Nên có · Chuẩn HCI)</text>
+            <text x="1140" y="98" text-anchor="end" font-size="12" font-weight="600">Nâng cao UX</text>
+            <g font-size="14" font-weight="500">
+              <text x="636" y="148">• Active Filter Chips (× gỡ từng lọc) &amp; Active Nav trên Header</text>
+              <text x="636" y="182">• Phản hồi tức thì: Toast, nảy GIỎ (n), tim nảy, cross-fade</text>
+              <text x="636" y="216">• Danh sách Yêu thích (/yeu-thich) &amp; Hồ sơ Nghệ sĩ (/nghe-si)</text>
+              <text x="636" y="250">• Tài khoản (/dang-nhap, /tai-khoan): lịch sử &amp; hủy đơn nội tuyến</text>
+              <text x="636" y="284">• Tự điền tên/email khi đăng nhập &amp; Sao chép STK / Mã đơn QR</text>
+              <text x="636" y="318">• Bộ đếm bản nghe thử 30s &amp; hỗ trợ bàn phím / Reduced Motion</text>
+            </g>
+          </g>
+
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" fill="#000000">
+            <rect x="40" y="388" width="548" height="296" rx="6" fill="#ffffff" stroke="#000000" stroke-width="2" />
+            <rect x="40" y="388" width="548" height="48" rx="6" fill="#fafafa" stroke="#000000" stroke-width="2" />
+            <text x="62" y="419" font-size="16" font-weight="700">C · COULD HAVE (Có thể có · Điểm nhấn)</text>
+            <text x="568" y="418" text-anchor="end" font-size="12" font-weight="600">Tăng thẩm mỹ</text>
+            <g font-size="14" font-weight="500">
+              <text x="64" y="472">• Sân khấu đĩa than 3D WebGL tương tác chuột/cuộn tại Trang chủ</text>
+              <text x="64" y="510">• Hoạt ảnh đĩa xoay trên máy hát cổ &amp; thanh nhịp (BeatBars)</text>
+              <text x="64" y="548">• Trang Giới thiệu câu chuyện thương hiệu Mặt B (/gioi-thieu)</text>
+              <text x="64" y="586">• Tích hợp đo lường lượt truy cập Web Analytics (@vercel/analytics)</text>
+              <text x="64" y="624">• Hiệu ứng cuộn mượt (Lenis) và chuyển cảnh các khối trang chủ</text>
+            </g>
+          </g>
+
+          <g font-family="Be Vietnam Pro, Segoe UI, Arial, sans-serif" fill="#000000">
+            <rect x="612" y="388" width="548" height="296" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.8" stroke-dasharray="7,4" />
+            <rect x="612" y="388" width="548" height="48" rx="6" fill="#ffffff" stroke="#000000" stroke-width="1.8" />
+            <text x="634" y="419" font-size="16" font-weight="700">W · WON'T HAVE THIS TIME (Chưa làm kỳ này)</text>
+            <text x="1140" y="418" text-anchor="end" font-size="12" font-weight="600">Ngoài phạm vi</text>
+            <g font-size="14" font-weight="500">
+              <text x="636" y="472">• Cổng thanh toán trực tuyến thật (VNPay, MoMo, thẻ ngân hàng)</text>
+              <text x="636" y="510">• Database &amp; API xác thực tài khoản Backend (hiện dùng localStorage)</text>
+              <text x="636" y="548">• Trang Quản trị (Admin CMS: nhập kho, duyệt/đổi trạng thái đơn)</text>
+              <text x="636" y="586">• Đánh giá 5 sao, bình luận &amp; theo dõi vận đơn thời gian thực</text>
+              <text x="636" y="624">• Hệ thống gợi ý AI / cá nhân hóa theo lịch sử nghe nhạc</text>
+            </g>
+          </g>
+        </svg>
+      </div>
+
+      <table class="grid-table">
+        <thead>
+          <tr><th>Nhóm</th><th>Tỷ trọng</th><th>Ý nghĩa đối với đồ án HCI Mặt B</th><th>Trạng thái</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Must Have (M)</strong></td>
+            <td>Cốt lõi</td>
+            <td>Đảm bảo luồng mua sắm khép kín: tìm đĩa → nghe thử → thêm giỏ → thanh toán 3 bước (hỗ trợ cả khách không đăng nhập).</td>
+            <td>Hoàn thiện 100%</td>
+          </tr>
+          <tr>
+            <td><strong>Should Have (S)</strong></td>
+            <td>Quan trọng</td>
+            <td>Đáp ứng trực tiếp các heuristic của Nielsen (*Visibility of System Status*, *User Control &amp; Freedom*, *Error Prevention*).</td>
+            <td>Hoàn thiện 100%</td>
+          </tr>
+          <tr>
+            <td><strong>Could Have (C)</strong></td>
+            <td>Tạo bản sắc</td>
+            <td>Mang lại cảm giác "tiệm đĩa than analog" đặc trưng qua WebGL 3D, máy hát cổ và Vercel Analytics.</td>
+            <td>Hoàn thiện 100%</td>
+          </tr>
+          <tr>
+            <td><strong>Won't Have (W)</strong></td>
+            <td>Giới hạn rõ</td>
+            <td>Khoanh vùng ranh giới minh bạch để tập trung vào chất lượng giao diện, tương tác và Prototype Figma thay vì backend thương mại.</td>
+            <td>Đề xuất hướng phát triển</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="note">Mẹo trình bày: Mỗi hạng mục trong bảng MoSCoW ánh xạ trực tiếp sang 5 Use Case tổng quát và 6 nhánh Sitemap ở Phần I &amp; II.</p>
+    </section>
+  </main>
+
+  <script>
+    function serializeSvg(svgEl) {
+      const serializer = new XMLSerializer();
+      return '<?xml version="1.0" encoding="UTF-8"?>\n' + serializer.serializeToString(svgEl);
+    }
+
+    function triggerDownload(url, filename) {
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = filename;
+      a.click();
+    }
+
+    document.querySelectorAll('[data-export-svg]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const svgEl = document.getElementById(btn.getAttribute('data-export-svg'));
+        if (!svgEl) return;
+        const blob = new Blob([serializeSvg(svgEl)], { type: 'image/svg+xml;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        triggerDownload(url, btn.getAttribute('data-filename') || 'diagram.svg');
+        URL.revokeObjectURL(url);
+      });
+    });
+
+    document.querySelectorAll('[data-export-png]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const svgEl = document.getElementById(btn.getAttribute('data-export-png'));
+        if (!svgEl) return;
+        const scale = 3;
+        const vb = svgEl.viewBox.baseVal;
+        const w = (vb.width || svgEl.clientWidth) * scale;
+        const h = (vb.height || svgEl.clientHeight) * scale;
+        const blob = new Blob([serializeSvg(svgEl)], { type: 'image/svg+xml;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const img = new Image();
+        img.onload = () => {
+          const canvas = document.createElement('canvas');
+          canvas.width = w;
+          canvas.height = h;
+          const ctx = canvas.getContext('2d');
+          ctx.fillStyle = '#ffffff';
+          ctx.fillRect(0, 0, w, h);
+          ctx.drawImage(img, 0, 0, w, h);
+          URL.revokeObjectURL(url);
+          canvas.toBlob((png) => {
+            if (!png) return;
+            const pngUrl = URL.createObjectURL(png);
+            triggerDownload(pngUrl, btn.getAttribute('data-filename') || 'diagram-3x.png');
+            URL.revokeObjectURL(pngUrl);
+          }, 'image/png');
+        };
+        img.src = url;
+      });
+    });
+
+    document.getElementById('print-btn').addEventListener('click', () => window.print());
+  </script>
+</body>
+</html>

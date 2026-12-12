@@ -1,0 +1,722 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mặt B — Component &amp; Interactive States Kit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #050403;
+      --umber: #1a0e05;
+      --amber: #8a5a22;
+      --gold: #ffcf86;
+      --cream: #f3e6cf;
+      --velvet: #5a1414;
+      --font-sans: 'Be Vietnam Pro', system-ui, sans-serif;
+      --font-serif: 'Playfair Display', Georgia, serif;
+      --font-script: 'Great Vibes', cursive;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-sans);
+      background: var(--ink);
+      color: var(--cream);
+      padding: 56px;
+      width: max-content;
+      line-height: 1.5;
+    }
+    .kit-header {
+      border-bottom: 1px solid rgba(138, 90, 34, 0.45);
+      padding-bottom: 24px;
+      margin-bottom: 44px;
+    }
+    .kit-header .eyebrow {
+      font-family: var(--font-serif);
+      font-size: 13px;
+      letter-spacing: 0.28em;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+    .kit-header h1 {
+      font-family: var(--font-serif);
+      font-size: 38px;
+      font-weight: 600;
+      color: var(--cream);
+      margin-top: 8px;
+    }
+    .kit-header p {
+      margin-top: 8px;
+      color: rgba(243, 230, 207, 0.78);
+      font-size: 15px;
+      max-width: 960px;
+    }
+
+    .section {
+      margin-bottom: 52px;
+      padding: 28px;
+      border: 1px dashed rgba(138, 90, 34, 0.45);
+      border-radius: 12px;
+      background: rgba(26, 14, 5, 0.35);
+    }
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 22px;
+    }
+    .section-head h2 {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      color: var(--gold);
+      letter-spacing: 0.04em;
+    }
+    .section-head span {
+      font-size: 12px;
+      color: rgba(243, 230, 207, 0.65);
+    }
+    .variant-row {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: flex-start;
+      gap: 28px;
+    }
+    .variant-cell {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .variant-label {
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(243, 230, 207, 0.65);
+    }
+
+    /* 0. Design Tokens */
+    .swatch-grid { display: flex; gap: 18px; }
+    .swatch {
+      width: 150px;
+      border: 1px solid rgba(138, 90, 34, 0.45);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--umber);
+    }
+    .swatch-color { height: 64px; }
+    .swatch-meta { padding: 10px 12px; font-size: 12px; }
+    .swatch-meta strong { display: block; color: var(--cream); }
+    .swatch-meta code { color: var(--gold); font-size: 11px; }
+
+    /* 1. Header NavLink */
+    .nav-item {
+      position: relative;
+      display: inline-block;
+      padding: 6px 2px;
+      font-family: var(--font-serif);
+      font-size: 14px;
+      letter-spacing: 0.18em;
+      color: var(--cream);
+      text-decoration: none;
+    }
+    .nav-item.is-hover,
+    .nav-item.is-active {
+      color: var(--gold);
+    }
+    .nav-item.is-hover::after,
+    .nav-item.is-active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 1.5px;
+      background: var(--gold);
+    }
+    .cart-pop {
+      display: inline-block;
+      transform: scale(1.14);
+      color: var(--gold);
+    }
+
+    /* 2. Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 24px;
+      border-radius: 4px;
+      font-size: 14px;
+      font-weight: 500;
+      border: 1px solid transparent;
+    }
+    .btn-primary-default { background: var(--gold); color: var(--ink); }
+    .btn-primary-hover { background: var(--cream); color: var(--ink); }
+    .btn-primary-focus { background: var(--gold); color: var(--ink); outline: 2px solid var(--gold); outline-offset: 3px; }
+    .btn-primary-disabled { background: rgba(243, 230, 207, 0.15); color: rgba(243, 230, 207, 0.5); }
+
+    .btn-sec-default { border-color: rgba(255, 207, 134, 0.7); color: var(--gold); background: transparent; }
+    .btn-sec-hover { border-color: var(--gold); background: var(--gold); color: var(--ink); }
+
+    .btn-listen-default {
+      padding: 15px 34px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: var(--ink);
+      font-family: var(--font-serif);
+      letter-spacing: 0.18em;
+      font-weight: 600;
+      box-shadow: 0 0 28px rgba(255, 207, 134, 0.35);
+    }
+    .btn-listen-hover {
+      padding: 15px 34px;
+      border-radius: 999px;
+      background: var(--cream);
+      color: var(--ink);
+      font-family: var(--font-serif);
+      letter-spacing: 0.18em;
+      font-weight: 600;
+      box-shadow: 0 0 40px rgba(255, 207, 134, 0.55);
+      transform: scale(1.03);
+    }
+
+    /* 3. Filter Chip */
+    .chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 207, 134, 0.45);
+      background: rgba(26, 14, 5, 0.85);
+      padding: 5px 12px;
+      font-size: 12px;
+      color: var(--cream);
+    }
+    .chip-hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+    .chip-x { color: var(--gold); font-weight: 600; }
+
+    /* 4. AlbumCard */
+    .album-card {
+      width: 244px;
+      border-radius: 8px;
+      border: 1px solid rgba(138, 90, 34, 0.45);
+      background: rgba(26, 14, 5, 0.65);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .album-card.is-hover {
+      border-color: rgba(255, 207, 134, 0.72);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+    }
+    .album-cover-box {
+      position: relative;
+      width: 242px;
+      height: 242px;
+      overflow: hidden;
+      background: var(--ink);
+    }
+    .album-cover-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .album-card.is-hover .album-cover-box img {
+      transform: scale(1.05);
+    }
+    .wish-circle {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      width: 38px;
+      height: 38px;
+      border-radius: 999px;
+      background: rgba(5, 4, 3, 0.82);
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .badge-soldout {
+      position: absolute;
+      bottom: 8px;
+      left: 8px;
+      padding: 3px 8px;
+      border-radius: 3px;
+      background: var(--velvet);
+      color: var(--cream);
+      font-size: 11px;
+      font-weight: 500;
+    }
+    .album-body {
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .album-title { font-family: var(--font-serif); font-size: 16px; color: var(--cream); }
+    .album-artist { font-size: 13px; color: rgba(243, 230, 207, 0.75); }
+    .album-price { margin-top: 8px; font-weight: 600; color: var(--gold); font-size: 15px; }
+    .album-btn {
+      margin-top: 8px;
+      width: 100%;
+      padding: 8px 12px;
+      border-radius: 4px;
+      border: 1px solid rgba(255, 207, 134, 0.7);
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 500;
+      text-align: center;
+    }
+    .album-btn.is-hover { background: var(--gold); color: var(--ink); }
+    .album-btn.is-disabled { border-color: rgba(243, 230, 207, 0.2); color: rgba(243, 230, 207, 0.45); }
+    .album-status { margin-top: 4px; font-size: 12px; color: var(--gold); min-height: 16px; }
+
+    /* 5. Gallery Thumbnail */
+    .thumb {
+      width: 68px;
+      height: 68px;
+      border-radius: 4px;
+      overflow: hidden;
+      border: 2px solid rgba(138, 90, 34, 0.45);
+    }
+    .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .thumb-hover { border-color: rgba(255, 207, 134, 0.65); transform: scale(1.05); }
+    .thumb-selected { border-color: var(--gold); box-shadow: 0 0 12px rgba(255, 207, 134, 0.35); }
+
+    /* 6. Listening Room TrackRow (active = gold text ONLY, no border/bg) */
+    .track-row {
+      width: 320px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 14px;
+      color: rgba(243, 230, 207, 0.85);
+    }
+    .track-row.is-hover {
+      background: rgba(243, 230, 207, 0.05);
+      color: var(--gold);
+    }
+    .track-row.is-active {
+      color: var(--gold);
+      /* Không viền, không nền hộp — chỉ chữ vàng + sóng nhạc MiniEq */
+    }
+    .track-row.is-disabled {
+      opacity: 0.42;
+    }
+    .mini-eq { display: inline-flex; align-items: flex-end; gap: 2px; height: 14px; }
+    .mini-eq i { display: block; width: 3px; border-radius: 1px; background: var(--gold); }
+
+    /* 7. Toast */
+    .toast {
+      width: 340px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 16px;
+      border-radius: 8px;
+      border: 1px solid rgba(255, 207, 134, 0.55);
+      background: rgba(26, 14, 5, 0.96);
+      font-size: 13px;
+      color: var(--cream);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.65);
+    }
+
+    /* 8. Player Controls */
+    .ctrl-circle {
+      width: 44px;
+      height: 44px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 207, 134, 0.5);
+      color: var(--gold);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+    }
+    .ctrl-circle.is-hover { background: var(--gold); color: var(--ink); }
+    .ctrl-circle.is-play { width: 54px; height: 54px; background: var(--gold); color: var(--ink); }
+
+    /* 9. Form Input & Order Badge */
+    .field {
+      width: 280px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13px;
+    }
+    .field-box {
+      padding: 10px 12px;
+      border-radius: 4px;
+      border: 1px solid rgba(138, 90, 34, 0.55);
+      background: var(--umber);
+      color: var(--cream);
+    }
+    .field-box.is-focus { border-color: var(--gold); outline: 2px solid var(--gold); outline-offset: 2px; }
+    .field-box.is-error { border-color: #f87171; }
+    .order-badge {
+      display: inline-flex;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <header class="kit-header">
+    <div class="eyebrow">MẶT B · DESIGN SYSTEM &amp; INTERACTIVE COMPONENT KIT</div>
+    <h1>Component &amp; Variants Matrix (Trang 2 — Component)</h1>
+    <p>Mỗi hàng dưới đây đại diện cho một Component Set trên Figma. Sau khi import qua html.to.design, chọn các phần tử trong cùng một hàng → nhấn <strong>Create multiple components → Combine as variants</strong> và nối dây <code>While Hovering</code> / <code>On Click</code> theo <code>FIGMA_PROTOTYPE_GUIDE.md</code>.</p>
+  </header>
+
+  <!-- 0. Tokens -->
+  <section class="section">
+    <div class="section-head">
+      <h2>00 · Color &amp; Typography Tokens</h2>
+      <span>Tạo thành Color Styles / Variables trước khi nối component</span>
+    </div>
+    <div class="swatch-grid">
+      <div class="swatch"><div class="swatch-color" style="background:#050403;"></div><div class="swatch-meta"><strong>Ink (Nền chính)</strong><code>#050403</code></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#1a0e05;"></div><div class="swatch-meta"><strong>Umber (Thẻ/Hộp)</strong><code>#1a0e05</code></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#8a5a22;"></div><div class="swatch-meta"><strong>Amber (Viền/Nhấn)</strong><code>#8a5a22</code></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#ffcf86;"></div><div class="swatch-meta"><strong>Gold (Chữ/CTA)</strong><code>#ffcf86</code></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#f3e6cf;"></div><div class="swatch-meta"><strong>Cream (Chữ sáng)</strong><code>#f3e6cf</code></div></div>
+      <div class="swatch"><div class="swatch-color" style="background:#5a1414;"></div><div class="swatch-meta"><strong>Velvet (Cảnh báo)</strong><code>#5a1414</code></div></div>
+    </div>
+  </section>
+
+  <!-- 1. NavLink + Cart -->
+  <section class="section">
+    <div class="section-head">
+      <h2>01 · HeaderNavLink &amp; CartBadge (Component Set)</h2>
+      <span>Property: State = Default | Hover | Active (Current Page) · Trigger: While Hovering / On Click</span>
+    </div>
+    <div class="variant-row">
+      <div class="variant-cell">
+        <span class="variant-label">State = Default</span>
+        <span class="nav-item">CỬA HÀNG</span>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">State = Hover</span>
+        <span class="nav-item is-hover">CỬA HÀNG</span>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">State = Active</span>
+        <span class="nav-item is-active">CỬA HÀNG</span>
+      </div>
+      <div class="variant-cell" style="margin-left:32px;">
+        <span class="variant-label">Cart = Empty</span>
+        <span class="nav-item">GIỎ (0)</span>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">Cart = Badge Pop</span>
+        <span class="nav-item"><span class="cart-pop">GIỎ (1)</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Buttons -->
+  <section class="section">
+    <div class="section-head">
+      <h2>02 · Button Primary / Secondary / CTA Nghe Thử</h2>
+      <span>Property: Style + State = Default | Hover | Focus | Disabled</span>
+    </div>
+    <div class="variant-row">
+      <div class="variant-cell">
+        <span class="variant-label">Primary · Default</span>
+        <div class="btn btn-primary-default">Thêm vào giỏ</div>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">Primary · Hover</span>
+        <div class="btn btn-primary-hover">Thêm vào giỏ</div>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">Primary · Focus</span>
+        <div class="btn btn-primary-focus">Thêm vào giỏ</div>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">Primary · Disabled</span>
+        <div class="btn btn-primary-disabled">Hết hàng</div>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">Secondary · Default</span>
+        <div class="btn btn-sec-default">Thêm vào yêu thích</div>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">Secondary · Hover</span>
+        <div class="btn btn-sec-hover">Thêm vào yêu thích</div>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">CTA Listen · Default</span>
+        <div class="btn btn-listen-default">▶ NGHE THỬ</div>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">CTA Listen · Hover</span>
+        <div class="btn btn-listen-hover">▶ NGHE THỬ</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Filter Chip -->
+  <section class="section">
+    <div class="section-head">
+      <h2>03 · ActiveFilterChip</h2>
+      <span>Property: State = Default | Hover · Trigger: On Click → Xóa chip (Navigate / Smart Animate)</span>
+    </div>
+    <div class="variant-row" style="align-items:center;">
+      <div class="variant-cell">
+        <span class="variant-label">State = Default</span>
+        <div class="chip"><span>Việt Nam xưa</span><span class="chip-x">×</span></div>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">State = Hover</span>
+        <div class="chip chip-hover"><span>Việt Nam xưa</span><span class="chip-x">×</span></div>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">ClearAll Action</span>
+        <span style="font-size:12px; color:var(--gold); text-decoration:underline;">Xóa hết</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. AlbumCard -->
+  <section class="section">
+    <div class="section-head">
+      <h2>04 · AlbumCard (Interactive Component Set)</h2>
+      <span>Property: State = Default | Hover (Zoom + Lift) | Wished | Added | SoldOut</span>
+    </div>
+    <div class="variant-row">
+      <!-- Default -->
+      <div class="variant-cell">
+        <span class="variant-label">State = Default</span>
+        <article class="album-card">
+          <div class="album-cover-box">
+            <img src="../public/covers/tinh-nho-khanh-ly.jpg" alt="Tình Nhớ" />
+            <div class="wish-circle">♡</div>
+          </div>
+          <div class="album-body">
+            <div class="album-title">Tình Nhớ</div>
+            <div class="album-artist">Khánh Ly</div>
+            <div class="album-price">1.290.000 ₫</div>
+            <div class="album-btn">Thêm vào giỏ</div>
+            <div class="album-status"></div>
+          </div>
+        </article>
+      </div>
+      <!-- Hover -->
+      <div class="variant-cell">
+        <span class="variant-label">State = Hover (Zoom 1.05x)</span>
+        <article class="album-card is-hover">
+          <div class="album-cover-box">
+            <img src="../public/covers/tinh-nho-khanh-ly.jpg" alt="Tình Nhớ" />
+            <div class="wish-circle">♡</div>
+          </div>
+          <div class="album-body">
+            <div class="album-title">Tình Nhớ</div>
+            <div class="album-artist">Khánh Ly</div>
+            <div class="album-price">1.290.000 ₫</div>
+            <div class="album-btn is-hover">Thêm vào giỏ</div>
+            <div class="album-status"></div>
+          </div>
+        </article>
+      </div>
+      <!-- Wished -->
+      <div class="variant-cell">
+        <span class="variant-label">State = Wished (Tim nảy)</span>
+        <article class="album-card">
+          <div class="album-cover-box">
+            <img src="../public/covers/link-hoang-thuy-linh.jpg" alt="LINK" />
+            <div class="wish-circle" style="transform:scale(1.18);">♥</div>
+          </div>
+          <div class="album-body">
+            <div class="album-title">LINK</div>
+            <div class="album-artist">Hoàng Thùy Linh</div>
+            <div class="album-price">1.150.000 ₫</div>
+            <div class="album-btn">Thêm vào giỏ</div>
+            <div class="album-status"></div>
+          </div>
+        </article>
+      </div>
+      <!-- Added -->
+      <div class="variant-cell">
+        <span class="variant-label">State = Added to Cart</span>
+        <article class="album-card">
+          <div class="album-cover-box">
+            <img src="../public/covers/bao-tang-cua-nuoi-tiec.jpg" alt="Bảo Tàng Của Nuối Tiếc" />
+            <div class="wish-circle">♡</div>
+          </div>
+          <div class="album-body">
+            <div class="album-title">Bảo Tàng Của Nuối Tiếc</div>
+            <div class="album-artist">Vũ.</div>
+            <div class="album-price">980.000 ₫</div>
+            <div class="album-btn">Thêm vào giỏ</div>
+            <div class="album-status">Đã thêm vào giỏ</div>
+          </div>
+        </article>
+      </div>
+      <!-- Sold Out -->
+      <div class="variant-cell">
+        <span class="variant-label">State = SoldOut</span>
+        <article class="album-card">
+          <div class="album-cover-box">
+            <img src="../public/covers/tac-pham-de-doi-le-thu.jpg" alt="Tác Phẩm Để Đời" />
+            <span class="badge-soldout">Hết hàng</span>
+            <div class="wish-circle">♡</div>
+          </div>
+          <div class="album-body">
+            <div class="album-title">Tác Phẩm Để Đời</div>
+            <div class="album-artist">Lệ Thu</div>
+            <div class="album-price">1.450.000 ₫</div>
+            <div class="album-btn is-disabled">Hết hàng</div>
+            <div class="album-status"></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Gallery Thumbnail -->
+  <section class="section">
+    <div class="section-head">
+      <h2>05 · ProductGallery Thumbnail</h2>
+      <span>Property: State = Default | Hover | Selected · kết hợp Cross-fade trên khung ảnh lớn</span>
+    </div>
+    <div class="variant-row">
+      <div class="variant-cell">
+        <span class="variant-label">State = Default</span>
+        <div class="thumb"><img src="../public/covers/tinh-nho-khanh-ly.jpg" alt="Thumb 1" /></div>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">State = Hover (Scale 1.05x)</span>
+        <div class="thumb thumb-hover"><img src="../public/covers/tinh-nho-khanh-ly.jpg" alt="Thumb 2" /></div>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">State = Selected (Glow)</span>
+        <div class="thumb thumb-selected"><img src="../public/covers/tinh-nho-khanh-ly.jpg" alt="Thumb 3" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Listening Room TrackRow -->
+  <section class="section">
+    <div class="section-head">
+      <h2>06 · TrackRow (Phòng Nghe — Bỏ viền, chỉ chữ vàng khi chọn)</h2>
+      <span>Property: State = Default | Hover | Active (Text Gold + MiniEq, No Border) | Disabled</span>
+    </div>
+    <div class="variant-row" style="flex-direction:column; gap:14px;">
+      <div class="variant-cell">
+        <span class="variant-label">State = Active (Đang phát — Chỉ chữ vàng + MiniEq, không viền hộp)</span>
+        <div class="track-row is-active">
+          <span style="width:24px; font-weight:600;">01</span>
+          <span style="flex:1;">Gieo Quẻ (feat. Đen)</span>
+          <span class="mini-eq"><i style="height:6px;"></i><i style="height:13px;"></i><i style="height:9px;"></i></span>
+          <span style="font-size:12px; opacity:0.9;">3:19</span>
+        </div>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">State = Hover</span>
+        <div class="track-row is-hover">
+          <span style="width:24px;">02</span>
+          <span style="flex:1;">See Tình</span>
+          <span style="font-size:12px;">3:05</span>
+        </div>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">State = Default</span>
+        <div class="track-row">
+          <span style="width:24px; opacity:0.55;">03</span>
+          <span style="flex:1;">Lúc Thấy Lúc Không</span>
+          <span style="font-size:12px; opacity:0.55;">2:53</span>
+        </div>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">State = Disabled (Chưa có bản nghe thử)</span>
+        <div class="track-row is-disabled">
+          <span style="width:24px;">04</span>
+          <span style="flex:1;">Bắt Vía</span>
+          <span style="font-size:12px;">3:24</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Player Controls & Toast -->
+  <section class="section">
+    <div class="section-head">
+      <h2>07 · ToastNotification &amp; PlayerControls</h2>
+      <span>Toast (Cart / Wish) dùng làm Overlay góc dưới · Nút Play/Pause đổi Variant khi Click</span>
+    </div>
+    <div class="variant-row" style="align-items:center;">
+      <div class="variant-cell">
+        <span class="variant-label">Toast · Added to Cart</span>
+        <div class="toast">
+          <span style="color:var(--gold);">✓</span>
+          <span style="flex:1;">Đã thêm "Tình Nhớ" vào giỏ</span>
+          <span style="color:var(--gold); text-decoration:underline; font-size:12px;">Xem giỏ</span>
+          <span style="opacity:0.7;">✕</span>
+        </div>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">Toast · Wishlist Saved</span>
+        <div class="toast">
+          <span style="color:var(--gold);">♥</span>
+          <span style="flex:1;">Đã lưu "LINK" vào Yêu thích</span>
+          <span style="color:var(--gold); text-decoration:underline; font-size:12px;">Xem</span>
+          <span style="opacity:0.7;">✕</span>
+        </div>
+      </div>
+      <div class="variant-cell" style="margin-left:20px;">
+        <span class="variant-label">Transport Default / Hover / Playing</span>
+        <div style="display:flex; gap:12px; align-items:center;">
+          <div class="ctrl-circle">⏮</div>
+          <div class="ctrl-circle is-play">⏸</div>
+          <div class="ctrl-circle is-hover">⏭</div>
+          <div class="ctrl-circle">✕</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Form & Order Status -->
+  <section class="section">
+    <div class="section-head">
+      <h2>08 · FormInput &amp; OrderStatusBadge</h2>
+      <span>Dùng trong Checkout 3 bước &amp; Tài khoản (hỗ trợ hủy đơn tại chỗ)</span>
+    </div>
+    <div class="variant-row" style="align-items:flex-end;">
+      <div class="variant-cell">
+        <span class="variant-label">Input = Default</span>
+        <div class="field"><span>Họ và tên</span><div class="field-box">Nguyễn Văn A</div></div>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">Input = Focus</span>
+        <div class="field"><span>Số điện thoại</span><div class="field-box is-focus">0901 234 567</div></div>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">Input = Error</span>
+        <div class="field"><span>Email</span><div class="field-box is-error">Email chưa hợp lệ</div></div>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">Status = Processing</span>
+        <span class="order-badge" style="background:rgba(138,90,34,0.28); color:var(--gold); border:1px solid rgba(255,207,134,0.45);">Đang xử lý</span>
+      </div>
+      <div class="variant-cell">
+        <span class="variant-label">Status = Cancelled</span>
+        <span class="order-badge" style="background:rgba(90,20,20,0.45); color:var(--cream); border:1px solid rgba(243,230,207,0.25);">Đã hủy</span>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
